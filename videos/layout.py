@@ -29,20 +29,25 @@ GOLD="#ffd17d"
 def font(size,family):
     return ImageFont.truetype(str(FONTS/family),size)
 
-@lru_cache(None)
 def bengali(s,px):
-    raw=(FONTS/"Nirmala.ttc").read_bytes()
-    face=hb.Face(raw,1)
+    return shape(s,px,FONTS/"Nirmala.ttc",1)
+
+@lru_cache(None)
+def shape(s,px,path,index=0,direction=None):
+    raw=path.read_bytes()
+    face=hb.Face(raw,index)
     hf=hb.Font(face)
     hf.scale=(px*64,px*64)
     buf=hb.Buffer()
     buf.add_str(s)
     buf.guess_segment_properties()
+    if direction:
+        buf.direction=direction
     hb.shape(hf,buf)
-    ft=freetype.Face(str(FONTS/"Nirmala.ttc"),index=1)
+    ft=freetype.Face(str(path),index=index)
     ft.set_pixel_sizes(0,px)
     width=sum(pos.x_advance for pos in buf.glyph_positions)//64+3*px
-    m=np.zeros((px*3,width),dtype="uint8")
+    m=np.zeros((px*7,width),dtype="uint8")
     pen=px
     for info,pos in zip(buf.glyph_infos,buf.glyph_positions):
         assert info.codepoint!=0
@@ -52,7 +57,7 @@ def bengali(s,px):
         if bm.rows:
             a=np.array(bm.buffer,dtype="uint8").reshape((bm.rows,bm.pitch))[:,:bm.width]
             xx=round(pen+pos.x_offset/64)+g.bitmap_left
-            yy=round(px*1.6-pos.y_offset/64)-g.bitmap_top
+            yy=round(px*4-pos.y_offset/64)-g.bitmap_top
             part=m[yy:yy+bm.rows,xx:xx+bm.width]
             np.maximum(part,a,out=part)
         pen+=pos.x_advance/64

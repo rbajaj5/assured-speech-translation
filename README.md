@@ -1,5 +1,26 @@
 # Assured speech translation
 
+## Raincoat or rainbow?
+
+[![Play the narrated comparison: Bengali script and a hypothetical Perso-Arabic spelling shown in Nastaliq](videos/script-preview.png)](https://github.com/rbajaj5/assured-speech-translation/raw/refs/heads/main/videos/bangla-script.mp4)
+
+**[Watch or download the MP4](https://github.com/rbajaj5/assured-speech-translation/raw/refs/heads/main/videos/bangla-script.mp4)** · 3:00 · 1080p · 6.6 MB · [Captions](videos/bangla-script.srt) · [All 12 comparisons](script_probe/README.md) · [GPU results](script_probe/matched/results.json)
+
+At **0:06**, listen to a speaker from West Bengal ask about a raincoat. The same speech recognizer output, rewritten in a hypothetical Perso-Arabic spelling, led the second translator to ask about a **rainbow**. At **0:47**, hear the cooking instruction from Bangladesh. At **1:45**, follow the timer and the queue through a late correction.
+
+**What changed?** Only the text input to the second translator. The same 12 full recordings, direct English speech outputs and simulated timing schedules were reused. The translator remained configured for Bengali script. Nastaliq is the display style, not what the model reads.
+
+| Verifier text path | Stale plays | Final intent matches | No playback |
+|---|---:|---:|---:|
+| Bangla script | 418 → 75 | 963 → 1,153 | 4,398 → 4,551 |
+| Raw alternate spelling | 0 → 0 | 0 → 0 | 6,144 → 6,144 |
+| Converted back to Bangla | 418 → 75 | 963 → 1,153 | 4,398 → 4,551 |
+| Remove marks before conversion | 136 → 27 | 462 → 462 | 5,425 → 5,534 |
+
+Each cell shows **timer → queue-aware** over 6,144 matched schedules. Messages revised after playback are [reported separately](script_probe/README.md#results). Raw input failed closed: zero stale plays meant **zero service**. A reversible dictionary restored baseline behavior, not better translation. This stress test of one configuration is not a comparison of communities or writing systems.
+
+[Methods and limitations](script_probe/README.md#design) · [Original voices and credits](sentences/README.md#credits) · [Previous full-sentence film](#can-the-translation-wait)
+
 ## Can the translation wait?
 
 [![Play the narrated experiment with full Bengali sentences from Bangladesh and West Bengal](videos/sentences-preview.png)](https://github.com/rbajaj5/assured-speech-translation/raw/refs/heads/main/videos/bangla-sentences.mp4)

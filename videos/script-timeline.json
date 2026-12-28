@@ -1,0 +1,128 @@
+[
+  {
+    "start_s": 0.2,
+    "stop_s": 5.9813,
+    "source": "Kokoro",
+    "caption": "Listen to this question from West Bengal. Is the speaker asking about a raincoat, or a rainbow?"
+  },
+  {
+    "start_s": 6.6167,
+    "stop_s": 12.2487,
+    "source": "sentences/run/source/inputs/weather_1.wav",
+    "caption": "[West Bengal] আমার কি আজ রেনকোট লাগবে / Will I need a raincoat today?"
+  },
+  {
+    "start_s": 13.1167,
+    "stop_s": 22.034,
+    "source": "Kokoro",
+    "caption": "The speaker asks about needing a raincoat today. Look what happened when the same recognizer output reached the text translator in two different spellings."
+  },
+  {
+    "start_s": 22.6583,
+    "stop_s": 31.8317,
+    "source": "Kokoro",
+    "caption": "This is a hypothetical spelling in Perso-Arabic letters. Nastaliq is how we display those letters. The model reads characters, not the font."
+  },
+  {
+    "start_s": 32.4917,
+    "stop_s": 41.921,
+    "source": "Kokoro",
+    "caption": "We kept all twelve Bengali recordings, the English speech candidates, and the arrival times fixed. Only the text sent to a second translator changed."
+  },
+  {
+    "start_s": 42.575,
+    "stop_s": 46.3723,
+    "source": "Kokoro",
+    "caption": "Here is a full sentence from Bangladesh. Listen for the cooking time."
+  },
+  {
+    "start_s": 47.0333,
+    "stop_s": 51.3333,
+    "source": "sentences/run/source/inputs/cook_1.wav",
+    "caption": "[Bangladesh] ১৫-২০ মিনিট রান্না করুন / Cook it for fifteen to twenty minutes."
+  },
+  {
+    "start_s": 52.2,
+    "stop_s": 60.584,
+    "source": "Kokoro",
+    "caption": "Using the published transcript, the model kept the time range in both versions. But only the Bengali script gave a clear instruction to cook."
+  },
+  {
+    "start_s": 61.2417,
+    "stop_s": 72.3777,
+    "source": "Kokoro",
+    "caption": "A small dictionary can reverse our spelling exactly. Across twelve transcripts and twelve speech recognition outputs, that reproduced every original translation, including mistakes."
+  },
+  {
+    "start_s": 73.0333,
+    "stop_s": 83.188,
+    "source": "Kokoro",
+    "caption": "Take away the vowel marks and two different Bengali spellings can collapse into one. Our dictionary refuses to guess. The raincoat question is one of those cases."
+  },
+  {
+    "start_s": 83.825,
+    "stop_s": 90.6303,
+    "source": "Kokoro",
+    "caption": "Now listen to a weather request. Imagine the raincoat question replaces it while the translation waits to play."
+  },
+  {
+    "start_s": 91.2833,
+    "stop_s": 93.9053,
+    "source": "sentences/run/source/inputs/weather_0.wav",
+    "caption": "[West Bengal] আমাকে আজকের আবহাওয়া জানাও / Tell me today's weather."
+  },
+  {
+    "start_s": 94.7833,
+    "stop_s": 105.3007,
+    "source": "Kokoro",
+    "caption": "Both players wait one point two seconds. With the text restored, the timer plays the old request. The queue sees a correction coming and waits for the raincoat question."
+  },
+  {
+    "start_s": 112.252,
+    "stop_s": 114.874,
+    "source": "sentences/run/source/inputs/weather_0.wav",
+    "caption": "[West Bengal] আমাকে আজকের আবহাওয়া জানাও / Tell me today's weather."
+  },
+  {
+    "start_s": 118.762,
+    "stop_s": 124.394,
+    "source": "sentences/run/source/inputs/weather_1.wav",
+    "caption": "[West Bengal] আমার কি আজ রেনকোট লাগবে / Will I need a raincoat today?"
+  },
+  {
+    "start_s": 125.45,
+    "stop_s": 132.7673,
+    "source": "Kokoro",
+    "caption": "With the raw spelling, neither request passes the language check. No queue rule can rescue a message that never gets admitted."
+  },
+  {
+    "start_s": 133.4083,
+    "stop_s": 146.7843,
+    "source": "Kokoro",
+    "caption": "Across six thousand, one hundred and forty four simulated schedules, the original Bengali and the restored text gave the same results. Checking the queue cut stale plays from four hundred and eighteen to seventy five."
+  },
+  {
+    "start_s": 147.4083,
+    "stop_s": 157.2003,
+    "source": "Kokoro",
+    "caption": "That meant a hundred and ninety more final matches, but also a hundred and fifty three more silent outcomes. All the extra matches came from the two weather requests."
+  },
+  {
+    "start_s": 157.825,
+    "stop_s": 165.889,
+    "source": "Kokoro",
+    "caption": "The raw spelling produced zero stale plays because it produced zero plays of any kind. That is a service failure, not a safety win."
+  },
+  {
+    "start_s": 166.5333,
+    "stop_s": 174.1707,
+    "source": "Kokoro",
+    "caption": "This tests one translator configured for Bengali script. It doesn't compare communities or prove one writing system is better."
+  },
+  {
+    "start_s": 174.825,
+    "stop_s": 179.817,
+    "source": "Kokoro",
+    "caption": "Check the spelling before translation, the meaning before release, and the queue before playback."
+  }
+]

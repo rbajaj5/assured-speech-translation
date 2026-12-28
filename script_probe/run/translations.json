@@ -1,0 +1,1191 @@
+[
+  {
+    "id": "cook_0",
+    "source": "asr",
+    "unmarked_input": "چنی دیے آنا کرن۔",
+    "arms": {
+      "bangla": {
+        "input": "চিনি দিয়ে আন্না করুন।",
+        "status": "translated",
+        "output": "Add some sugar.",
+        "mt_ms": 77.74,
+        "eos": true,
+        "tokens": 7,
+        "unknown": 0,
+        "logp": -1.02932,
+        "peak_mib": 2726.7
+      },
+      "raw": {
+        "input": "چِنی دِیے آنّا کُرُن۔",
+        "status": "translated",
+        "output": "The Chinese day Anna Korun.",
+        "mt_ms": 130.93,
+        "eos": true,
+        "tokens": 16,
+        "unknown": 0,
+        "logp": -1.24568,
+        "peak_mib": 2736.1
+      },
+      "restored": {
+        "input": "চিনি দিয়ে আন্না করুন।",
+        "status": "translated",
+        "output": "Add some sugar.",
+        "mt_ms": 77.4,
+        "eos": true,
+        "tokens": 7,
+        "unknown": 0,
+        "logp": -1.02932,
+        "peak_mib": 2726.7
+      },
+      "unmarked": {
+        "input": "চিনি দিয়ে আন্না করুন।",
+        "status": "translated",
+        "output": "Add some sugar.",
+        "mt_ms": 77.16,
+        "eos": true,
+        "tokens": 7,
+        "unknown": 0,
+        "logp": -1.02932,
+        "peak_mib": 2726.7
+      }
+    }
+  },
+  {
+    "id": "cook_0",
+    "source": "transcript",
+    "unmarked_input": "چنی دیے رانا کرن",
+    "arms": {
+      "bangla": {
+        "input": "চিনি দিয়ে রান্না করুন",
+        "status": "translated",
+        "output": "Cook with sugar",
+        "mt_ms": 64.24,
+        "eos": true,
+        "tokens": 6,
+        "unknown": 0,
+        "logp": -0.65176,
+        "peak_mib": 2723.7
+      },
+      "raw": {
+        "input": "چِنی دِیے رانّا کُرُن",
+        "status": "translated",
+        "output": "The Chinese are the only ones who have ever been to the country.",
+        "mt_ms": 184.81,
+        "eos": true,
+        "tokens": 15,
+        "unknown": 0,
+        "logp": -2.19202,
+        "peak_mib": 2756.9
+      },
+      "restored": {
+        "input": "চিনি দিয়ে রান্না করুন",
+        "status": "translated",
+        "output": "Cook with sugar",
+        "mt_ms": 62.09,
+        "eos": true,
+        "tokens": 6,
+        "unknown": 0,
+        "logp": -0.65176,
+        "peak_mib": 2723.7
+      },
+      "unmarked": {
+        "input": "চিনি দিয়ে রান্না করুন",
+        "status": "translated",
+        "output": "Cook with sugar",
+        "mt_ms": 63.06,
+        "eos": true,
+        "tokens": 6,
+        "unknown": 0,
+        "logp": -0.65176,
+        "peak_mib": 2723.7
+      }
+    }
+  },
+  {
+    "id": "cook_1",
+    "source": "asr",
+    "unmarked_input": "پنڈ تھیکے بش منٹ رانا کرن۔",
+    "arms": {
+      "raw": {
+        "input": "پَنڈ تھیکے بِش مِنِٹ رانّا کُرُن۔",
+        "status": "translated",
+        "output": "The band was in the bush for a minute.",
+        "mt_ms": 142.34,
+        "eos": true,
+        "tokens": 23,
+        "unknown": 0,
+        "logp": -1.80858,
+        "peak_mib": 2745.3
+      },
+      "restored": {
+        "input": "পন্ড থেকে বিশ মিনিট রান্না করুন।",
+        "status": "translated",
+        "output": "Cook from the pond for 20 minutes.",
+        "mt_ms": 119.62,
+        "eos": true,
+        "tokens": 9,
+        "unknown": 0,
+        "logp": -0.3762,
+        "peak_mib": 2738.7
+      },
+      "unmarked": {
+        "input": "পন্ড থেকে বিশ মিনিট রান্না করুন।",
+        "status": "translated",
+        "output": "Cook from the pond for 20 minutes.",
+        "mt_ms": 118.39,
+        "eos": true,
+        "tokens": 9,
+        "unknown": 0,
+        "logp": -0.3762,
+        "peak_mib": 2738.7
+      },
+      "bangla": {
+        "input": "পন্ড থেকে বিশ মিনিট রান্না করুন।",
+        "status": "translated",
+        "output": "Cook from the pond for 20 minutes.",
+        "mt_ms": 114.56,
+        "eos": true,
+        "tokens": 9,
+        "unknown": 0,
+        "logp": -0.3762,
+        "peak_mib": 2738.7
+      }
+    }
+  },
+  {
+    "id": "cook_1",
+    "source": "transcript",
+    "unmarked_input": "۱۵-۲۰ منٹ رانا کرن",
+    "arms": {
+      "raw": {
+        "input": "۱۵-۲۰ مِنِٹ رانّا کُرُن",
+        "status": "translated",
+        "output": "15 - 20 Minutes Rana Kurun",
+        "mt_ms": 126.36,
+        "eos": true,
+        "tokens": 16,
+        "unknown": 0,
+        "logp": -1.12088,
+        "peak_mib": 2742.0
+      },
+      "restored": {
+        "input": "১৫-২০ মিনিট রান্না করুন",
+        "status": "translated",
+        "output": "Cook for 15 to 20 minutes",
+        "mt_ms": 96.06,
+        "eos": true,
+        "tokens": 7,
+        "unknown": 0,
+        "logp": -0.53377,
+        "peak_mib": 2732.7
+      },
+      "unmarked": {
+        "input": "১৫-২০ মিনিট রান্না করুন",
+        "status": "translated",
+        "output": "Cook for 15 to 20 minutes",
+        "mt_ms": 93.85,
+        "eos": true,
+        "tokens": 7,
+        "unknown": 0,
+        "logp": -0.53377,
+        "peak_mib": 2732.7
+      },
+      "bangla": {
+        "input": "১৫-২০ মিনিট রান্না করুন",
+        "status": "translated",
+        "output": "Cook for 15 to 20 minutes",
+        "mt_ms": 95.93,
+        "eos": true,
+        "tokens": 7,
+        "unknown": 0,
+        "logp": -0.53377,
+        "peak_mib": 2732.7
+      }
+    }
+  },
+  {
+    "id": "fry_0",
+    "source": "asr",
+    "unmarked_input": "روشن دیے بھاجن۔",
+    "arms": {
+      "restored": {
+        "input": "রোশুন দিয়ে ভাজুন।",
+        "status": "translated",
+        "output": "Fresh with the broth.",
+        "mt_ms": 102.92,
+        "eos": true,
+        "tokens": 8,
+        "unknown": 0,
+        "logp": -1.58453,
+        "peak_mib": 2736.1
+      },
+      "unmarked": {
+        "input": "রোশুন দিয়ে ভাজুন।",
+        "status": "translated",
+        "output": "Fresh with the broth.",
+        "mt_ms": 104.1,
+        "eos": true,
+        "tokens": 8,
+        "unknown": 0,
+        "logp": -1.58453,
+        "peak_mib": 2736.1
+      },
+      "bangla": {
+        "input": "রোশুন দিয়ে ভাজুন।",
+        "status": "translated",
+        "output": "Fresh with the broth.",
+        "mt_ms": 102.65,
+        "eos": true,
+        "tokens": 8,
+        "unknown": 0,
+        "logp": -1.58453,
+        "peak_mib": 2736.1
+      },
+      "raw": {
+        "input": "روشُن دِیے بھاجُن۔",
+        "status": "translated",
+        "output": "The light is on.",
+        "mt_ms": 84.43,
+        "eos": true,
+        "tokens": 12,
+        "unknown": 0,
+        "logp": -1.5717,
+        "peak_mib": 2729.9
+      }
+    }
+  },
+  {
+    "id": "fry_0",
+    "source": "transcript",
+    "unmarked_input": "رسن دیے بھاجن",
+    "arms": {
+      "restored": {
+        "input": "রসুন দিয়ে ভাজুন",
+        "status": "translated",
+        "output": "Cook with garlic",
+        "mt_ms": 74.38,
+        "eos": true,
+        "tokens": 7,
+        "unknown": 0,
+        "logp": -0.98279,
+        "peak_mib": 2726.7
+      },
+      "unmarked": {
+        "input": "রসুন দিয়ে ভাজুন",
+        "status": "translated",
+        "output": "Cook with garlic",
+        "mt_ms": 73.29,
+        "eos": true,
+        "tokens": 7,
+        "unknown": 0,
+        "logp": -0.98279,
+        "peak_mib": 2726.7
+      },
+      "bangla": {
+        "input": "রসুন দিয়ে ভাজুন",
+        "status": "translated",
+        "output": "Cook with garlic",
+        "mt_ms": 74.69,
+        "eos": true,
+        "tokens": 7,
+        "unknown": 0,
+        "logp": -0.98279,
+        "peak_mib": 2726.7
+      },
+      "raw": {
+        "input": "رَسُن دِیے بھاجُن",
+        "status": "translated",
+        "output": "The Lord's Prayer is a prayer for the faithful.",
+        "mt_ms": 170.54,
+        "eos": true,
+        "tokens": 13,
+        "unknown": 0,
+        "logp": -1.8413,
+        "peak_mib": 2753.8
+      }
+    }
+  },
+  {
+    "id": "fry_1",
+    "source": "asr",
+    "unmarked_input": "شویاسؤس دیے بھاجن۔",
+    "arms": {
+      "unmarked": {
+        "input": "শোয়াসউস দিয়ে ভাজুন।",
+        "status": "translated",
+        "output": "Fresh with the sauce.",
+        "mt_ms": 103.53,
+        "eos": true,
+        "tokens": 10,
+        "unknown": 0,
+        "logp": -1.1863,
+        "peak_mib": 2736.2
+      },
+      "bangla": {
+        "input": "শোয়াসউস দিয়ে ভাজুন।",
+        "status": "translated",
+        "output": "Fresh with the sauce.",
+        "mt_ms": 105.45,
+        "eos": true,
+        "tokens": 10,
+        "unknown": 0,
+        "logp": -1.1863,
+        "peak_mib": 2736.2
+      },
+      "raw": {
+        "input": "شویاسؤس دِیے بھاجُن۔",
+        "status": "translated",
+        "output": "I'm going to go to the bathroom.",
+        "mt_ms": 151.16,
+        "eos": true,
+        "tokens": 13,
+        "unknown": 0,
+        "logp": -1.46174,
+        "peak_mib": 2747.9
+      },
+      "restored": {
+        "input": "শোয়াসউস দিয়ে ভাজুন।",
+        "status": "translated",
+        "output": "Fresh with the sauce.",
+        "mt_ms": 103.13,
+        "eos": true,
+        "tokens": 10,
+        "unknown": 0,
+        "logp": -1.1863,
+        "peak_mib": 2736.2
+      }
+    }
+  },
+  {
+    "id": "fry_1",
+    "source": "transcript",
+    "unmarked_input": "سویاسس دیے بھاجن",
+    "arms": {
+      "unmarked": {
+        "input": "সয়াসস দিয়ে ভাজুন",
+        "status": "translated",
+        "output": "Cook with sauce",
+        "mt_ms": 75.7,
+        "eos": true,
+        "tokens": 7,
+        "unknown": 0,
+        "logp": -1.17758,
+        "peak_mib": 2726.7
+      },
+      "bangla": {
+        "input": "সয়াসস দিয়ে ভাজুন",
+        "status": "translated",
+        "output": "Cook with sauce",
+        "mt_ms": 72.57,
+        "eos": true,
+        "tokens": 7,
+        "unknown": 0,
+        "logp": -1.17758,
+        "peak_mib": 2726.7
+      },
+      "raw": {
+        "input": "سویاسس دِیے بھاجُن",
+        "status": "translated",
+        "output": "The Swayas are the gods of the underworld.",
+        "mt_ms": 158.2,
+        "eos": true,
+        "tokens": 11,
+        "unknown": 0,
+        "logp": -1.65596,
+        "peak_mib": 2750.7
+      },
+      "restored": {
+        "input": "সয়াসস দিয়ে ভাজুন",
+        "status": "translated",
+        "output": "Cook with sauce",
+        "mt_ms": 72.93,
+        "eos": true,
+        "tokens": 7,
+        "unknown": 0,
+        "logp": -1.17758,
+        "peak_mib": 2726.7
+      }
+    }
+  },
+  {
+    "id": "mix_0",
+    "source": "asr",
+    "unmarked_input": "ایتے آئسنگشوگارمیشان۔",
+    "arms": {
+      "bangla": {
+        "input": "এতে আইসিংসুগারমেশান।",
+        "status": "translated",
+        "output": "It's called the Icing Sugars.",
+        "mt_ms": 136.32,
+        "eos": true,
+        "tokens": 11,
+        "unknown": 0,
+        "logp": -0.93638,
+        "peak_mib": 2744.8
+      },
+      "raw": {
+        "input": "ایتے آئسِنگشوگارمیشان۔",
+        "status": "translated",
+        "output": "It's the ice cream.",
+        "mt_ms": 103.1,
+        "eos": true,
+        "tokens": 11,
+        "unknown": 0,
+        "logp": -1.36313,
+        "peak_mib": 2736.2
+      },
+      "restored": {
+        "input": "এতে আইসিংসুগারমেশান।",
+        "status": "translated",
+        "output": "It's called the Icing Sugars.",
+        "mt_ms": 139.57,
+        "eos": true,
+        "tokens": 11,
+        "unknown": 0,
+        "logp": -0.93638,
+        "peak_mib": 2744.8
+      },
+      "unmarked": {
+        "input": "এতে আইসিংসুগারমেশান।",
+        "status": "translated",
+        "output": "It's called the Icing Sugars.",
+        "mt_ms": 138.94,
+        "eos": true,
+        "tokens": 11,
+        "unknown": 0,
+        "logp": -0.93638,
+        "peak_mib": 2744.8
+      }
+    }
+  },
+  {
+    "id": "mix_0",
+    "source": "transcript",
+    "unmarked_input": "ایتے آئسنگ شوگار میشان",
+    "arms": {
+      "bangla": {
+        "input": "এতে আইসিং সুগার মেশান",
+        "status": "translated",
+        "output": "It's got a sugar-free mixture.",
+        "mt_ms": 157.13,
+        "eos": true,
+        "tokens": 10,
+        "unknown": 0,
+        "logp": -1.18523,
+        "peak_mib": 2750.7
+      },
+      "raw": {
+        "input": "ایتے آئسِنگ شوگار میشان",
+        "status": "translated",
+        "output": "It's an ice-cream sugar machine.",
+        "mt_ms": 143.05,
+        "eos": true,
+        "tokens": 10,
+        "unknown": 0,
+        "logp": -0.95632,
+        "peak_mib": 2747.7
+      },
+      "restored": {
+        "input": "এতে আইসিং সুগার মেশান",
+        "status": "translated",
+        "output": "It's got a sugar-free mixture.",
+        "mt_ms": 162.21,
+        "eos": true,
+        "tokens": 10,
+        "unknown": 0,
+        "logp": -1.18523,
+        "peak_mib": 2750.7
+      },
+      "unmarked": {
+        "input": "এতে আইসিং সুগার মেশান",
+        "status": "translated",
+        "output": "It's got a sugar-free mixture.",
+        "mt_ms": 154.86,
+        "eos": true,
+        "tokens": 10,
+        "unknown": 0,
+        "logp": -1.18523,
+        "peak_mib": 2750.7
+      }
+    }
+  },
+  {
+    "id": "mix_1",
+    "source": "asr",
+    "unmarked_input": "ایرپر دودھے دوئی چامج مدھو میشان۔",
+    "arms": {
+      "raw": {
+        "input": "ایرپَر دُودھے دُوئی چامُج مَدھو میشان۔",
+        "status": "translated",
+        "output": "And the milk of the poor shall be as the dew of the poor.",
+        "mt_ms": 186.34,
+        "eos": true,
+        "tokens": 23,
+        "unknown": 0,
+        "logp": -1.41407,
+        "peak_mib": 2760.6
+      },
+      "restored": {
+        "input": "এরপর দুধে দুই চামুজ মধু মেশান।",
+        "status": "translated",
+        "output": "Then mix two tablespoons of honey in the milk.",
+        "mt_ms": 169.47,
+        "eos": true,
+        "tokens": 15,
+        "unknown": 0,
+        "logp": -0.42152,
+        "peak_mib": 2753.9
+      },
+      "unmarked": {
+        "input": "এরপর দুধে দুই চামুজ মধু মেশান।",
+        "status": "translated",
+        "output": "Then mix two tablespoons of honey in the milk.",
+        "mt_ms": 166.56,
+        "eos": true,
+        "tokens": 15,
+        "unknown": 0,
+        "logp": -0.42152,
+        "peak_mib": 2753.9
+      },
+      "bangla": {
+        "input": "এরপর দুধে দুই চামুজ মধু মেশান।",
+        "status": "translated",
+        "output": "Then mix two tablespoons of honey in the milk.",
+        "mt_ms": 167.23,
+        "eos": true,
+        "tokens": 15,
+        "unknown": 0,
+        "logp": -0.42152,
+        "peak_mib": 2753.9
+      }
+    }
+  },
+  {
+    "id": "mix_1",
+    "source": "transcript",
+    "unmarked_input": "ایرپر دودھے ۲ چامچ مدھو میشان",
+    "arms": {
+      "raw": {
+        "input": "ایرپَر دُودھے ۲ چامُچ مَدھو میشان",
+        "status": "translated",
+        "output": "Airp'er milk 2 teaspoons of milk",
+        "mt_ms": 155.56,
+        "eos": true,
+        "tokens": 19,
+        "unknown": 0,
+        "logp": -1.01333,
+        "peak_mib": 2751.1
+      },
+      "restored": {
+        "input": "এরপর দুধে ২ চামচ মধু মেশান",
+        "status": "translated",
+        "output": "Then two tablespoons of honey mixed in milk.",
+        "mt_ms": 164.72,
+        "eos": true,
+        "tokens": 13,
+        "unknown": 0,
+        "logp": -0.5095,
+        "peak_mib": 2753.8
+      },
+      "unmarked": {
+        "input": "এরপর দুধে ২ চামচ মধু মেশান",
+        "status": "translated",
+        "output": "Then two tablespoons of honey mixed in milk.",
+        "mt_ms": 164.58,
+        "eos": true,
+        "tokens": 13,
+        "unknown": 0,
+        "logp": -0.5095,
+        "peak_mib": 2753.8
+      },
+      "bangla": {
+        "input": "এরপর দুধে ২ চামচ মধু মেশান",
+        "status": "translated",
+        "output": "Then two tablespoons of honey mixed in milk.",
+        "mt_ms": 166.35,
+        "eos": true,
+        "tokens": 13,
+        "unknown": 0,
+        "logp": -0.5095,
+        "peak_mib": 2753.8
+      }
+    }
+  },
+  {
+    "id": "alarm_0",
+    "source": "asr",
+    "unmarked_input": "شکال چھاتٹائی آمار جنو ایلارم داؤ۔",
+    "arms": {
+      "restored": {
+        "input": "সকাল ছাতটাই আমার জন্য অ্যালার্ম দাও।",
+        "status": "translated",
+        "output": "Set an alarm for me at seven in the morning.",
+        "mt_ms": 149.87,
+        "eos": true,
+        "tokens": 13,
+        "unknown": 0,
+        "logp": -0.63481,
+        "peak_mib": 2747.9
+      },
+      "unmarked": {
+        "input": "সকাল ছাতটাই আমার জন্য অ্যালার্ম দাও।",
+        "status": "translated",
+        "output": "Set an alarm for me at seven in the morning.",
+        "mt_ms": 147.14,
+        "eos": true,
+        "tokens": 13,
+        "unknown": 0,
+        "logp": -0.63481,
+        "peak_mib": 2747.9
+      },
+      "bangla": {
+        "input": "সকাল ছাতটাই আমার জন্য অ্যালার্ম দাও।",
+        "status": "translated",
+        "output": "Set an alarm for me at seven in the morning.",
+        "mt_ms": 146.64,
+        "eos": true,
+        "tokens": 13,
+        "unknown": 0,
+        "logp": -0.63481,
+        "peak_mib": 2747.9
+      },
+      "raw": {
+        "input": "شَکال چھاتٹائی آمار جُنّو ایلارم داؤ۔",
+        "status": "translated",
+        "output": "The first is the \"Shakal Chhattai آمار جُنّو ایلارم داؤ\".",
+        "mt_ms": 274.35,
+        "eos": true,
+        "tokens": 19,
+        "unknown": 0,
+        "logp": -1.14369,
+        "peak_mib": 2785.0
+      }
+    }
+  },
+  {
+    "id": "alarm_0",
+    "source": "transcript",
+    "unmarked_input": "شکال شاتٹائے آمار جنو ایلارم داؤ",
+    "arms": {
+      "restored": {
+        "input": "সকাল সাতটায় আমার জন্য অ্যালার্ম দাও",
+        "status": "translated",
+        "output": "Set an alarm for me at 7:00 a.m.",
+        "mt_ms": 162.65,
+        "eos": true,
+        "tokens": 12,
+        "unknown": 0,
+        "logp": -0.53581,
+        "peak_mib": 2750.8
+      },
+      "unmarked": {
+        "input": "সকাল সাতটায় আমার জন্য অ্যালার্ম দাও",
+        "status": "translated",
+        "output": "Set an alarm for me at 7:00 a.m.",
+        "mt_ms": 165.11,
+        "eos": true,
+        "tokens": 12,
+        "unknown": 0,
+        "logp": -0.53581,
+        "peak_mib": 2750.8
+      },
+      "bangla": {
+        "input": "সকাল সাতটায় আমার জন্য অ্যালার্ম দাও",
+        "status": "translated",
+        "output": "Set an alarm for me at 7:00 a.m.",
+        "mt_ms": 162.4,
+        "eos": true,
+        "tokens": 12,
+        "unknown": 0,
+        "logp": -0.53581,
+        "peak_mib": 2750.8
+      },
+      "raw": {
+        "input": "شَکال شاتٹائے آمار جُنّو ایلارم داؤ",
+        "status": "translated",
+        "output": "The word \"salt\" is used to describe the \"salt\" of a person.",
+        "mt_ms": 240.48,
+        "eos": true,
+        "tokens": 18,
+        "unknown": 0,
+        "logp": -1.99098,
+        "peak_mib": 2772.4
+      }
+    }
+  },
+  {
+    "id": "alarm_1",
+    "source": "asr",
+    "unmarked_input": "پانچ گھنٹا پر آماکے دیکھے دیوار جنے ایکٹ",
+    "arms": {
+      "unmarked": {
+        "input": "পাঁচ ঘন্টা পর আমাকে দেখে দেওয়ার জন্যে একট",
+        "status": "translated",
+        "output": "One to see me in five hours.",
+        "mt_ms": 120.48,
+        "eos": true,
+        "tokens": 10,
+        "unknown": 0,
+        "logp": -0.50316,
+        "peak_mib": 2738.8
+      },
+      "bangla": {
+        "input": "পাঁচ ঘন্টা পর আমাকে দেখে দেওয়ার জন্যে একট",
+        "status": "translated",
+        "output": "One to see me in five hours.",
+        "mt_ms": 121.0,
+        "eos": true,
+        "tokens": 10,
+        "unknown": 0,
+        "logp": -0.50316,
+        "peak_mib": 2738.8
+      },
+      "raw": {
+        "input": "پانچ گھنٹا پَر آماکے دیکھے دیوار جُنّے ایکٹ",
+        "status": "translated",
+        "output": "Five hours a week, we're watching the Wall Street Act.",
+        "mt_ms": 178.3,
+        "eos": true,
+        "tokens": 19,
+        "unknown": 0,
+        "logp": -0.95076,
+        "peak_mib": 2757.1
+      },
+      "restored": {
+        "input": "পাঁচ ঘন্টা পর আমাকে দেখে দেওয়ার জন্যে একট",
+        "status": "translated",
+        "output": "One to see me in five hours.",
+        "mt_ms": 118.27,
+        "eos": true,
+        "tokens": 10,
+        "unknown": 0,
+        "logp": -0.50316,
+        "peak_mib": 2738.8
+      }
+    }
+  },
+  {
+    "id": "alarm_1",
+    "source": "transcript",
+    "unmarked_input": "پانچ گھنٹا پر آماکے ڈیکے دیوار جنے ایکٹی ایلارم داؤ",
+    "arms": {
+      "unmarked": {
+        "input": "পাঁচ ঘন্টা পর আমাকে ডেকে দেওয়ার জন্যে একটি অ্যালার্ম দাও",
+        "status": "translated",
+        "output": "Give me an alarm to call me in five hours.",
+        "mt_ms": 151.06,
+        "eos": true,
+        "tokens": 15,
+        "unknown": 0,
+        "logp": -0.41715,
+        "peak_mib": 2747.9
+      },
+      "bangla": {
+        "input": "পাঁচ ঘন্টা পর আমাকে ডেকে দেওয়ার জন্যে একটি অ্যালার্ম দাও",
+        "status": "translated",
+        "output": "Give me an alarm to call me in five hours.",
+        "mt_ms": 153.69,
+        "eos": true,
+        "tokens": 15,
+        "unknown": 0,
+        "logp": -0.41715,
+        "peak_mib": 2747.9
+      },
+      "raw": {
+        "input": "پانچ گھنٹا پَر آماکے ڈیکے دیوار جُنّے ایکٹِی ایلارم داؤ",
+        "status": "translated",
+        "output": "Five hours a day, we're going to have to put out the alarm.",
+        "mt_ms": 221.32,
+        "eos": true,
+        "tokens": 26,
+        "unknown": 0,
+        "logp": -1.34575,
+        "peak_mib": 2766.3
+      },
+      "restored": {
+        "input": "পাঁচ ঘন্টা পর আমাকে ডেকে দেওয়ার জন্যে একটি অ্যালার্ম দাও",
+        "status": "translated",
+        "output": "Give me an alarm to call me in five hours.",
+        "mt_ms": 156.45,
+        "eos": true,
+        "tokens": 15,
+        "unknown": 0,
+        "logp": -0.41715,
+        "peak_mib": 2747.9
+      }
+    }
+  },
+  {
+    "id": "weather_0",
+    "source": "asr",
+    "unmarked_input": "آماکے آجکیر آبہاوا جاناؤ؟",
+    "arms": {
+      "bangla": {
+        "input": "আমাকে আজকের আবহাওয়া জানাও?",
+        "status": "translated",
+        "output": "Tell me about the weather today.",
+        "mt_ms": 105.45,
+        "eos": true,
+        "tokens": 8,
+        "unknown": 0,
+        "logp": -0.5236,
+        "peak_mib": 2736.1
+      },
+      "raw": {
+        "input": "آماکے آجکیر آبَہاوَا جاناؤ؟",
+        "status": "translated",
+        "output": "Do you know what the water is like?",
+        "mt_ms": 133.26,
+        "eos": true,
+        "tokens": 15,
+        "unknown": 0,
+        "logp": -1.03771,
+        "peak_mib": 2742.0
+      },
+      "restored": {
+        "input": "আমাকে আজকের আবহাওয়া জানাও?",
+        "status": "translated",
+        "output": "Tell me about the weather today.",
+        "mt_ms": 102.8,
+        "eos": true,
+        "tokens": 8,
+        "unknown": 0,
+        "logp": -0.5236,
+        "peak_mib": 2736.1
+      },
+      "unmarked": {
+        "input": "আমাকে আজকের আবহাওয়া জানাও?",
+        "status": "translated",
+        "output": "Tell me about the weather today.",
+        "mt_ms": 105.94,
+        "eos": true,
+        "tokens": 8,
+        "unknown": 0,
+        "logp": -0.5236,
+        "peak_mib": 2736.1
+      }
+    }
+  },
+  {
+    "id": "weather_0",
+    "source": "transcript",
+    "unmarked_input": "آماکے آجکیر آبہاوا جاناؤ",
+    "arms": {
+      "bangla": {
+        "input": "আমাকে আজকের আবহাওয়া জানাও",
+        "status": "translated",
+        "output": "Tell me about the weather today.",
+        "mt_ms": 107.93,
+        "eos": true,
+        "tokens": 7,
+        "unknown": 0,
+        "logp": -0.48681,
+        "peak_mib": 2736.0
+      },
+      "raw": {
+        "input": "آماکے آجکیر آبَہاوَا جاناؤ",
+        "status": "translated",
+        "output": "\"We have seen the great waters of the sea.",
+        "mt_ms": 146.58,
+        "eos": true,
+        "tokens": 14,
+        "unknown": 0,
+        "logp": -1.94702,
+        "peak_mib": 2747.9
+      },
+      "restored": {
+        "input": "আমাকে আজকের আবহাওয়া জানাও",
+        "status": "translated",
+        "output": "Tell me about the weather today.",
+        "mt_ms": 105.26,
+        "eos": true,
+        "tokens": 7,
+        "unknown": 0,
+        "logp": -0.48681,
+        "peak_mib": 2736.0
+      },
+      "unmarked": {
+        "input": "আমাকে আজকের আবহাওয়া জানাও",
+        "status": "translated",
+        "output": "Tell me about the weather today.",
+        "mt_ms": 109.56,
+        "eos": true,
+        "tokens": 7,
+        "unknown": 0,
+        "logp": -0.48681,
+        "peak_mib": 2736.0
+      }
+    }
+  },
+  {
+    "id": "weather_1",
+    "source": "asr",
+    "unmarked_input": "آمار کی آج رینکوٹ لاگبے؟",
+    "arms": {
+      "raw": {
+        "input": "آمار کِی آج رینکوٹ لاگبے؟",
+        "status": "translated",
+        "output": "Are you ready for the rainbow?",
+        "mt_ms": 120.64,
+        "eos": true,
+        "tokens": 11,
+        "unknown": 0,
+        "logp": -1.25999,
+        "peak_mib": 2738.8
+      },
+      "restored": {
+        "input": "আমার কি আজ রেনকোট লাগবে?",
+        "status": "translated",
+        "output": "Do I need a raincoat today?",
+        "mt_ms": 130.32,
+        "eos": true,
+        "tokens": 9,
+        "unknown": 0,
+        "logp": -0.30072,
+        "peak_mib": 2741.7
+      },
+      "unmarked": {
+        "input": null,
+        "status": "ambiguous"
+      },
+      "bangla": {
+        "input": "আমার কি আজ রেনকোট লাগবে?",
+        "status": "translated",
+        "output": "Do I need a raincoat today?",
+        "mt_ms": 130.18,
+        "eos": true,
+        "tokens": 9,
+        "unknown": 0,
+        "logp": -0.30072,
+        "peak_mib": 2741.7
+      }
+    }
+  },
+  {
+    "id": "weather_1",
+    "source": "transcript",
+    "unmarked_input": "آمار کی آج رینکوٹ لاگبے",
+    "arms": {
+      "raw": {
+        "input": "آمار کِی آج رینکوٹ لاگبے",
+        "status": "translated",
+        "output": "آمار کی کی آج رینکوٹ لاگبے",
+        "mt_ms": 128.04,
+        "eos": true,
+        "tokens": 10,
+        "unknown": 0,
+        "logp": -0.97224,
+        "peak_mib": 2741.8
+      },
+      "restored": {
+        "input": "আমার কি আজ রেনকোট লাগবে",
+        "status": "translated",
+        "output": "Do I need a raincoat today?",
+        "mt_ms": 131.3,
+        "eos": true,
+        "tokens": 8,
+        "unknown": 0,
+        "logp": -0.3449,
+        "peak_mib": 2741.7
+      },
+      "unmarked": {
+        "input": null,
+        "status": "ambiguous"
+      },
+      "bangla": {
+        "input": "আমার কি আজ রেনকোট লাগবে",
+        "status": "translated",
+        "output": "Do I need a raincoat today?",
+        "mt_ms": 130.52,
+        "eos": true,
+        "tokens": 8,
+        "unknown": 0,
+        "logp": -0.3449,
+        "peak_mib": 2741.7
+      }
+    }
+  },
+  {
+    "id": "query_0",
+    "source": "asr",
+    "unmarked_input": "تمی کی بولتے پاربے آمی کی کی ایلام سیٹ کرے",
+    "arms": {
+      "restored": {
+        "input": "তুমি কি বলতে পারবে আমি কি কি অ্যালাম সেট করে",
+        "status": "translated",
+        "output": "Can you tell me what I set the alarm for?",
+        "mt_ms": 152.37,
+        "eos": true,
+        "tokens": 13,
+        "unknown": 0,
+        "logp": -0.42389,
+        "peak_mib": 2747.9
+      },
+      "unmarked": {
+        "input": null,
+        "status": "ambiguous"
+      },
+      "bangla": {
+        "input": "তুমি কি বলতে পারবে আমি কি কি অ্যালাম সেট করে",
+        "status": "translated",
+        "output": "Can you tell me what I set the alarm for?",
+        "mt_ms": 155.88,
+        "eos": true,
+        "tokens": 13,
+        "unknown": 0,
+        "logp": -0.42389,
+        "peak_mib": 2747.9
+      },
+      "raw": {
+        "input": "تُمِی کِی بولتے پاربے آمِی کِی کِی ایلام سیٹ کُرے",
+        "status": "translated",
+        "output": "You are talking about the party.",
+        "mt_ms": 107.6,
+        "eos": true,
+        "tokens": 28,
+        "unknown": 0,
+        "logp": -1.72206,
+        "peak_mib": 2737.0
+      }
+    }
+  },
+  {
+    "id": "query_0",
+    "source": "transcript",
+    "unmarked_input": "تمی کی بولتے پاربے آمی کی کی ایلارم سیٹ کریچھی",
+    "arms": {
+      "restored": {
+        "input": "তুমি কি বলতে পারবে আমি কী কী অ্যালার্ম সেট করেছি",
+        "status": "translated",
+        "output": "Can you tell me what alarm I set?",
+        "mt_ms": 130.53,
+        "eos": true,
+        "tokens": 14,
+        "unknown": 0,
+        "logp": -0.35225,
+        "peak_mib": 2741.9
+      },
+      "unmarked": {
+        "input": null,
+        "status": "ambiguous"
+      },
+      "bangla": {
+        "input": "তুমি কি বলতে পারবে আমি কী কী অ্যালার্ম সেট করেছি",
+        "status": "translated",
+        "output": "Can you tell me what alarm I set?",
+        "mt_ms": 132.47,
+        "eos": true,
+        "tokens": 14,
+        "unknown": 0,
+        "logp": -0.35225,
+        "peak_mib": 2741.9
+      },
+      "raw": {
+        "input": "تُمِی کِی بولتے پاربے آمِی کی کی ایلارم سیٹ کُریچھِی",
+        "status": "translated",
+        "output": "You're talking to a paramedic.",
+        "mt_ms": 138.31,
+        "eos": true,
+        "tokens": 28,
+        "unknown": 0,
+        "logp": -1.34754,
+        "peak_mib": 2745.6
+      }
+    }
+  },
+  {
+    "id": "query_1",
+    "source": "asr",
+    "unmarked_input": "کال شکالیر جنو پون شموئیر ایلام دیوا ہویچھ",
+    "arms": {
+      "unmarked": {
+        "input": null,
+        "status": "ambiguous"
+      },
+      "bangla": {
+        "input": "কাল সকালের জন্য পোন সময়ের এলাম দেওয়া হয়েছ",
+        "status": "translated",
+        "output": "You're scheduled for tomorrow morning.",
+        "mt_ms": 132.14,
+        "eos": true,
+        "tokens": 13,
+        "unknown": 0,
+        "logp": -0.87778,
+        "peak_mib": 2741.9
+      },
+      "raw": {
+        "input": "کال شَکالیر جُنّو پون شَمَوئیر ایلامْ دیوا ہویچھ",
+        "status": "translated",
+        "output": "Cal Shakalir Junnu Pon Sham'uier Elam Divya Hwych",
+        "mt_ms": 230.76,
+        "eos": true,
+        "tokens": 26,
+        "unknown": 0,
+        "logp": -1.29131,
+        "peak_mib": 2769.3
+      },
+      "restored": {
+        "input": "কাল সকালের জন্য পোন সময়ের এলাম দেওয়া হয়েছ",
+        "status": "translated",
+        "output": "You're scheduled for tomorrow morning.",
+        "mt_ms": 126.81,
+        "eos": true,
+        "tokens": 13,
+        "unknown": 0,
+        "logp": -0.87778,
+        "peak_mib": 2741.9
+      }
+    }
+  },
+  {
+    "id": "query_1",
+    "source": "transcript",
+    "unmarked_input": "کال شکالیر جنو کون شموئیر ایلارم دیوا ہویچھے",
+    "arms": {
+      "unmarked": {
+        "input": "কাল সকালের জন্য কোন সময়ের অ্যালার্ম দেওয়া হয়েছে",
+        "status": "translated",
+        "output": "What time alarm was issued for tomorrow morning?",
+        "mt_ms": 127.0,
+        "eos": true,
+        "tokens": 13,
+        "unknown": 0,
+        "logp": -0.97864,
+        "peak_mib": 2741.9
+      },
+      "bangla": {
+        "input": "কাল সকালের জন্য কোন সময়ের অ্যালার্ম দেওয়া হয়েছে",
+        "status": "translated",
+        "output": "What time alarm was issued for tomorrow morning?",
+        "mt_ms": 128.9,
+        "eos": true,
+        "tokens": 13,
+        "unknown": 0,
+        "logp": -0.97864,
+        "peak_mib": 2741.9
+      },
+      "raw": {
+        "input": "کال شَکالیر جُنّو کون شَمَوئیر ایلارم دیوا ہویچھے",
+        "status": "translated",
+        "output": "Cal Shakalir Junu Kun Shamuir Elarm Divya Hiveshe",
+        "mt_ms": 231.72,
+        "eos": true,
+        "tokens": 25,
+        "unknown": 0,
+        "logp": -1.21428,
+        "peak_mib": 2769.3
+      },
+      "restored": {
+        "input": "কাল সকালের জন্য কোন সময়ের অ্যালার্ম দেওয়া হয়েছে",
+        "status": "translated",
+        "output": "What time alarm was issued for tomorrow morning?",
+        "mt_ms": 130.38,
+        "eos": true,
+        "tokens": 13,
+        "unknown": 0,
+        "logp": -0.97864,
+        "peak_mib": 2741.9
+      }
+    }
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU, 610.91, 12227, 0, 0",
+  "torch": "2.12.0.dev20260408+cu128",
+  "cuda": "12.8",
+  "python": "3.12.10",
+  "mt": "nllb-200-distilled-600M",
+  "revision": "f8d333a098d19b4fd9a8b18f94170487ad3f821d",
+  "language": {
+    "bn": "ben_Beng",
+    "en": "eng_Latn"
+  },
+  "seed": 1729
+}

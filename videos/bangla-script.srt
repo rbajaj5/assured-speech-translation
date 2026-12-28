@@ -1,0 +1,83 @@
+1
+00:00:00,200 --> 00:00:05,981
+Listen to this question from West Bengal. Is the speaker asking about a raincoat, or a rainbow?
+
+2
+00:00:06,617 --> 00:00:12,249
+[West Bengal] আমার কি আজ রেনকোট লাগবে / Will I need a raincoat today?
+
+3
+00:00:13,117 --> 00:00:22,034
+The speaker asks about needing a raincoat today. Look what happened when the same recognizer output reached the text translator in two different spellings.
+
+4
+00:00:22,658 --> 00:00:31,832
+This is a hypothetical spelling in Perso-Arabic letters. Nastaliq is how we display those letters. The model reads characters, not the font.
+
+5
+00:00:32,492 --> 00:00:41,921
+We kept all twelve Bengali recordings, the English speech candidates, and the arrival times fixed. Only the text sent to a second translator changed.
+
+6
+00:00:42,575 --> 00:00:46,372
+Here is a full sentence from Bangladesh. Listen for the cooking time.
+
+7
+00:00:47,033 --> 00:00:51,333
+[Bangladesh] ১৫-২০ মিনিট রান্না করুন / Cook it for fifteen to twenty minutes.
+
+8
+00:00:52,200 --> 00:01:00,584
+Using the published transcript, the model kept the time range in both versions. But only the Bengali script gave a clear instruction to cook.
+
+9
+00:01:01,242 --> 00:01:12,378
+A small dictionary can reverse our spelling exactly. Across twelve transcripts and twelve speech recognition outputs, that reproduced every original translation, including mistakes.
+
+10
+00:01:13,033 --> 00:01:23,188
+Take away the vowel marks and two different Bengali spellings can collapse into one. Our dictionary refuses to guess. The raincoat question is one of those cases.
+
+11
+00:01:23,825 --> 00:01:30,630
+Now listen to a weather request. Imagine the raincoat question replaces it while the translation waits to play.
+
+12
+00:01:31,283 --> 00:01:33,905
+[West Bengal] আমাকে আজকের আবহাওয়া জানাও / Tell me today's weather.
+
+13
+00:01:34,783 --> 00:01:45,301
+Both players wait one point two seconds. With the text restored, the timer plays the old request. The queue sees a correction coming and waits for the raincoat question.
+
+14
+00:01:52,252 --> 00:01:54,874
+[West Bengal] আমাকে আজকের আবহাওয়া জানাও / Tell me today's weather.
+
+15
+00:01:58,762 --> 00:02:04,394
+[West Bengal] আমার কি আজ রেনকোট লাগবে / Will I need a raincoat today?
+
+16
+00:02:05,450 --> 00:02:12,767
+With the raw spelling, neither request passes the language check. No queue rule can rescue a message that never gets admitted.
+
+17
+00:02:13,408 --> 00:02:26,784
+Across six thousand, one hundred and forty four simulated schedules, the original Bengali and the restored text gave the same results. Checking the queue cut stale plays from four hundred and eighteen to seventy five.
+
+18
+00:02:27,408 --> 00:02:37,200
+That meant a hundred and ninety more final matches, but also a hundred and fifty three more silent outcomes. All the extra matches came from the two weather requests.
+
+19
+00:02:37,825 --> 00:02:45,889
+The raw spelling produced zero stale plays because it produced zero plays of any kind. That is a service failure, not a safety win.
+
+20
+00:02:46,533 --> 00:02:54,171
+This tests one translator configured for Bengali script. It doesn't compare communities or prove one writing system is better.
+
+21
+00:02:54,825 --> 00:02:59,817
+Check the spelling before translation, the meaning before release, and the queue before playback.

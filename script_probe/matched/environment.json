@@ -1,0 +1,17 @@
+{
+  "device": "cuda",
+  "hashes": {
+    "script_probe/spelling.py": "3c5d3ebea6eef3d8987d40c2b466a36743ade66c77fe0c654f1e067cd0b12b26",
+    "script_probe/translate.py": "884d529c30a513755702ec7e37272e10e7e12852c3859b88bc796e479fcd42a4",
+    "script_probe/replay.py": "fa28ea7bd69c91e8a650d7a96bdbb7f017a6926093f708617abba5aa5c9fcd52",
+    "script_probe/run/environment.json": "53c34f916c10f294ccfa4d738feb99b832228e41a02e1afdbf9d67d85fb4ab66",
+    "script_probe/run/translations.json": "99c9ea08f514d7826fbab8eef6e7a51938c1b93a07e2cf2ea2b080bb336a7cd2",
+    "sentences/matched/results.json": "e3963bfca2bdf980967a0a776ab110316139d1e2e88a2c0b28324777ac584c77",
+    "sentences/replay.py": "991b674e4ea14c1ed2ef629162c0dbb48a2c39c20f4958860bc1f45d6f89a0d7",
+    "regional/replay.py": "891428926ddb6d929d10a93130296c3d2b0199f2cb03c5dfdc6e236d5b8c2a1e",
+    "pilot.py": "27ac33193e52b1b7263989bb0cc2652b7c31b2473f1831c6f56595a1e1bbad3c"
+  },
+  "gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+  "torch": "2.12.0.dev20260408+cu128",
+  "cuda": "12.8"
+}

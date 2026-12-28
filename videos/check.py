@@ -11,6 +11,7 @@ parser=argparse.ArgumentParser()
 group=parser.add_mutually_exclusive_group()
 group.add_argument("--human",action="store_true")
 group.add_argument("--sentences",action="store_true")
+group.add_argument("--script",action="store_true")
 args=parser.parse_args()
 human=args.human
 movie=D/("bangla-human.mp4" if human else "bangla-queue.mp4")
@@ -20,7 +21,14 @@ if args.sentences:
     movie=D/"bangla-sentences.mp4"
     timeline=D/"sentence-timeline.json"
     narrations,excerpts=15,8
+if args.script:
+    movie=D/"bangla-script.mp4"
+    timeline=D/"script-timeline.json"
+    narrations,excerpts=16,5
 cues=json.loads(timeline.read_text(encoding="utf8"))
+if args.script:
+    assert [Path(x["source"]).stem for x in cues if x["source"]!="Kokoro"]==[
+        "weather_1","cook_1","weather_0","weather_0","weather_1"]
 if args.sentences:
     assert [Path(x["source"]).stem for x in cues if x["source"]!="Kokoro"]==[
         "mix_1","weather_0","weather_1","weather_0","weather_1","cook_0","cook_1","query_1"]
