@@ -1,0 +1,86 @@
+{
+  "device": "NVIDIA GeForce RTX 5070 Ti Laptop GPU, 610.91, 12227, 0, 0",
+  "whisper_medium": "345ae4da62f9b3d59415adc60127b97c714f32e89e936602e85993674d08dcb1",
+  "rows": [
+    {
+      "id": "date_0_A",
+      "heard": "January 26th.",
+      "logp": -0.24676,
+      "no_speech": 0.16699,
+      "ms": 220.66,
+      "peak_mib": 3195.6
+    },
+    {
+      "id": "date_0_B",
+      "heard": "January 26th.",
+      "logp": -0.19832,
+      "no_speech": 0.23219,
+      "ms": 219.73,
+      "peak_mib": 3195.6
+    },
+    {
+      "id": "date_1_A",
+      "heard": "February 14th.",
+      "logp": -0.5348,
+      "no_speech": 0.30369,
+      "ms": 219.81,
+      "peak_mib": 3195.6
+    },
+    {
+      "id": "date_1_B",
+      "heard": "February 14,",
+      "logp": -0.58282,
+      "no_speech": 0.34411,
+      "ms": 193.24,
+      "peak_mib": 3195.6
+    },
+    {
+      "id": "city_0_A",
+      "heard": "the city of London.",
+      "logp": -0.29839,
+      "no_speech": 0.02536,
+      "ms": 246.89,
+      "peak_mib": 3195.6
+    },
+    {
+      "id": "city_0_B",
+      "heard": "London is the capital of England.",
+      "logp": -0.02646,
+      "no_speech": 0.01375,
+      "ms": 301.88,
+      "peak_mib": 3195.6
+    },
+    {
+      "id": "city_1_A",
+      "heard": "the city of Dubai.",
+      "logp": -0.22053,
+      "no_speech": 0.04556,
+      "ms": 263.82,
+      "peak_mib": 3195.6
+    },
+    {
+      "id": "city_1_B",
+      "heard": "the city of Dubai.",
+      "logp": -0.20091,
+      "no_speech": 0.06903,
+      "ms": 253.76,
+      "peak_mib": 3195.6
+    },
+    {
+      "id": "water_0_A",
+      "heard": "Walter.",
+      "logp": -0.58852,
+      "no_speech": 0.07401,
+      "ms": 179.48,
+      "peak_mib": 3195.6
+    },
+    {
+      "id": "water_0_B",
+      "heard": "After a while, the water boiled.",
+      "logp": -0.07394,
+      "no_speech": 0.00346,
+      "ms": 323.02,
+      "peak_mib": 3195.6
+    }
+  ]
+}

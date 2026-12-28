@@ -5,15 +5,25 @@ from pathlib import Path
 import numpy as np
 
 D=Path("videos")
-movie=D/"bangla-queue.mp4"
-cues=json.loads((D/"timeline.json").read_text(encoding="utf8"))
+import argparse
+
+parser=argparse.ArgumentParser()
+parser.add_argument("--human",action="store_true")
+human=parser.parse_args().human
+movie=D/("bangla-human.mp4" if human else "bangla-queue.mp4")
+timeline=D/("human-timeline.json" if human else "timeline.json")
+cues=json.loads(timeline.read_text(encoding="utf8"))
+narrations,excerpts=(17,12) if human else (16,8)
+if human:
+    assert {x["source"] for x in cues if x["source"]!="Kokoro"}=={
+           p.as_posix() for p in Path("human/recordings/source/inputs").glob("*.wav")}
 meta=json.loads(subprocess.check_output(["ffprobe","-v","error","-show_streams",
                                          "-of","json",str(movie)]))
 vid,snd=meta["streams"]
 assert vid["codec_name"]=="h264" and vid["width"]==1920 and vid["height"]==1080
 assert vid["r_frame_rate"]=="24/1" and snd["codec_name"]=="aac"
 assert abs(float(vid["duration"])-float(snd["duration"]))<.05
-assert len(cues)==24 and float(vid["duration"])>cues[-1]["stop_s"]
+assert len(cues)==narrations+excerpts and float(vid["duration"])>cues[-1]["stop_s"]
 assert all(a["stop_s"]<b["start_s"] for a,b in zip(cues,cues[1:]))
 
 def pcm(path):
@@ -36,6 +46,6 @@ for row in cues:
               for i in range(-3,4))
     print(row["source"],round(score,5))
     correlations.append(score)
-assert len(correlations)==8 and min(correlations)>.97
+assert len(correlations)==excerpts and min(correlations)>.97
 subprocess.run(["ffmpeg","-v","error","-xerror","-i",str(movie),"-f","null","-"],check=True)
-print(vid["nb_frames"],"frames",vid["duration"],"seconds; 16 narration segments and 8 clips verified")
+print(vid["nb_frames"],"frames",vid["duration"],f"seconds; {narrations} narration segments and {excerpts} clips verified")

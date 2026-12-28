@@ -1,0 +1,237 @@
+[
+  {
+    "id": "date_0_A",
+    "agent": "A",
+    "src": "bn",
+    "tgt": "en",
+    "topic": "date",
+    "version": 0,
+    "label": "২৬ জানুয়ারি",
+    "reference": "January 26",
+    "expected": "jan26",
+    "origin": {
+      "corpus": "OpenSLR 53",
+      "utterance": "07ef10a31c",
+      "region": "Bangladesh",
+      "license": "CC BY-SA 4.0"
+    },
+    "cut_s": [
+      0.53,
+      1.87
+    ],
+    "source_wav_sha256": "c097967f407f2503a7b75d8b8b79f7820b59bbd9458bd91b66ebf1b6783ad40b",
+    "replay": true
+  },
+  {
+    "id": "date_0_B",
+    "agent": "B",
+    "src": "bn",
+    "tgt": "en",
+    "topic": "date",
+    "version": 0,
+    "label": "২৬ জানুয়ারি",
+    "reference": "January 26",
+    "expected": "jan26",
+    "origin": {
+      "corpus": "IndicVoices-R Bengali",
+      "train_row": 1390,
+      "revision": "0540449f8721bea30e02d43fc8af02703d942023",
+      "region": "West Bengal",
+      "license": "CC BY 4.0"
+    },
+    "cut_s": [
+      5.45,
+      7.13
+    ],
+    "source_wav_sha256": "ba735d1e5e1983934fb2a5ebbfb720e5ea7523539493945e64b6959228b76156",
+    "replay": true
+  },
+  {
+    "id": "date_1_A",
+    "agent": "A",
+    "src": "bn",
+    "tgt": "en",
+    "topic": "date",
+    "version": 1,
+    "label": "১৪ ফেব্রুয়ারি",
+    "reference": "February 14",
+    "expected": "feb14",
+    "origin": {
+      "corpus": "OpenSLR 53",
+      "utterance": "9c4b61f347",
+      "region": "Bangladesh",
+      "license": "CC BY-SA 4.0"
+    },
+    "cut_s": [
+      0.74,
+      1.82
+    ],
+    "source_wav_sha256": "556e7a3dc642a7bc361749d840c7b83331a72bc133eeec87ce4fc00d4c0c6fd7",
+    "replay": true
+  },
+  {
+    "id": "date_1_B",
+    "agent": "B",
+    "src": "bn",
+    "tgt": "en",
+    "topic": "date",
+    "version": 1,
+    "label": "১৪ ফেব্রুয়ারি",
+    "reference": "February 14",
+    "expected": "feb14",
+    "origin": {
+      "corpus": "IndicVoices-R Bengali",
+      "train_row": 1390,
+      "revision": "0540449f8721bea30e02d43fc8af02703d942023",
+      "region": "West Bengal",
+      "license": "CC BY 4.0"
+    },
+    "cut_s": [
+      7.18,
+      8.681
+    ],
+    "source_wav_sha256": "ba735d1e5e1983934fb2a5ebbfb720e5ea7523539493945e64b6959228b76156",
+    "replay": true
+  },
+  {
+    "id": "city_0_A",
+    "agent": "A",
+    "src": "bn",
+    "tgt": "en",
+    "topic": "city",
+    "version": 0,
+    "label": "লন্ডন",
+    "reference": "London",
+    "expected": "london",
+    "origin": {
+      "corpus": "OpenSLR 53",
+      "utterance": "8acfd266f9",
+      "region": "Bangladesh",
+      "license": "CC BY-SA 4.0"
+    },
+    "cut_s": [
+      1.33,
+      2.44
+    ],
+    "source_wav_sha256": "7436280ca114ad7c051ef2ac007c0b1ef26ae8ce6c2f5364a828670f5d366b3b",
+    "replay": true
+  },
+  {
+    "id": "city_0_B",
+    "agent": "B",
+    "src": "bn",
+    "tgt": "en",
+    "topic": "city",
+    "version": 0,
+    "label": "লন্ডন",
+    "reference": "London",
+    "expected": "london",
+    "origin": {
+      "corpus": "IndicVoices-R Bengali",
+      "train_row": 2408,
+      "revision": "0540449f8721bea30e02d43fc8af02703d942023",
+      "region": "West Bengal",
+      "license": "CC BY 4.0"
+    },
+    "cut_s": [
+      0,
+      0.85
+    ],
+    "source_wav_sha256": "ae3ddc230ca5c1197aa346d8b57241a61834d9e53d6b6ac7b698adc4f23dc91e",
+    "replay": true
+  },
+  {
+    "id": "city_1_A",
+    "agent": "A",
+    "src": "bn",
+    "tgt": "en",
+    "topic": "city",
+    "version": 1,
+    "label": "দুবাই",
+    "reference": "Dubai",
+    "expected": "dubai",
+    "origin": {
+      "corpus": "OpenSLR 53",
+      "utterance": "4ef004d30b",
+      "region": "Bangladesh",
+      "license": "CC BY-SA 4.0"
+    },
+    "cut_s": [
+      0.53,
+      1.41
+    ],
+    "source_wav_sha256": "7e4acd95d01b893b1c1072d86d6a6af255ef533e0ad2d17e5de2c615e871e76a",
+    "replay": true
+  },
+  {
+    "id": "city_1_B",
+    "agent": "B",
+    "src": "bn",
+    "tgt": "en",
+    "topic": "city",
+    "version": 1,
+    "label": "দুবাই",
+    "reference": "Dubai",
+    "expected": "dubai",
+    "origin": {
+      "corpus": "IndicVoices-R Bengali",
+      "train_row": 2408,
+      "revision": "0540449f8721bea30e02d43fc8af02703d942023",
+      "region": "West Bengal",
+      "license": "CC BY 4.0"
+    },
+    "cut_s": [
+      0.91,
+      1.91
+    ],
+    "source_wav_sha256": "ae3ddc230ca5c1197aa346d8b57241a61834d9e53d6b6ac7b698adc4f23dc91e",
+    "replay": true
+  },
+  {
+    "id": "water_0_A",
+    "agent": "A",
+    "src": "bn",
+    "tgt": "en",
+    "topic": "water",
+    "version": 0,
+    "label": "পানি",
+    "reference": "Water",
+    "expected": null,
+    "origin": {
+      "corpus": "OpenSLR 53",
+      "utterance": "491d909405",
+      "region": "Bangladesh",
+      "license": "CC BY-SA 4.0"
+    },
+    "cut_s": [
+      0.95,
+      1.86
+    ],
+    "source_wav_sha256": "7cf45113e2803e9c22c77ee945b4ddaf18cb6113c34afa821f5d9573c8a12c9a",
+    "replay": false
+  },
+  {
+    "id": "water_0_B",
+    "agent": "B",
+    "src": "bn",
+    "tgt": "en",
+    "topic": "water",
+    "version": 0,
+    "label": "কিছুক্ষণ জল ফোটার পর",
+    "reference": "After the water boils for a while",
+    "expected": null,
+    "origin": {
+      "corpus": "IndicVoices-R Bengali",
+      "train_row": 360,
+      "revision": "0540449f8721bea30e02d43fc8af02703d942023",
+      "region": "West Bengal",
+      "license": "CC BY 4.0"
+    },
+    "cut_s": [
+      0,
+      1.75
+    ],
+    "source_wav_sha256": "18abba8e76d642f43789e5766ce50a5ba282f066afd16d5d5609eedb949789ec",
+    "replay": false
+  }
+]

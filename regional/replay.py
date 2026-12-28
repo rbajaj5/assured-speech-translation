@@ -163,8 +163,8 @@ def summarize(outputs):
                 played=len(times),median_play_ms=statistics.median(times) if times else None)
 
 
-def evaluate(folder,device):
-    versions,cases = load_evidence(folder)
+def compare(versions,device):
+    """Use identical profiles, tapes and playback rules for either speech collection."""
     scenes = list(SCENARIOS)
     topics = list(versions)
     trace = [(s,k,i) for s in scenes for k in topics for i in range(TRIALS)]
@@ -186,6 +186,15 @@ def evaluate(folder,device):
                 continue
             examples.append(dict(kind=kind,index=i,initial=i%2,inputs=rows[j],
                 outcomes={a:(OUTCOMES[v[j][0]],v[j][1]) for a,v in outputs.items()}))
+    summary = dict(seed=SEED,draws=TRIALS,wait_ms=DELTA,never=NEVER,profiles=SCENARIOS,
+                   policies=POLICIES,sha256_tapes=hashlib.sha256(json.dumps(rows).encode()).hexdigest(),
+                   by_profile=summaries)
+    return summary,examples
+
+
+def evaluate(folder,device):
+    versions,cases = load_evidence(folder)
+    summary,examples = compare(versions,device)
     methods = {}
     for agent in ["A","B"]:
         chosen = [r for r in cases if r["agent"]==agent]
@@ -194,9 +203,7 @@ def evaluate(folder,device):
             methods[agent][name] = dict(n=len(sub),
                  **{k:sum(r[k] for r in sub) for k in ("text_ok","target_ok","heard_ok","pair_pass")},
                  **{k:round(statistics.median(r[k] for r in sub),2) for k in ("speech_ms","read_ms","text_ms")})
-    summary = dict(seed=SEED,draws=TRIALS,wait_ms=DELTA,never=NEVER,profiles=SCENARIOS,
-                   policies=POLICIES,sha256_tapes=hashlib.sha256(json.dumps(rows).encode()).hexdigest(),
-                   methods=methods,by_profile=summaries)
+    summary["methods"] = methods
     return summary,cases,examples
 
 

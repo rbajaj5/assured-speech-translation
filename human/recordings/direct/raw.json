@@ -1,0 +1,179 @@
+[
+  {
+    "id": "date_0_A",
+    "target": "January 26",
+    "direct_ms": 347.01,
+    "ids": [
+      3,
+      256022,
+      14789,
+      3293,
+      3
+    ],
+    "eos": true,
+    "peak_allocated_mib": 3545.1,
+    "peak_reserved_mib": 3560.0,
+    "input_sha256": "ba16a2bd2e44570f8362788403c95f15d54f0532a0b4764d6f9bb192691659c7"
+  },
+  {
+    "id": "date_0_B",
+    "target": "January 26",
+    "direct_ms": 376.86,
+    "ids": [
+      3,
+      256022,
+      14789,
+      3293,
+      3
+    ],
+    "eos": true,
+    "peak_allocated_mib": 3546.4,
+    "peak_reserved_mib": 3560.0,
+    "input_sha256": "8f17a926bb94a2466837cf0cf32c8a1a5e163a1b34f5d2996d327b20b9ae3e1b"
+  },
+  {
+    "id": "date_1_A",
+    "target": "February 14",
+    "direct_ms": 382.76,
+    "ids": [
+      3,
+      256022,
+      16173,
+      1444,
+      3
+    ],
+    "eos": true,
+    "peak_allocated_mib": 3544.1,
+    "peak_reserved_mib": 3560.0,
+    "input_sha256": "9309263a793f12ec8bfa6cfdd235ffaf4c3d7190ece3ee800380be22cca14376"
+  },
+  {
+    "id": "date_1_B",
+    "target": "February 14",
+    "direct_ms": 352.1,
+    "ids": [
+      3,
+      256022,
+      16173,
+      1444,
+      3
+    ],
+    "eos": true,
+    "peak_allocated_mib": 3545.7,
+    "peak_reserved_mib": 3560.0,
+    "input_sha256": "7dbc49ebfa9ff6da6da1e1923fce69249b97c500236e92e5e7608e0fa8d3c326"
+  },
+  {
+    "id": "city_0_A",
+    "target": "The city of London",
+    "direct_ms": 455.05,
+    "ids": [
+      3,
+      256022,
+      1078,
+      32432,
+      290,
+      9097,
+      3
+    ],
+    "eos": true,
+    "peak_allocated_mib": 3546.6,
+    "peak_reserved_mib": 3562.0,
+    "input_sha256": "fd5c2c3450dff7f922ade5765b3abf2b79e8fc6ddca1fe0534fd6a7f2a8bcf75"
+  },
+  {
+    "id": "city_0_B",
+    "target": "London is the capital of England.",
+    "direct_ms": 540.73,
+    "ids": [
+      3,
+      256022,
+      9097,
+      254,
+      321,
+      19787,
+      290,
+      14079,
+      247676,
+      3
+    ],
+    "eos": true,
+    "peak_allocated_mib": 3548.9,
+    "peak_reserved_mib": 3564.0,
+    "input_sha256": "b464814d775dc3f95b15afabb69da2a8c5b8530bf0f6489081530d0364193188"
+  },
+  {
+    "id": "city_1_A",
+    "target": "The city of Dubai",
+    "direct_ms": 511.91,
+    "ids": [
+      3,
+      256022,
+      1078,
+      32432,
+      290,
+      45649,
+      3
+    ],
+    "eos": true,
+    "peak_allocated_mib": 3545.6,
+    "peak_reserved_mib": 3564.0,
+    "input_sha256": "8511141858403e07f84f161b3783db04c6d535f60c62e109a9cdfd6e79f292db"
+  },
+  {
+    "id": "city_1_B",
+    "target": "The city of Dubai",
+    "direct_ms": 428.88,
+    "ids": [
+      3,
+      256022,
+      1078,
+      32432,
+      290,
+      45649,
+      3
+    ],
+    "eos": true,
+    "peak_allocated_mib": 3546.1,
+    "peak_reserved_mib": 3564.0,
+    "input_sha256": "6fe1beac8b4f16296c645e4dbf8debc5f797c6bd0a2cae5fd33a3eef41bc0f8f"
+  },
+  {
+    "id": "water_0_A",
+    "target": "Water",
+    "direct_ms": 461.85,
+    "ids": [
+      3,
+      256022,
+      41080,
+      3
+    ],
+    "eos": true,
+    "peak_allocated_mib": 3542.4,
+    "peak_reserved_mib": 3564.0,
+    "input_sha256": "2fe410167fd9ded7538ae000e21da49777284b00580bb0a58cc13796248cc093"
+  },
+  {
+    "id": "water_0_B",
+    "target": "After a while, the water boiled.",
+    "direct_ms": 626.4,
+    "ids": [
+      3,
+      256022,
+      40941,
+      10,
+      45395,
+      247681,
+      321,
+      23621,
+      1109,
+      106825,
+      247676,
+      3
+    ],
+    "eos": true,
+    "peak_allocated_mib": 3554.5,
+    "peak_reserved_mib": 3568.0,
+    "input_sha256": "4e27560007dbc52911e5a2fcdb35824deddb3ab110902ac6f74210d8b37de6e2"
+  }
+]

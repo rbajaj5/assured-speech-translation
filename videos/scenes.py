@@ -158,7 +158,7 @@ def render():
         return
     now=time.perf_counter()
     p=subprocess.Popen(["ffmpeg","-y","-v","error","-f","rawvideo","-pix_fmt","rgb24","-s","1920x1080",
-        "-r",str(F),"-i","-","-i",str(WORK/"mix.wav"),"-c:v","libx264","-threads","5","-preset","veryfast",
+        "-r",str(F),"-i","-","-i",str(WORK/(NAME+".wav")),"-c:v","libx264","-threads","5","-preset","veryfast",
         "-crf","17","-pix_fmt","yuv420p","-c:a","aac","-b:a","160k","-movflags","+faststart",
         "-metadata","title=Which number should play? | Bengali speech and queue-aware translation",
         str(D/(NAME+".mp4"))],stdin=subprocess.PIPE)

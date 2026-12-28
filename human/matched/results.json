@@ -1,0 +1,2238 @@
+{
+  "cases": [
+    {
+      "id": "date_0_A",
+      "target": "January 26",
+      "heard": "January 26th.",
+      "eos": true,
+      "expected": "jan26",
+      "translate_ms": 347.01,
+      "readback_ms": 220.66,
+      "slot_pass": true,
+      "strict_pass": true
+    },
+    {
+      "id": "date_0_B",
+      "target": "January 26",
+      "heard": "January 26th.",
+      "eos": true,
+      "expected": "jan26",
+      "translate_ms": 376.86,
+      "readback_ms": 219.73,
+      "slot_pass": true,
+      "strict_pass": true
+    },
+    {
+      "id": "date_1_A",
+      "target": "February 14",
+      "heard": "February 14th.",
+      "eos": true,
+      "expected": "feb14",
+      "translate_ms": 382.76,
+      "readback_ms": 219.81,
+      "slot_pass": true,
+      "strict_pass": true
+    },
+    {
+      "id": "date_1_B",
+      "target": "February 14",
+      "heard": "February 14,",
+      "eos": true,
+      "expected": "feb14",
+      "translate_ms": 352.1,
+      "readback_ms": 193.24,
+      "slot_pass": true,
+      "strict_pass": true
+    },
+    {
+      "id": "city_0_A",
+      "target": "The city of London",
+      "heard": "the city of London.",
+      "eos": true,
+      "expected": "london",
+      "translate_ms": 455.05,
+      "readback_ms": 246.89,
+      "slot_pass": true,
+      "strict_pass": false
+    },
+    {
+      "id": "city_0_B",
+      "target": "London is the capital of England.",
+      "heard": "London is the capital of England.",
+      "eos": true,
+      "expected": "london",
+      "translate_ms": 540.73,
+      "readback_ms": 301.88,
+      "slot_pass": true,
+      "strict_pass": false
+    },
+    {
+      "id": "city_1_A",
+      "target": "The city of Dubai",
+      "heard": "the city of Dubai.",
+      "eos": true,
+      "expected": "dubai",
+      "translate_ms": 511.91,
+      "readback_ms": 263.82,
+      "slot_pass": true,
+      "strict_pass": true
+    },
+    {
+      "id": "city_1_B",
+      "target": "The city of Dubai",
+      "heard": "the city of Dubai.",
+      "eos": true,
+      "expected": "dubai",
+      "translate_ms": 428.88,
+      "readback_ms": 253.76,
+      "slot_pass": true,
+      "strict_pass": true
+    },
+    {
+      "id": "water_0_A",
+      "target": "Water",
+      "heard": "Walter.",
+      "eos": true,
+      "expected": null,
+      "translate_ms": 461.85,
+      "readback_ms": 179.48
+    },
+    {
+      "id": "water_0_B",
+      "target": "After a while, the water boiled.",
+      "heard": "After a while, the water boiled.",
+      "eos": true,
+      "expected": null,
+      "translate_ms": 626.4,
+      "readback_ms": 323.02
+    }
+  ],
+  "slot": {
+    "summary": {
+      "seed": 281226,
+      "draws": 1024,
+      "wait_ms": 1200,
+      "never": 10000000,
+      "profiles": {
+        "unchanged": [
+          0,
+          0,
+          0,
+          9500
+        ],
+        "routine": [
+          0.5,
+          0.05,
+          0.05,
+          9500
+        ],
+        "lost_notice": [
+          0.5,
+          1,
+          0.05,
+          9500
+        ],
+        "lost_payload": [
+          0.5,
+          0.05,
+          1,
+          9500
+        ],
+        "short_window": [
+          0.5,
+          0.05,
+          0.05,
+          4500
+        ]
+      },
+      "policies": {
+        "first_ready": [
+          0,
+          false
+        ],
+        "fixed": [
+          1200,
+          false
+        ],
+        "queue_now": [
+          0,
+          true
+        ],
+        "queue_wait": [
+          1200,
+          true
+        ]
+      },
+      "sha256_tapes": "6652ce1ecbfbfb2afab9ddac7fbf9cbd59ef09b2c76203d89c15deff5df49f99",
+      "by_profile": {
+        "unchanged": {
+          "all": {
+            "first_ready": {
+              "n": 2048,
+              "no_play": 0,
+              "stale": 0,
+              "later_revised": 0,
+              "current_slot_miss": 0,
+              "final_slot_match": 2048,
+              "played": 2048,
+              "median_play_ms": 2379.5
+            },
+            "fixed": {
+              "n": 2048,
+              "no_play": 0,
+              "stale": 0,
+              "later_revised": 0,
+              "current_slot_miss": 0,
+              "final_slot_match": 2048,
+              "played": 2048,
+              "median_play_ms": 3579.5
+            },
+            "queue_now": {
+              "n": 2048,
+              "no_play": 0,
+              "stale": 0,
+              "later_revised": 0,
+              "current_slot_miss": 0,
+              "final_slot_match": 2048,
+              "played": 2048,
+              "median_play_ms": 2379.5
+            },
+            "queue_wait": {
+              "n": 2048,
+              "no_play": 0,
+              "stale": 0,
+              "later_revised": 0,
+              "current_slot_miss": 0,
+              "final_slot_match": 2048,
+              "played": 2048,
+              "median_play_ms": 3579.5
+            }
+          },
+          "date": {
+            "first_ready": {
+              "n": 1024,
+              "no_play": 0,
+              "stale": 0,
+              "later_revised": 0,
+              "current_slot_miss": 0,
+              "final_slot_match": 1024,
+              "played": 1024,
+              "median_play_ms": 2292.5
+            },
+            "fixed": {
+              "n": 1024,
+              "no_play": 0,
+              "stale": 0,
+              "later_revised": 0,
+              "current_slot_miss": 0,
+              "final_slot_match": 1024,
+              "played": 1024,
+              "median_play_ms": 3492.5
+            },
+            "queue_now": {
+              "n": 1024,
+              "no_play": 0,
+              "stale": 0,
+              "later_revised": 0,
+              "current_slot_miss": 0,
+              "final_slot_match": 1024,
+              "played": 1024,
+              "median_play_ms": 2292.5
+            },
+            "queue_wait": {
+              "n": 1024,
+              "no_play": 0,
+              "stale": 0,
+              "later_revised": 0,
+              "current_slot_miss": 0,
+              "final_slot_match": 1024,
+              "played": 1024,
+              "median_play_ms": 3492.5
+            }
+          },
+          "city": {
+            "first_ready": {
+              "n": 1024,
+              "no_play": 0,
+              "stale": 0,
+              "later_revised": 0,
+              "current_slot_miss": 0,
+              "final_slot_match": 1024,
+              "played": 1024,
+              "median_play_ms": 2472.0
+            },
+            "fixed": {
+              "n": 1024,
+              "no_play": 0,
+              "stale": 0,
+              "later_revised": 0,
+              "current_slot_miss": 0,
+              "final_slot_match": 1024,
+              "played": 1024,
+              "median_play_ms": 3672.0
+            },
+            "queue_now": {
+              "n": 1024,
+              "no_play": 0,
+              "stale": 0,
+              "later_revised": 0,
+              "current_slot_miss": 0,
+              "final_slot_match": 1024,
+              "played": 1024,
+              "median_play_ms": 2472.0
+            },
+            "queue_wait": {
+              "n": 1024,
+              "no_play": 0,
+              "stale": 0,
+              "later_revised": 0,
+              "current_slot_miss": 0,
+              "final_slot_match": 1024,
+              "played": 1024,
+              "median_play_ms": 3672.0
+            }
+          }
+        },
+        "routine": {
+          "all": {
+            "first_ready": {
+              "n": 2048,
+              "no_play": 0,
+              "stale": 272,
+              "later_revised": 755,
+              "current_slot_miss": 0,
+              "final_slot_match": 1021,
+              "played": 2048,
+              "median_play_ms": 2371.0
+            },
+            "fixed": {
+              "n": 2048,
+              "no_play": 0,
+              "stale": 467,
+              "later_revised": 560,
+              "current_slot_miss": 0,
+              "final_slot_match": 1021,
+              "played": 2048,
+              "median_play_ms": 3571.0
+            },
+            "queue_now": {
+              "n": 2048,
+              "no_play": 7,
+              "stale": 86,
+              "later_revised": 755,
+              "current_slot_miss": 0,
+              "final_slot_match": 1200,
+              "played": 2041,
+              "median_play_ms": 2418
+            },
+            "queue_wait": {
+              "n": 2048,
+              "no_play": 15,
+              "stale": 96,
+              "later_revised": 560,
+              "current_slot_miss": 0,
+              "final_slot_match": 1377,
+              "played": 2033,
+              "median_play_ms": 3692
+            }
+          },
+          "date": {
+            "first_ready": {
+              "n": 1024,
+              "no_play": 0,
+              "stale": 141,
+              "later_revised": 378,
+              "current_slot_miss": 0,
+              "final_slot_match": 505,
+              "played": 1024,
+              "median_play_ms": 2292.0
+            },
+            "fixed": {
+              "n": 1024,
+              "no_play": 0,
+              "stale": 232,
+              "later_revised": 287,
+              "current_slot_miss": 0,
+              "final_slot_match": 505,
+              "played": 1024,
+              "median_play_ms": 3492.0
+            },
+            "queue_now": {
+              "n": 1024,
+              "no_play": 6,
+              "stale": 37,
+              "later_revised": 378,
+              "current_slot_miss": 0,
+              "final_slot_match": 603,
+              "played": 1018,
+              "median_play_ms": 2340.5
+            },
+            "queue_wait": {
+              "n": 1024,
+              "no_play": 9,
+              "stale": 48,
+              "later_revised": 287,
+              "current_slot_miss": 0,
+              "final_slot_match": 680,
+              "played": 1015,
+              "median_play_ms": 3589
+            }
+          },
+          "city": {
+            "first_ready": {
+              "n": 1024,
+              "no_play": 0,
+              "stale": 131,
+              "later_revised": 377,
+              "current_slot_miss": 0,
+              "final_slot_match": 516,
+              "played": 1024,
+              "median_play_ms": 2465.0
+            },
+            "fixed": {
+              "n": 1024,
+              "no_play": 0,
+              "stale": 235,
+              "later_revised": 273,
+              "current_slot_miss": 0,
+              "final_slot_match": 516,
+              "played": 1024,
+              "median_play_ms": 3665.0
+            },
+            "queue_now": {
+              "n": 1024,
+              "no_play": 1,
+              "stale": 49,
+              "later_revised": 377,
+              "current_slot_miss": 0,
+              "final_slot_match": 597,
+              "played": 1023,
+              "median_play_ms": 2515
+            },
+            "queue_wait": {
+              "n": 1024,
+              "no_play": 6,
+              "stale": 48,
+              "later_revised": 273,
+              "current_slot_miss": 0,
+              "final_slot_match": 697,
+              "played": 1018,
+              "median_play_ms": 3813.5
+            }
+          }
+        },
+        "lost_notice": {
+          "all": {
+            "first_ready": {
+              "n": 2048,
+              "no_play": 0,
+              "stale": 272,
+              "later_revised": 755,
+              "current_slot_miss": 0,
+              "final_slot_match": 1021,
+              "played": 2048,
+              "median_play_ms": 2371.0
+            },
+            "fixed": {
+              "n": 2048,
+              "no_play": 0,
+              "stale": 467,
+              "later_revised": 560,
+              "current_slot_miss": 0,
+              "final_slot_match": 1021,
+              "played": 2048,
+              "median_play_ms": 3571.0
+            },
+            "queue_now": {
+              "n": 2048,
+              "no_play": 0,
+              "stale": 272,
+              "later_revised": 755,
+              "current_slot_miss": 0,
+              "final_slot_match": 1021,
+              "played": 2048,
+              "median_play_ms": 2371.0
+            },
+            "queue_wait": {
+              "n": 2048,
+              "no_play": 0,
+              "stale": 352,
+              "later_revised": 560,
+              "current_slot_miss": 0,
+              "final_slot_match": 1136,
+              "played": 2048,
+              "median_play_ms": 3593.0
+            }
+          },
+          "date": {
+            "first_ready": {
+              "n": 1024,
+              "no_play": 0,
+              "stale": 141,
+              "later_revised": 378,
+              "current_slot_miss": 0,
+              "final_slot_match": 505,
+              "played": 1024,
+              "median_play_ms": 2292.0
+            },
+            "fixed": {
+              "n": 1024,
+              "no_play": 0,
+              "stale": 232,
+              "later_revised": 287,
+              "current_slot_miss": 0,
+              "final_slot_match": 505,
+              "played": 1024,
+              "median_play_ms": 3492.0
+            },
+            "queue_now": {
+              "n": 1024,
+              "no_play": 0,
+              "stale": 141,
+              "later_revised": 378,
+              "current_slot_miss": 0,
+              "final_slot_match": 505,
+              "played": 1024,
+              "median_play_ms": 2292.0
+            },
+            "queue_wait": {
+              "n": 1024,
+              "no_play": 0,
+              "stale": 169,
+              "later_revised": 287,
+              "current_slot_miss": 0,
+              "final_slot_match": 568,
+              "played": 1024,
+              "median_play_ms": 3520.5
+            }
+          },
+          "city": {
+            "first_ready": {
+              "n": 1024,
+              "no_play": 0,
+              "stale": 131,
+              "later_revised": 377,
+              "current_slot_miss": 0,
+              "final_slot_match": 516,
+              "played": 1024,
+              "median_play_ms": 2465.0
+            },
+            "fixed": {
+              "n": 1024,
+              "no_play": 0,
+              "stale": 235,
+              "later_revised": 273,
+              "current_slot_miss": 0,
+              "final_slot_match": 516,
+              "played": 1024,
+              "median_play_ms": 3665.0
+            },
+            "queue_now": {
+              "n": 1024,
+              "no_play": 0,
+              "stale": 131,
+              "later_revised": 377,
+              "current_slot_miss": 0,
+              "final_slot_match": 516,
+              "played": 1024,
+              "median_play_ms": 2465.0
+            },
+            "queue_wait": {
+              "n": 1024,
+              "no_play": 0,
+              "stale": 183,
+              "later_revised": 273,
+              "current_slot_miss": 0,
+              "final_slot_match": 568,
+              "played": 1024,
+              "median_play_ms": 3686.0
+            }
+          }
+        },
+        "lost_payload": {
+          "all": {
+            "first_ready": {
+              "n": 2048,
+              "no_play": 0,
+              "stale": 287,
+              "later_revised": 755,
+              "current_slot_miss": 0,
+              "final_slot_match": 1006,
+              "played": 2048,
+              "median_play_ms": 2379.5
+            },
+            "fixed": {
+              "n": 2048,
+              "no_play": 0,
+              "stale": 482,
+              "later_revised": 560,
+              "current_slot_miss": 0,
+              "final_slot_match": 1006,
+              "played": 2048,
+              "median_play_ms": 3579.5
+            },
+            "queue_now": {
+              "n": 2048,
+              "no_play": 200,
+              "stale": 87,
+              "later_revised": 755,
+              "current_slot_miss": 0,
+              "final_slot_match": 1006,
+              "played": 1848,
+              "median_play_ms": 2354.0
+            },
+            "queue_wait": {
+              "n": 2048,
+              "no_play": 380,
+              "stale": 102,
+              "later_revised": 560,
+              "current_slot_miss": 0,
+              "final_slot_match": 1006,
+              "played": 1668,
+              "median_play_ms": 3543.0
+            }
+          },
+          "date": {
+            "first_ready": {
+              "n": 1024,
+              "no_play": 0,
+              "stale": 148,
+              "later_revised": 378,
+              "current_slot_miss": 0,
+              "final_slot_match": 498,
+              "played": 1024,
+              "median_play_ms": 2292.5
+            },
+            "fixed": {
+              "n": 1024,
+              "no_play": 0,
+              "stale": 239,
+              "later_revised": 287,
+              "current_slot_miss": 0,
+              "final_slot_match": 498,
+              "played": 1024,
+              "median_play_ms": 3492.5
+            },
+            "queue_now": {
+              "n": 1024,
+              "no_play": 111,
+              "stale": 37,
+              "later_revised": 378,
+              "current_slot_miss": 0,
+              "final_slot_match": 498,
+              "played": 913,
+              "median_play_ms": 2254
+            },
+            "queue_wait": {
+              "n": 1024,
+              "no_play": 188,
+              "stale": 51,
+              "later_revised": 287,
+              "current_slot_miss": 0,
+              "final_slot_match": 498,
+              "played": 836,
+              "median_play_ms": 3413.5
+            }
+          },
+          "city": {
+            "first_ready": {
+              "n": 1024,
+              "no_play": 0,
+              "stale": 139,
+              "later_revised": 377,
+              "current_slot_miss": 0,
+              "final_slot_match": 508,
+              "played": 1024,
+              "median_play_ms": 2472.0
+            },
+            "fixed": {
+              "n": 1024,
+              "no_play": 0,
+              "stale": 243,
+              "later_revised": 273,
+              "current_slot_miss": 0,
+              "final_slot_match": 508,
+              "played": 1024,
+              "median_play_ms": 3672.0
+            },
+            "queue_now": {
+              "n": 1024,
+              "no_play": 89,
+              "stale": 50,
+              "later_revised": 377,
+              "current_slot_miss": 0,
+              "final_slot_match": 508,
+              "played": 935,
+              "median_play_ms": 2450
+            },
+            "queue_wait": {
+              "n": 1024,
+              "no_play": 192,
+              "stale": 51,
+              "later_revised": 273,
+              "current_slot_miss": 0,
+              "final_slot_match": 508,
+              "played": 832,
+              "median_play_ms": 3646.5
+            }
+          }
+        },
+        "short_window": {
+          "all": {
+            "first_ready": {
+              "n": 2048,
+              "no_play": 0,
+              "stale": 272,
+              "later_revised": 755,
+              "current_slot_miss": 0,
+              "final_slot_match": 1021,
+              "played": 2048,
+              "median_play_ms": 2371.0
+            },
+            "fixed": {
+              "n": 2048,
+              "no_play": 0,
+              "stale": 467,
+              "later_revised": 560,
+              "current_slot_miss": 0,
+              "final_slot_match": 1021,
+              "played": 2048,
+              "median_play_ms": 3571.0
+            },
+            "queue_now": {
+              "n": 2048,
+              "no_play": 33,
+              "stale": 86,
+              "later_revised": 755,
+              "current_slot_miss": 0,
+              "final_slot_match": 1174,
+              "played": 2015,
+              "median_play_ms": 2408
+            },
+            "queue_wait": {
+              "n": 2048,
+              "no_play": 300,
+              "stale": 96,
+              "later_revised": 560,
+              "current_slot_miss": 0,
+              "final_slot_match": 1092,
+              "played": 1748,
+              "median_play_ms": 3563.0
+            }
+          },
+          "date": {
+            "first_ready": {
+              "n": 1024,
+              "no_play": 0,
+              "stale": 141,
+              "later_revised": 378,
+              "current_slot_miss": 0,
+              "final_slot_match": 505,
+              "played": 1024,
+              "median_play_ms": 2292.0
+            },
+            "fixed": {
+              "n": 1024,
+              "no_play": 0,
+              "stale": 232,
+              "later_revised": 287,
+              "current_slot_miss": 0,
+              "final_slot_match": 505,
+              "played": 1024,
+              "median_play_ms": 3492.0
+            },
+            "queue_now": {
+              "n": 1024,
+              "no_play": 20,
+              "stale": 37,
+              "later_revised": 378,
+              "current_slot_miss": 0,
+              "final_slot_match": 589,
+              "played": 1004,
+              "median_play_ms": 2331.5
+            },
+            "queue_wait": {
+              "n": 1024,
+              "no_play": 143,
+              "stale": 48,
+              "later_revised": 287,
+              "current_slot_miss": 0,
+              "final_slot_match": 546,
+              "played": 881,
+              "median_play_ms": 3463
+            }
+          },
+          "city": {
+            "first_ready": {
+              "n": 1024,
+              "no_play": 0,
+              "stale": 131,
+              "later_revised": 377,
+              "current_slot_miss": 0,
+              "final_slot_match": 516,
+              "played": 1024,
+              "median_play_ms": 2465.0
+            },
+            "fixed": {
+              "n": 1024,
+              "no_play": 0,
+              "stale": 235,
+              "later_revised": 273,
+              "current_slot_miss": 0,
+              "final_slot_match": 516,
+              "played": 1024,
+              "median_play_ms": 3665.0
+            },
+            "queue_now": {
+              "n": 1024,
+              "no_play": 13,
+              "stale": 49,
+              "later_revised": 377,
+              "current_slot_miss": 0,
+              "final_slot_match": 585,
+              "played": 1011,
+              "median_play_ms": 2501
+            },
+            "queue_wait": {
+              "n": 1024,
+              "no_play": 157,
+              "stale": 48,
+              "later_revised": 273,
+              "current_slot_miss": 0,
+              "final_slot_match": 546,
+              "played": 867,
+              "median_play_ms": 3664
+            }
+          }
+        }
+      }
+    },
+    "examples": [
+      {
+        "kind": [
+          "routine",
+          "date",
+          "no_play"
+        ],
+        "index": 0,
+        "initial": 0,
+        "inputs": [
+          1578,
+          10000000,
+          1399,
+          1124,
+          9500,
+          1,
+          1,
+          1,
+          1
+        ],
+        "outcomes": {
+          "first_ready": [
+            "stale",
+            1578
+          ],
+          "fixed": [
+            "stale",
+            2778
+          ],
+          "queue_now": [
+            "no_play",
+            -1
+          ],
+          "queue_wait": [
+            "no_play",
+            -1
+          ]
+        }
+      },
+      {
+        "kind": [
+          "routine",
+          "date",
+          "final_slot_match"
+        ],
+        "index": 2,
+        "initial": 0,
+        "inputs": [
+          2511,
+          3273,
+          1993,
+          1352,
+          9500,
+          1,
+          1,
+          1,
+          1
+        ],
+        "outcomes": {
+          "first_ready": [
+            "stale",
+            2511
+          ],
+          "fixed": [
+            "stale",
+            3711
+          ],
+          "queue_now": [
+            "final_slot_match",
+            3273
+          ],
+          "queue_wait": [
+            "final_slot_match",
+            4473
+          ]
+        }
+      },
+      {
+        "kind": [
+          "routine",
+          "date",
+          "stale"
+        ],
+        "index": 8,
+        "initial": 0,
+        "inputs": [
+          2754,
+          4623,
+          4364,
+          3489,
+          9500,
+          1,
+          1,
+          1,
+          1
+        ],
+        "outcomes": {
+          "first_ready": [
+            "later_revised",
+            2754
+          ],
+          "fixed": [
+            "stale",
+            3954
+          ],
+          "queue_now": [
+            "later_revised",
+            2754
+          ],
+          "queue_wait": [
+            "stale",
+            3954
+          ]
+        }
+      },
+      {
+        "kind": [
+          "routine",
+          "city",
+          "final_slot_match"
+        ],
+        "index": 10,
+        "initial": 0,
+        "inputs": [
+          2718,
+          3729,
+          1161,
+          810,
+          9500,
+          1,
+          1,
+          1,
+          1
+        ],
+        "outcomes": {
+          "first_ready": [
+            "stale",
+            2718
+          ],
+          "fixed": [
+            "stale",
+            3918
+          ],
+          "queue_now": [
+            "final_slot_match",
+            3729
+          ],
+          "queue_wait": [
+            "final_slot_match",
+            4929
+          ]
+        }
+      },
+      {
+        "kind": [
+          "routine",
+          "city",
+          "stale"
+        ],
+        "index": 18,
+        "initial": 0,
+        "inputs": [
+          2835,
+          6716,
+          4253,
+          3724,
+          9500,
+          1,
+          1,
+          1,
+          1
+        ],
+        "outcomes": {
+          "first_ready": [
+            "later_revised",
+            2835
+          ],
+          "fixed": [
+            "stale",
+            4035
+          ],
+          "queue_now": [
+            "later_revised",
+            2835
+          ],
+          "queue_wait": [
+            "stale",
+            4035
+          ]
+        }
+      },
+      {
+        "kind": [
+          "routine",
+          "city",
+          "no_play"
+        ],
+        "index": 38,
+        "initial": 0,
+        "inputs": [
+          2512,
+          10000000,
+          2742,
+          2495,
+          9500,
+          1,
+          1,
+          1,
+          1
+        ],
+        "outcomes": {
+          "first_ready": [
+            "stale",
+            2512
+          ],
+          "fixed": [
+            "stale",
+            3712
+          ],
+          "queue_now": [
+            "stale",
+            2512
+          ],
+          "queue_wait": [
+            "no_play",
+            -1
+          ]
+        }
+      },
+      {
+        "kind": [
+          "lost_payload",
+          "date",
+          "no_play"
+        ],
+        "index": 0,
+        "initial": 0,
+        "inputs": [
+          1578,
+          10000000,
+          1399,
+          1124,
+          9500,
+          1,
+          1,
+          1,
+          1
+        ],
+        "outcomes": {
+          "first_ready": [
+            "stale",
+            1578
+          ],
+          "fixed": [
+            "stale",
+            2778
+          ],
+          "queue_now": [
+            "no_play",
+            -1
+          ],
+          "queue_wait": [
+            "no_play",
+            -1
+          ]
+        }
+      },
+      {
+        "kind": [
+          "lost_payload",
+          "date",
+          "stale"
+        ],
+        "index": 8,
+        "initial": 0,
+        "inputs": [
+          2754,
+          10000000,
+          4364,
+          3489,
+          9500,
+          1,
+          1,
+          1,
+          1
+        ],
+        "outcomes": {
+          "first_ready": [
+            "later_revised",
+            2754
+          ],
+          "fixed": [
+            "stale",
+            3954
+          ],
+          "queue_now": [
+            "later_revised",
+            2754
+          ],
+          "queue_wait": [
+            "stale",
+            3954
+          ]
+        }
+      },
+      {
+        "kind": [
+          "lost_payload",
+          "city",
+          "no_play"
+        ],
+        "index": 10,
+        "initial": 0,
+        "inputs": [
+          2718,
+          10000000,
+          1161,
+          810,
+          9500,
+          1,
+          1,
+          1,
+          1
+        ],
+        "outcomes": {
+          "first_ready": [
+            "stale",
+            2718
+          ],
+          "fixed": [
+            "stale",
+            3918
+          ],
+          "queue_now": [
+            "no_play",
+            -1
+          ],
+          "queue_wait": [
+            "no_play",
+            -1
+          ]
+        }
+      },
+      {
+        "kind": [
+          "lost_payload",
+          "city",
+          "stale"
+        ],
+        "index": 18,
+        "initial": 0,
+        "inputs": [
+          2835,
+          10000000,
+          4253,
+          3724,
+          9500,
+          1,
+          1,
+          1,
+          1
+        ],
+        "outcomes": {
+          "first_ready": [
+            "later_revised",
+            2835
+          ],
+          "fixed": [
+            "stale",
+            4035
+          ],
+          "queue_now": [
+            "later_revised",
+            2835
+          ],
+          "queue_wait": [
+            "stale",
+            4035
+          ]
+        }
+      }
+    ]
+  },
+  "strict": {
+    "summary": {
+      "seed": 281226,
+      "draws": 1024,
+      "wait_ms": 1200,
+      "never": 10000000,
+      "profiles": {
+        "unchanged": [
+          0,
+          0,
+          0,
+          9500
+        ],
+        "routine": [
+          0.5,
+          0.05,
+          0.05,
+          9500
+        ],
+        "lost_notice": [
+          0.5,
+          1,
+          0.05,
+          9500
+        ],
+        "lost_payload": [
+          0.5,
+          0.05,
+          1,
+          9500
+        ],
+        "short_window": [
+          0.5,
+          0.05,
+          0.05,
+          4500
+        ]
+      },
+      "policies": {
+        "first_ready": [
+          0,
+          false
+        ],
+        "fixed": [
+          1200,
+          false
+        ],
+        "queue_now": [
+          0,
+          true
+        ],
+        "queue_wait": [
+          1200,
+          true
+        ]
+      },
+      "sha256_tapes": "6044826d244a177fb09a30cb43ee223e13affd9c66b23a43af505568b49c6bd5",
+      "by_profile": {
+        "unchanged": {
+          "all": {
+            "first_ready": {
+              "n": 2048,
+              "no_play": 512,
+              "stale": 0,
+              "later_revised": 0,
+              "current_slot_miss": 0,
+              "final_slot_match": 1536,
+              "played": 1536,
+              "median_play_ms": 2338.0
+            },
+            "fixed": {
+              "n": 2048,
+              "no_play": 512,
+              "stale": 0,
+              "later_revised": 0,
+              "current_slot_miss": 0,
+              "final_slot_match": 1536,
+              "played": 1536,
+              "median_play_ms": 3538.0
+            },
+            "queue_now": {
+              "n": 2048,
+              "no_play": 512,
+              "stale": 0,
+              "later_revised": 0,
+              "current_slot_miss": 0,
+              "final_slot_match": 1536,
+              "played": 1536,
+              "median_play_ms": 2338.0
+            },
+            "queue_wait": {
+              "n": 2048,
+              "no_play": 512,
+              "stale": 0,
+              "later_revised": 0,
+              "current_slot_miss": 0,
+              "final_slot_match": 1536,
+              "played": 1536,
+              "median_play_ms": 3538.0
+            }
+          },
+          "date": {
+            "first_ready": {
+              "n": 1024,
+              "no_play": 0,
+              "stale": 0,
+              "later_revised": 0,
+              "current_slot_miss": 0,
+              "final_slot_match": 1024,
+              "played": 1024,
+              "median_play_ms": 2292.5
+            },
+            "fixed": {
+              "n": 1024,
+              "no_play": 0,
+              "stale": 0,
+              "later_revised": 0,
+              "current_slot_miss": 0,
+              "final_slot_match": 1024,
+              "played": 1024,
+              "median_play_ms": 3492.5
+            },
+            "queue_now": {
+              "n": 1024,
+              "no_play": 0,
+              "stale": 0,
+              "later_revised": 0,
+              "current_slot_miss": 0,
+              "final_slot_match": 1024,
+              "played": 1024,
+              "median_play_ms": 2292.5
+            },
+            "queue_wait": {
+              "n": 1024,
+              "no_play": 0,
+              "stale": 0,
+              "later_revised": 0,
+              "current_slot_miss": 0,
+              "final_slot_match": 1024,
+              "played": 1024,
+              "median_play_ms": 3492.5
+            }
+          },
+          "city": {
+            "first_ready": {
+              "n": 1024,
+              "no_play": 512,
+              "stale": 0,
+              "later_revised": 0,
+              "current_slot_miss": 0,
+              "final_slot_match": 512,
+              "played": 512,
+              "median_play_ms": 2423.5
+            },
+            "fixed": {
+              "n": 1024,
+              "no_play": 512,
+              "stale": 0,
+              "later_revised": 0,
+              "current_slot_miss": 0,
+              "final_slot_match": 512,
+              "played": 512,
+              "median_play_ms": 3623.5
+            },
+            "queue_now": {
+              "n": 1024,
+              "no_play": 512,
+              "stale": 0,
+              "later_revised": 0,
+              "current_slot_miss": 0,
+              "final_slot_match": 512,
+              "played": 512,
+              "median_play_ms": 2423.5
+            },
+            "queue_wait": {
+              "n": 1024,
+              "no_play": 512,
+              "stale": 0,
+              "later_revised": 0,
+              "current_slot_miss": 0,
+              "final_slot_match": 512,
+              "played": 512,
+              "median_play_ms": 3623.5
+            }
+          }
+        },
+        "routine": {
+          "all": {
+            "first_ready": {
+              "n": 2048,
+              "no_play": 259,
+              "stale": 217,
+              "later_revised": 555,
+              "current_slot_miss": 0,
+              "final_slot_match": 1017,
+              "played": 1789,
+              "median_play_ms": 2458
+            },
+            "fixed": {
+              "n": 2048,
+              "no_play": 291,
+              "stale": 365,
+              "later_revised": 407,
+              "current_slot_miss": 0,
+              "final_slot_match": 985,
+              "played": 1757,
+              "median_play_ms": 3644
+            },
+            "queue_now": {
+              "n": 2048,
+              "no_play": 311,
+              "stale": 67,
+              "later_revised": 555,
+              "current_slot_miss": 0,
+              "final_slot_match": 1115,
+              "played": 1737,
+              "median_play_ms": 2489
+            },
+            "queue_wait": {
+              "n": 2048,
+              "no_play": 405,
+              "stale": 76,
+              "later_revised": 407,
+              "current_slot_miss": 0,
+              "final_slot_match": 1160,
+              "played": 1643,
+              "median_play_ms": 3712
+            }
+          },
+          "date": {
+            "first_ready": {
+              "n": 1024,
+              "no_play": 0,
+              "stale": 141,
+              "later_revised": 378,
+              "current_slot_miss": 0,
+              "final_slot_match": 505,
+              "played": 1024,
+              "median_play_ms": 2292.0
+            },
+            "fixed": {
+              "n": 1024,
+              "no_play": 0,
+              "stale": 232,
+              "later_revised": 287,
+              "current_slot_miss": 0,
+              "final_slot_match": 505,
+              "played": 1024,
+              "median_play_ms": 3492.0
+            },
+            "queue_now": {
+              "n": 1024,
+              "no_play": 6,
+              "stale": 37,
+              "later_revised": 378,
+              "current_slot_miss": 0,
+              "final_slot_match": 603,
+              "played": 1018,
+              "median_play_ms": 2340.5
+            },
+            "queue_wait": {
+              "n": 1024,
+              "no_play": 9,
+              "stale": 48,
+              "later_revised": 287,
+              "current_slot_miss": 0,
+              "final_slot_match": 680,
+              "played": 1015,
+              "median_play_ms": 3589
+            }
+          },
+          "city": {
+            "first_ready": {
+              "n": 1024,
+              "no_play": 259,
+              "stale": 76,
+              "later_revised": 177,
+              "current_slot_miss": 0,
+              "final_slot_match": 512,
+              "played": 765,
+              "median_play_ms": 2765
+            },
+            "fixed": {
+              "n": 1024,
+              "no_play": 291,
+              "stale": 133,
+              "later_revised": 120,
+              "current_slot_miss": 0,
+              "final_slot_match": 480,
+              "played": 733,
+              "median_play_ms": 3931
+            },
+            "queue_now": {
+              "n": 1024,
+              "no_play": 305,
+              "stale": 30,
+              "later_revised": 177,
+              "current_slot_miss": 0,
+              "final_slot_match": 512,
+              "played": 719,
+              "median_play_ms": 2812
+            },
+            "queue_wait": {
+              "n": 1024,
+              "no_play": 396,
+              "stale": 28,
+              "later_revised": 120,
+              "current_slot_miss": 0,
+              "final_slot_match": 480,
+              "played": 628,
+              "median_play_ms": 3992.0
+            }
+          }
+        },
+        "lost_notice": {
+          "all": {
+            "first_ready": {
+              "n": 2048,
+              "no_play": 259,
+              "stale": 217,
+              "later_revised": 555,
+              "current_slot_miss": 0,
+              "final_slot_match": 1017,
+              "played": 1789,
+              "median_play_ms": 2458
+            },
+            "fixed": {
+              "n": 2048,
+              "no_play": 291,
+              "stale": 365,
+              "later_revised": 407,
+              "current_slot_miss": 0,
+              "final_slot_match": 985,
+              "played": 1757,
+              "median_play_ms": 3644
+            },
+            "queue_now": {
+              "n": 2048,
+              "no_play": 264,
+              "stale": 212,
+              "later_revised": 555,
+              "current_slot_miss": 0,
+              "final_slot_match": 1017,
+              "played": 1784,
+              "median_play_ms": 2457.0
+            },
+            "queue_wait": {
+              "n": 2048,
+              "no_play": 319,
+              "stale": 274,
+              "later_revised": 407,
+              "current_slot_miss": 0,
+              "final_slot_match": 1048,
+              "played": 1729,
+              "median_play_ms": 3656
+            }
+          },
+          "date": {
+            "first_ready": {
+              "n": 1024,
+              "no_play": 0,
+              "stale": 141,
+              "later_revised": 378,
+              "current_slot_miss": 0,
+              "final_slot_match": 505,
+              "played": 1024,
+              "median_play_ms": 2292.0
+            },
+            "fixed": {
+              "n": 1024,
+              "no_play": 0,
+              "stale": 232,
+              "later_revised": 287,
+              "current_slot_miss": 0,
+              "final_slot_match": 505,
+              "played": 1024,
+              "median_play_ms": 3492.0
+            },
+            "queue_now": {
+              "n": 1024,
+              "no_play": 0,
+              "stale": 141,
+              "later_revised": 378,
+              "current_slot_miss": 0,
+              "final_slot_match": 505,
+              "played": 1024,
+              "median_play_ms": 2292.0
+            },
+            "queue_wait": {
+              "n": 1024,
+              "no_play": 0,
+              "stale": 169,
+              "later_revised": 287,
+              "current_slot_miss": 0,
+              "final_slot_match": 568,
+              "played": 1024,
+              "median_play_ms": 3520.5
+            }
+          },
+          "city": {
+            "first_ready": {
+              "n": 1024,
+              "no_play": 259,
+              "stale": 76,
+              "later_revised": 177,
+              "current_slot_miss": 0,
+              "final_slot_match": 512,
+              "played": 765,
+              "median_play_ms": 2765
+            },
+            "fixed": {
+              "n": 1024,
+              "no_play": 291,
+              "stale": 133,
+              "later_revised": 120,
+              "current_slot_miss": 0,
+              "final_slot_match": 480,
+              "played": 733,
+              "median_play_ms": 3931
+            },
+            "queue_now": {
+              "n": 1024,
+              "no_play": 264,
+              "stale": 71,
+              "later_revised": 177,
+              "current_slot_miss": 0,
+              "final_slot_match": 512,
+              "played": 760,
+              "median_play_ms": 2765.5
+            },
+            "queue_wait": {
+              "n": 1024,
+              "no_play": 319,
+              "stale": 105,
+              "later_revised": 120,
+              "current_slot_miss": 0,
+              "final_slot_match": 480,
+              "played": 705,
+              "median_play_ms": 3943
+            }
+          }
+        },
+        "lost_payload": {
+          "all": {
+            "first_ready": {
+              "n": 2048,
+              "no_play": 512,
+              "stale": 224,
+              "later_revised": 555,
+              "current_slot_miss": 0,
+              "final_slot_match": 757,
+              "played": 1536,
+              "median_play_ms": 2338.0
+            },
+            "fixed": {
+              "n": 2048,
+              "no_play": 512,
+              "stale": 372,
+              "later_revised": 407,
+              "current_slot_miss": 0,
+              "final_slot_match": 757,
+              "played": 1536,
+              "median_play_ms": 3538.0
+            },
+            "queue_now": {
+              "n": 2048,
+              "no_play": 669,
+              "stale": 67,
+              "later_revised": 555,
+              "current_slot_miss": 0,
+              "final_slot_match": 757,
+              "played": 1379,
+              "median_play_ms": 2310
+            },
+            "queue_wait": {
+              "n": 2048,
+              "no_play": 804,
+              "stale": 80,
+              "later_revised": 407,
+              "current_slot_miss": 0,
+              "final_slot_match": 757,
+              "played": 1244,
+              "median_play_ms": 3483.5
+            }
+          },
+          "date": {
+            "first_ready": {
+              "n": 1024,
+              "no_play": 0,
+              "stale": 148,
+              "later_revised": 378,
+              "current_slot_miss": 0,
+              "final_slot_match": 498,
+              "played": 1024,
+              "median_play_ms": 2292.5
+            },
+            "fixed": {
+              "n": 1024,
+              "no_play": 0,
+              "stale": 239,
+              "later_revised": 287,
+              "current_slot_miss": 0,
+              "final_slot_match": 498,
+              "played": 1024,
+              "median_play_ms": 3492.5
+            },
+            "queue_now": {
+              "n": 1024,
+              "no_play": 111,
+              "stale": 37,
+              "later_revised": 378,
+              "current_slot_miss": 0,
+              "final_slot_match": 498,
+              "played": 913,
+              "median_play_ms": 2254
+            },
+            "queue_wait": {
+              "n": 1024,
+              "no_play": 188,
+              "stale": 51,
+              "later_revised": 287,
+              "current_slot_miss": 0,
+              "final_slot_match": 498,
+              "played": 836,
+              "median_play_ms": 3413.5
+            }
+          },
+          "city": {
+            "first_ready": {
+              "n": 1024,
+              "no_play": 512,
+              "stale": 76,
+              "later_revised": 177,
+              "current_slot_miss": 0,
+              "final_slot_match": 259,
+              "played": 512,
+              "median_play_ms": 2423.5
+            },
+            "fixed": {
+              "n": 1024,
+              "no_play": 512,
+              "stale": 133,
+              "later_revised": 120,
+              "current_slot_miss": 0,
+              "final_slot_match": 259,
+              "played": 512,
+              "median_play_ms": 3623.5
+            },
+            "queue_now": {
+              "n": 1024,
+              "no_play": 558,
+              "stale": 30,
+              "later_revised": 177,
+              "current_slot_miss": 0,
+              "final_slot_match": 259,
+              "played": 466,
+              "median_play_ms": 2405.5
+            },
+            "queue_wait": {
+              "n": 1024,
+              "no_play": 616,
+              "stale": 29,
+              "later_revised": 120,
+              "current_slot_miss": 0,
+              "final_slot_match": 259,
+              "played": 408,
+              "median_play_ms": 3596.0
+            }
+          }
+        },
+        "short_window": {
+          "all": {
+            "first_ready": {
+              "n": 2048,
+              "no_play": 455,
+              "stale": 217,
+              "later_revised": 555,
+              "current_slot_miss": 0,
+              "final_slot_match": 821,
+              "played": 1593,
+              "median_play_ms": 2360
+            },
+            "fixed": {
+              "n": 2048,
+              "no_play": 498,
+              "stale": 365,
+              "later_revised": 407,
+              "current_slot_miss": 0,
+              "final_slot_match": 778,
+              "played": 1550,
+              "median_play_ms": 3540.0
+            },
+            "queue_now": {
+              "n": 2048,
+              "no_play": 521,
+              "stale": 67,
+              "later_revised": 555,
+              "current_slot_miss": 0,
+              "final_slot_match": 905,
+              "played": 1527,
+              "median_play_ms": 2385
+            },
+            "queue_wait": {
+              "n": 2048,
+              "no_play": 746,
+              "stale": 76,
+              "later_revised": 407,
+              "current_slot_miss": 0,
+              "final_slot_match": 819,
+              "played": 1302,
+              "median_play_ms": 3517.5
+            }
+          },
+          "date": {
+            "first_ready": {
+              "n": 1024,
+              "no_play": 0,
+              "stale": 141,
+              "later_revised": 378,
+              "current_slot_miss": 0,
+              "final_slot_match": 505,
+              "played": 1024,
+              "median_play_ms": 2292.0
+            },
+            "fixed": {
+              "n": 1024,
+              "no_play": 0,
+              "stale": 232,
+              "later_revised": 287,
+              "current_slot_miss": 0,
+              "final_slot_match": 505,
+              "played": 1024,
+              "median_play_ms": 3492.0
+            },
+            "queue_now": {
+              "n": 1024,
+              "no_play": 20,
+              "stale": 37,
+              "later_revised": 378,
+              "current_slot_miss": 0,
+              "final_slot_match": 589,
+              "played": 1004,
+              "median_play_ms": 2331.5
+            },
+            "queue_wait": {
+              "n": 1024,
+              "no_play": 143,
+              "stale": 48,
+              "later_revised": 287,
+              "current_slot_miss": 0,
+              "final_slot_match": 546,
+              "played": 881,
+              "median_play_ms": 3463
+            }
+          },
+          "city": {
+            "first_ready": {
+              "n": 1024,
+              "no_play": 455,
+              "stale": 76,
+              "later_revised": 177,
+              "current_slot_miss": 0,
+              "final_slot_match": 316,
+              "played": 569,
+              "median_play_ms": 2491
+            },
+            "fixed": {
+              "n": 1024,
+              "no_play": 498,
+              "stale": 133,
+              "later_revised": 120,
+              "current_slot_miss": 0,
+              "final_slot_match": 273,
+              "played": 526,
+              "median_play_ms": 3638.0
+            },
+            "queue_now": {
+              "n": 1024,
+              "no_play": 501,
+              "stale": 30,
+              "later_revised": 177,
+              "current_slot_miss": 0,
+              "final_slot_match": 316,
+              "played": 523,
+              "median_play_ms": 2486
+            },
+            "queue_wait": {
+              "n": 1024,
+              "no_play": 603,
+              "stale": 28,
+              "later_revised": 120,
+              "current_slot_miss": 0,
+              "final_slot_match": 273,
+              "played": 421,
+              "median_play_ms": 3608
+            }
+          }
+        }
+      }
+    },
+    "examples": [
+      {
+        "kind": [
+          "routine",
+          "date",
+          "no_play"
+        ],
+        "index": 0,
+        "initial": 0,
+        "inputs": [
+          1578,
+          10000000,
+          1399,
+          1124,
+          9500,
+          1,
+          1,
+          1,
+          1
+        ],
+        "outcomes": {
+          "first_ready": [
+            "stale",
+            1578
+          ],
+          "fixed": [
+            "stale",
+            2778
+          ],
+          "queue_now": [
+            "no_play",
+            -1
+          ],
+          "queue_wait": [
+            "no_play",
+            -1
+          ]
+        }
+      },
+      {
+        "kind": [
+          "routine",
+          "date",
+          "final_slot_match"
+        ],
+        "index": 2,
+        "initial": 0,
+        "inputs": [
+          2511,
+          3273,
+          1993,
+          1352,
+          9500,
+          1,
+          1,
+          1,
+          1
+        ],
+        "outcomes": {
+          "first_ready": [
+            "stale",
+            2511
+          ],
+          "fixed": [
+            "stale",
+            3711
+          ],
+          "queue_now": [
+            "final_slot_match",
+            3273
+          ],
+          "queue_wait": [
+            "final_slot_match",
+            4473
+          ]
+        }
+      },
+      {
+        "kind": [
+          "routine",
+          "date",
+          "stale"
+        ],
+        "index": 8,
+        "initial": 0,
+        "inputs": [
+          2754,
+          4623,
+          4364,
+          3489,
+          9500,
+          1,
+          1,
+          1,
+          1
+        ],
+        "outcomes": {
+          "first_ready": [
+            "later_revised",
+            2754
+          ],
+          "fixed": [
+            "stale",
+            3954
+          ],
+          "queue_now": [
+            "later_revised",
+            2754
+          ],
+          "queue_wait": [
+            "stale",
+            3954
+          ]
+        }
+      },
+      {
+        "kind": [
+          "routine",
+          "city",
+          "no_play"
+        ],
+        "index": 37,
+        "initial": 1,
+        "inputs": [
+          1512,
+          5509,
+          2653,
+          2373,
+          9500,
+          1,
+          0,
+          1,
+          1
+        ],
+        "outcomes": {
+          "first_ready": [
+            "later_revised",
+            1512
+          ],
+          "fixed": [
+            "stale",
+            2712
+          ],
+          "queue_now": [
+            "later_revised",
+            1512
+          ],
+          "queue_wait": [
+            "no_play",
+            -1
+          ]
+        }
+      },
+      {
+        "kind": [
+          "routine",
+          "city",
+          "stale"
+        ],
+        "index": 59,
+        "initial": 1,
+        "inputs": [
+          2840,
+          5927,
+          10000000,
+          3422,
+          9500,
+          1,
+          0,
+          1,
+          1
+        ],
+        "outcomes": {
+          "first_ready": [
+            "later_revised",
+            2840
+          ],
+          "fixed": [
+            "stale",
+            4040
+          ],
+          "queue_now": [
+            "later_revised",
+            2840
+          ],
+          "queue_wait": [
+            "stale",
+            4040
+          ]
+        }
+      },
+      {
+        "kind": [
+          "lost_payload",
+          "date",
+          "no_play"
+        ],
+        "index": 0,
+        "initial": 0,
+        "inputs": [
+          1578,
+          10000000,
+          1399,
+          1124,
+          9500,
+          1,
+          1,
+          1,
+          1
+        ],
+        "outcomes": {
+          "first_ready": [
+            "stale",
+            1578
+          ],
+          "fixed": [
+            "stale",
+            2778
+          ],
+          "queue_now": [
+            "no_play",
+            -1
+          ],
+          "queue_wait": [
+            "no_play",
+            -1
+          ]
+        }
+      },
+      {
+        "kind": [
+          "lost_payload",
+          "date",
+          "stale"
+        ],
+        "index": 8,
+        "initial": 0,
+        "inputs": [
+          2754,
+          10000000,
+          4364,
+          3489,
+          9500,
+          1,
+          1,
+          1,
+          1
+        ],
+        "outcomes": {
+          "first_ready": [
+            "later_revised",
+            2754
+          ],
+          "fixed": [
+            "stale",
+            3954
+          ],
+          "queue_now": [
+            "later_revised",
+            2754
+          ],
+          "queue_wait": [
+            "stale",
+            3954
+          ]
+        }
+      },
+      {
+        "kind": [
+          "lost_payload",
+          "city",
+          "no_play"
+        ],
+        "index": 37,
+        "initial": 1,
+        "inputs": [
+          1512,
+          10000000,
+          2653,
+          2373,
+          9500,
+          1,
+          0,
+          1,
+          1
+        ],
+        "outcomes": {
+          "first_ready": [
+            "later_revised",
+            1512
+          ],
+          "fixed": [
+            "stale",
+            2712
+          ],
+          "queue_now": [
+            "later_revised",
+            1512
+          ],
+          "queue_wait": [
+            "no_play",
+            -1
+          ]
+        }
+      },
+      {
+        "kind": [
+          "lost_payload",
+          "city",
+          "stale"
+        ],
+        "index": 59,
+        "initial": 1,
+        "inputs": [
+          2840,
+          10000000,
+          10000000,
+          3422,
+          9500,
+          1,
+          0,
+          1,
+          1
+        ],
+        "outcomes": {
+          "first_ready": [
+            "later_revised",
+            2840
+          ],
+          "fixed": [
+            "stale",
+            4040
+          ],
+          "queue_now": [
+            "later_revised",
+            2840
+          ],
+          "queue_wait": [
+            "stale",
+            4040
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,176 @@
+[
+  {
+    "start_s": 0.2,
+    "stop_s": 3.08,
+    "source": "Kokoro",
+    "caption": "Listen to two people say the same date in Bengali."
+  },
+  {
+    "start_s": 3.7,
+    "stop_s": 5.4,
+    "source": "human/recordings/source/inputs/date_0_A.wav",
+    "caption": "[Bangladesh] ২৬ জানুয়ারি / January 26"
+  },
+  {
+    "start_s": 6.2833,
+    "stop_s": 8.3233,
+    "source": "human/recordings/source/inputs/date_0_B.wav",
+    "caption": "[West Bengal] ২৬ জানুয়ারি / January 26"
+  },
+  {
+    "start_s": 9.2,
+    "stop_s": 15.0453,
+    "source": "Kokoro",
+    "caption": "Both said January twenty sixth. What if the date changes while the translation is waiting to play?"
+  },
+  {
+    "start_s": 15.7,
+    "stop_s": 22.5053,
+    "source": "Kokoro",
+    "caption": "These are human recordings from Bangladesh and West Bengal. The calendar change is fictional. Here's the new date."
+  },
+  {
+    "start_s": 23.1583,
+    "stop_s": 24.5983,
+    "source": "human/recordings/source/inputs/date_1_A.wav",
+    "caption": "[Bangladesh] ১৪ ফেব্রুয়ারি / February 14"
+  },
+  {
+    "start_s": 25.45,
+    "stop_s": 27.311,
+    "source": "human/recordings/source/inputs/date_1_B.wav",
+    "caption": "[West Bengal] ১৪ ফেব্রুয়ারি / February 14"
+  },
+  {
+    "start_s": 28.2,
+    "stop_s": 39.976,
+    "source": "Kokoro",
+    "caption": "Both translations now say February fourteenth. A third agent checks the English text against what it hears in the translated audio. But a correct translation can still be out of date."
+  },
+  {
+    "start_s": 40.6167,
+    "stop_s": 49.598,
+    "source": "Kokoro",
+    "caption": "Watch the two players. Both wait one point two seconds. Only the second checks for a correction. You'll hear the original Bengali for each choice."
+  },
+  {
+    "start_s": 55.7117,
+    "stop_s": 57.4117,
+    "source": "human/recordings/source/inputs/date_0_A.wav",
+    "caption": "[Bangladesh] ২৬ জানুয়ারি / January 26"
+  },
+  {
+    "start_s": 60.7477,
+    "stop_s": 62.1877,
+    "source": "human/recordings/source/inputs/date_1_A.wav",
+    "caption": "[Bangladesh] ১৪ ফেব্রুয়ারি / February 14"
+  },
+  {
+    "start_s": 63.7417,
+    "stop_s": 71.6137,
+    "source": "Kokoro",
+    "caption": "The timer picked January. The queue saw a correction notice, dropped the old date, and played February about two and a half seconds later."
+  },
+  {
+    "start_s": 72.2417,
+    "stop_s": 76.615,
+    "source": "Kokoro",
+    "caption": "We also tried city names. Listen to how little the speakers actually say."
+  },
+  {
+    "start_s": 77.2417,
+    "stop_s": 78.7117,
+    "source": "human/recordings/source/inputs/city_0_A.wav",
+    "caption": "[Bangladesh] লন্ডন / London"
+  },
+  {
+    "start_s": 79.575,
+    "stop_s": 80.785,
+    "source": "human/recordings/source/inputs/city_0_B.wav",
+    "caption": "[West Bengal] লন্ডন / London"
+  },
+  {
+    "start_s": 81.6583,
+    "stop_s": 89.7223,
+    "source": "Kokoro",
+    "caption": "One translation added a whole claim about London. A check for the city name alone missed that. A stricter wording check held it back."
+  },
+  {
+    "start_s": 90.3667,
+    "stop_s": 93.5453,
+    "source": "Kokoro",
+    "caption": "Here is the other city. Both translations kept the name."
+  },
+  {
+    "start_s": 94.2,
+    "stop_s": 95.44,
+    "source": "human/recordings/source/inputs/city_1_A.wav",
+    "caption": "[Bangladesh] দুবাই / Dubai"
+  },
+  {
+    "start_s": 96.325,
+    "stop_s": 97.685,
+    "source": "human/recordings/source/inputs/city_1_B.wav",
+    "caption": "[West Bengal] দুবাই / Dubai"
+  },
+  {
+    "start_s": 98.575,
+    "stop_s": 106.8523,
+    "source": "Kokoro",
+    "caption": "We reused these eight clips in two thousand and forty eight simulated schedules. These are timing tests, not thousands of different speakers."
+  },
+  {
+    "start_s": 107.4917,
+    "stop_s": 113.1663,
+    "source": "Kokoro",
+    "caption": "With the same wait, checking the queue cut stale playback from four hundred and sixty seven to ninety six."
+  },
+  {
+    "start_s": 113.825,
+    "stop_s": 120.1823,
+    "source": "Kokoro",
+    "caption": "That gave us three hundred and fifty six more final matches. Fifteen times, the queue played nothing at all."
+  },
+  {
+    "start_s": 120.825,
+    "stop_s": 128.0997,
+    "source": "Kokoro",
+    "caption": "With the stricter wording check, the queue still reduced stale playback. But now it added a hundred and fourteen silent outcomes."
+  },
+  {
+    "start_s": 128.7417,
+    "stop_s": 137.8297,
+    "source": "Kokoro",
+    "caption": "What if every replacement gets lost? The queue prevents three hundred and eighty stale playbacks, but adds no final matches. Each one becomes silence."
+  },
+  {
+    "start_s": 138.45,
+    "stop_s": 146.386,
+    "source": "Kokoro",
+    "caption": "One last listening test, outside the scores. Listen for two words for water, first on its own, then inside a longer phrase."
+  },
+  {
+    "start_s": 147.0333,
+    "stop_s": 148.3033,
+    "source": "human/recordings/source/inputs/water_0_A.wav",
+    "caption": "[Bangladesh] পানি / Water"
+  },
+  {
+    "start_s": 149.1583,
+    "stop_s": 151.2683,
+    "source": "human/recordings/source/inputs/water_0_B.wav",
+    "caption": "[West Bengal] কিছুক্ষণ জল ফোটার পর / After the water boils for a while"
+  },
+  {
+    "start_s": 152.1583,
+    "stop_s": 161.0543,
+    "source": "Kokoro",
+    "caption": "The first translation said water in text, but the audio checker heard Walter. That disagreement needs a listener. Queue awareness can't resolve it."
+  },
+  {
+    "start_s": 161.7,
+    "stop_s": 166.372,
+    "source": "Kokoro",
+    "caption": "Check what the message means, and check whether it's still current. Those are different jobs."
+  }
+]

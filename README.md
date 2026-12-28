@@ -1,6 +1,25 @@
 # Assured speech translation
 
-## Which number should play?
+## Which date should play?
+
+[![Watch the film: speakers from Bangladesh and West Bengal say January 26](videos/human-preview.png)](https://github.com/rbajaj5/assured-speech-translation/raw/refs/heads/main/videos/bangla-human.mp4)
+
+**[Watch or download the narrated MP4](https://github.com/rbajaj5/assured-speech-translation/raw/refs/heads/main/videos/bangla-human.mp4)** · 2:48 · 1080p · 6 MB · [Captions](videos/bangla-human.srt) · [Listening guide and sources](human/README.md) · [GPU results](human/matched/results.json)
+
+At **0:03**, hear two people say January 26 in Bengali. At **0:50**, the fixed timer plays the old date while the queue-aware player waits for February 14. At **1:21**, see why checking only a city name can miss a translator's added claim. At **2:26**, listen for পানি and জল in two different contexts.
+
+**What changed?** On 2,048 matched simulated schedules, both policies waited 1.2 seconds per eligible version. Checking the queue for a correction reduced already-stale playback from **467 to 96**. There were **356 more final date or city matches** and **15 more silent outcomes**. When all replacement audio was lost, none of the avoided stale playbacks became final matches.
+
+| Routine schedules, date or city check | Already stale | Revised later | Final value matched | No playback |
+|---|---:|---:|---:|---:|
+| Timer only | 467 | 560 | 1,021 | 0 |
+| Queue-aware | 96 | 560 | 1,377 | 15 |
+
+The Bengali audio comes from [OpenSLR 53](https://www.openslr.org/53/) (Bangladesh) and [IndicVoices-R](https://huggingface.co/datasets/SPRINGLab/IndicVoices-R_Bengali) (West Bengal, restored recordings). The English narrator is synthetic. The timing test reuses **eight excerpts**, not 2,048 speakers. It measures playback decisions, not regional translation quality. The two water excerpts are listening examples only.
+
+[Hear the individual recordings and inspect the stricter check](human/README.md) · [Verify the rerun](human/README.md#reproduction) · [Credits and licenses](human/README.md#recording-credits)
+
+## Earlier synthetic study: Which number should play?
 
 [![Play the narrated film: the timer plays 15 liters, the queue waits for 50](videos/preview.png)](https://github.com/rbajaj5/assured-speech-translation/raw/refs/heads/main/videos/bangla-queue.mp4)
 
@@ -10,7 +29,7 @@ At **0:26**, hear পানি and জল in two versions of the same sentence. 
 
 The two scripts use Bangladesh- and West Bengal-associated wording, read by **one synthetic voice**. They are not recordings of regional accents. A mistake can begin in the synthesized input, before translation.
 
-## The experiment
+### The synthetic experiment
 
 **Can an announcement system avoid playing an obsolete message after a correction?** This offline experiment sends paired Bangla messages through two wording agents and a third agent that decides whether to play, wait for a correction, or abstain.
 
@@ -20,7 +39,7 @@ This is a test of queue behavior on a tiny synthetic vocabulary. It is not a com
 
 [Read the protocol](regional/README.md) · [Inspect every translation](regional/matched/cases.csv) · [Check the counts](regional/matched/summary.json) · [Replay examples](regional/matched/examples.json) · [Earlier bidirectional pilot](REPORT.md)
 
-## Hear the difference
+### Hear the synthetic inputs
 
 The first two rows differ only in the Bengali word used for water. The English below is the model's intermediate text; the [case table](regional/matched/cases.csv) also includes machine readback from synthesized English audio. These are not human transcripts.
 
@@ -32,7 +51,7 @@ The first two rows differ only in the Bengali word used for water. The English b
 
 A uses a Bangladesh-associated word, B a West Bengal-associated word. The same synthetic voice reads both. The contrast follows [prior work on Bengali vocabulary, Table 4](https://aclanthology.org/2023.c3nlp-1.8/). The words overlap across communities and cannot identify who is speaking. The scripts need local review.
 
-## What changed when the queue was visible?
+### What changed when the queue was visible?
 
 Each row uses the same 6,144 routine timing schedules, the same recordings, and the same narrow semantic checks. One playback opportunity per schedule. A pending correction can invalidate an older recording before the replacement audio arrives.
 
@@ -45,11 +64,11 @@ Each row uses the same 6,144 routine timing schedules, the same recordings, and 
 
 In this scenario the revision notice mattered more than adding a timer. A longer wait alone can allow a correction to arrive while the player still plans to play the old clip. When every corrected payload was lost, adding awareness to the fixed wait reduced stale playback by 1,004 but did not add a single final match. **Silence is not a successful translation.**
 
-## Does speech change the result?
+### Does speech change the result?
 
 On the ten paired wording tests (excluding two identical controls), the clean text model preserved the checked concepts on 10/10 for each agent. Speech translation plus readback preserved them on 8/10 for A and 6/10 for B. The verifier required *both* agents to agree, so only 5/10 distinct wording pairs passed. The two identical controls both failed. This is not an estimate of dialect performance. The speech and text systems use different models and the original speech is synthetic.
 
-## Verify locally
+### Verify the synthetic study locally
 
 Python 3.12 is sufficient to check the retained evidence. No GPU or downloads are required for these two commands. Use a new output directory on subsequent runs.
 

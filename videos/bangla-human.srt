@@ -1,0 +1,115 @@
+1
+00:00:00,200 --> 00:00:03,080
+Listen to two people say the same date in Bengali.
+
+2
+00:00:03,700 --> 00:00:05,400
+[Bangladesh] ২৬ জানুয়ারি / January 26
+
+3
+00:00:06,283 --> 00:00:08,323
+[West Bengal] ২৬ জানুয়ারি / January 26
+
+4
+00:00:09,200 --> 00:00:15,045
+Both said January twenty sixth. What if the date changes while the translation is waiting to play?
+
+5
+00:00:15,700 --> 00:00:22,505
+These are human recordings from Bangladesh and West Bengal. The calendar change is fictional. Here's the new date.
+
+6
+00:00:23,158 --> 00:00:24,598
+[Bangladesh] ১৪ ফেব্রুয়ারি / February 14
+
+7
+00:00:25,450 --> 00:00:27,311
+[West Bengal] ১৪ ফেব্রুয়ারি / February 14
+
+8
+00:00:28,200 --> 00:00:39,976
+Both translations now say February fourteenth. A third agent checks the English text against what it hears in the translated audio. But a correct translation can still be out of date.
+
+9
+00:00:40,617 --> 00:00:49,598
+Watch the two players. Both wait one point two seconds. Only the second checks for a correction. You'll hear the original Bengali for each choice.
+
+10
+00:00:55,712 --> 00:00:57,412
+[Bangladesh] ২৬ জানুয়ারি / January 26
+
+11
+00:01:00,748 --> 00:01:02,188
+[Bangladesh] ১৪ ফেব্রুয়ারি / February 14
+
+12
+00:01:03,742 --> 00:01:11,614
+The timer picked January. The queue saw a correction notice, dropped the old date, and played February about two and a half seconds later.
+
+13
+00:01:12,242 --> 00:01:16,615
+We also tried city names. Listen to how little the speakers actually say.
+
+14
+00:01:17,242 --> 00:01:18,712
+[Bangladesh] লন্ডন / London
+
+15
+00:01:19,575 --> 00:01:20,785
+[West Bengal] লন্ডন / London
+
+16
+00:01:21,658 --> 00:01:29,722
+One translation added a whole claim about London. A check for the city name alone missed that. A stricter wording check held it back.
+
+17
+00:01:30,367 --> 00:01:33,545
+Here is the other city. Both translations kept the name.
+
+18
+00:01:34,200 --> 00:01:35,440
+[Bangladesh] দুবাই / Dubai
+
+19
+00:01:36,325 --> 00:01:37,685
+[West Bengal] দুবাই / Dubai
+
+20
+00:01:38,575 --> 00:01:46,852
+We reused these eight clips in two thousand and forty eight simulated schedules. These are timing tests, not thousands of different speakers.
+
+21
+00:01:47,492 --> 00:01:53,166
+With the same wait, checking the queue cut stale playback from four hundred and sixty seven to ninety six.
+
+22
+00:01:53,825 --> 00:02:00,182
+That gave us three hundred and fifty six more final matches. Fifteen times, the queue played nothing at all.
+
+23
+00:02:00,825 --> 00:02:08,100
+With the stricter wording check, the queue still reduced stale playback. But now it added a hundred and fourteen silent outcomes.
+
+24
+00:02:08,742 --> 00:02:17,830
+What if every replacement gets lost? The queue prevents three hundred and eighty stale playbacks, but adds no final matches. Each one becomes silence.
+
+25
+00:02:18,450 --> 00:02:26,386
+One last listening test, outside the scores. Listen for two words for water, first on its own, then inside a longer phrase.
+
+26
+00:02:27,033 --> 00:02:28,303
+[Bangladesh] পানি / Water
+
+27
+00:02:29,158 --> 00:02:31,268
+[West Bengal] কিছুক্ষণ জল ফোটার পর / After the water boils for a while
+
+28
+00:02:32,158 --> 00:02:41,054
+The first translation said water in text, but the audio checker heard Walter. That disagreement needs a listener. Queue awareness can't resolve it.
+
+29
+00:02:41,700 --> 00:02:46,372
+Check what the message means, and check whether it's still current. Those are different jobs.

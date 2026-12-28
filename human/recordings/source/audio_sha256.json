@@ -1,0 +1,12 @@
+{
+  "inputs/date_0_A.wav": "ba16a2bd2e44570f8362788403c95f15d54f0532a0b4764d6f9bb192691659c7",
+  "inputs/date_0_B.wav": "8f17a926bb94a2466837cf0cf32c8a1a5e163a1b34f5d2996d327b20b9ae3e1b",
+  "inputs/date_1_A.wav": "9309263a793f12ec8bfa6cfdd235ffaf4c3d7190ece3ee800380be22cca14376",
+  "inputs/date_1_B.wav": "7dbc49ebfa9ff6da6da1e1923fce69249b97c500236e92e5e7608e0fa8d3c326",
+  "inputs/city_0_A.wav": "fd5c2c3450dff7f922ade5765b3abf2b79e8fc6ddca1fe0534fd6a7f2a8bcf75",
+  "inputs/city_0_B.wav": "b464814d775dc3f95b15afabb69da2a8c5b8530bf0f6489081530d0364193188",
+  "inputs/city_1_A.wav": "8511141858403e07f84f161b3783db04c6d535f60c62e109a9cdfd6e79f292db",
+  "inputs/city_1_B.wav": "6fe1beac8b4f16296c645e4dbf8debc5f797c6bd0a2cae5fd33a3eef41bc0f8f",
+  "inputs/water_0_A.wav": "2fe410167fd9ded7538ae000e21da49777284b00580bb0a58cc13796248cc093",
+  "inputs/water_0_B.wav": "4e27560007dbc52911e5a2fcdb35824deddb3ab110902ac6f74210d8b37de6e2"
+}

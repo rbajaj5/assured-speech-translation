@@ -1,0 +1,15 @@
+{
+  "device": "cuda",
+  "scripts": {
+    "regional/replay.py": "891428926ddb6d929d10a93130296c3d2b0199f2cb03c5dfdc6e236d5b8c2a1e",
+    "human/replay.py": "6cb8cd6d87c3f6b6e406bea44f9c5db92059e1f204dc7726ca105771a22442fc",
+    "human/prepare.py": "d209095be72792c9db13c338a148fc9845ab3342bde5bd3c5641f31883427f28",
+    "direct.py": "c2c2c74f47578a5b459584f96f76f626b9649329db50b5a4ac3982969ca7ac4f",
+    "pilot.py": "27ac33193e52b1b7263989bb0cc2652b7c31b2473f1831c6f56595a1e1bbad3c",
+    "regional/agents.py": "8bb7e65e3bc9303be88789dbf61cd63314743b0928e1bca60b1e1cb7f3467629",
+    "civilian_drill/speech.py": "60ee98cf5d446c79cecd6ce1449a48272ddaab7d7e4794c29597cbfabdb65b9e"
+  },
+  "gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+  "torch": "2.12.0.dev20260408+cu128",
+  "cuda": "12.8"
+}
