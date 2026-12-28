@@ -1,5 +1,24 @@
 # Assured speech translation
 
+## Cook or run? Bengali with a multilingual verifier
+
+[![Watch the narrated Qwen3 experiment: the same cooking instruction in two spellings](videos/multi-preview.png)](https://github.com/rbajaj5/assured-speech-translation/raw/refs/heads/main/videos/bangla-multiscript.mp4)
+
+**[Play or download the film](https://github.com/rbajaj5/assured-speech-translation/raw/refs/heads/main/videos/bangla-multiscript.mp4)** · 2:47 · 1080p · 6.0 MB · [Captions](videos/bangla-multiscript.srt) · [Experiment](multiscript/README.md) · [Listen and compare all 12 sentences](multiscript/sentences.md)
+
+At **0:05**, hear a cooking instruction from Bangladesh. Given the published transcript in two spellings, Qwen3 kept **15–20 minutes** but changed **cook** to **run** in one. At **0:53**, hear a weather request from West Bengal. At **1:54**, watch a correction arrive before playback.
+
+**What did the queue buy?** With the same 72-entry spelling key, just **one of twelve** recordings passed the three-way language check in each spelling. The queue prevented **109** stale plays, all at the cost of silence. It delivered **no additional final matches**.
+
+| Recognized Bengali, with spelling key | Stale | Final intent match | No playback | Revised after playback |
+|---|---:|---:|---:|---:|
+| Fixed timer | 136 | 462 | 5,425 | 121 |
+| Queue-aware, same wait | 27 | 462 | 5,534 | 121 |
+
+Each spelling produced the same counts on 6,144 simulated schedules, **not** 6,144 speakers. Without the key, the original rule admitted 2/12 in Bangla and 0/12 in the hypothetical Perso-Arabic spelling. [Allowing one plausible paraphrase](multiscript/README.md#what-the-checker-missed) changed the latter to 1/12. This measures one checker, not the quality of a writing system.
+
+GPU translation and queue replay: RTX 5070 Ti Laptop. CPU render and encode: **33.7 s** excluding inference, speech synthesis and validation. [Raw translations](multiscript/run/outputs.json) · [CUDA results](multiscript/matched/results.json) · [Earlier NLLB test](script_probe/README.md)
+
 ## Raincoat or rainbow?
 
 [![Play the narrated comparison: Bengali script and a hypothetical Perso-Arabic spelling shown in Nastaliq](videos/script-preview.png)](https://github.com/rbajaj5/assured-speech-translation/raw/refs/heads/main/videos/bangla-script.mp4)

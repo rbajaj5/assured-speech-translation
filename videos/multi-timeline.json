@@ -1,0 +1,140 @@
+[
+  {
+    "start_s": 0.2,
+    "stop_s": 4.1893,
+    "source": "Kokoro",
+    "caption": "Listen to this cooking instruction from Bangladesh. How long should you cook?"
+  },
+  {
+    "start_s": 4.825,
+    "stop_s": 9.125,
+    "source": "sentences/run/source/inputs/cook_1.wav",
+    "caption": "[Bangladesh] ১৫-২০ মিনিট রান্না করুন / Cook it for fifteen to twenty minutes."
+  },
+  {
+    "start_s": 9.9917,
+    "stop_s": 16.2637,
+    "source": "Kokoro",
+    "caption": "Both translations kept fifteen to twenty minutes. But the one on the right tells you to run instead of cook."
+  },
+  {
+    "start_s": 16.9083,
+    "stop_s": 25.9963,
+    "source": "Kokoro",
+    "caption": "We used the same twelve Bengali recordings. Only the second translator saw the spelling change. This time it was a model that can read Persian."
+  },
+  {
+    "start_s": 26.6167,
+    "stop_s": 35.9393,
+    "source": "Kokoro",
+    "caption": "As a check, we gave it ordinary Persian and Urdu sentences. It translated both cooking times correctly. It missed both instructions about garlic."
+  },
+  {
+    "start_s": 36.575,
+    "stop_s": 44.959,
+    "source": "Kokoro",
+    "caption": "Reading those letters is different from knowing our invented way of spelling Bengali. The model sees text. The calligraphy is just for us."
+  },
+  {
+    "start_s": 45.6167,
+    "stop_s": 52.2513,
+    "source": "Kokoro",
+    "caption": "Now listen to a speaker from West Bengal. For the rest of the experiment, we use the speech recognizer's text."
+  },
+  {
+    "start_s": 52.9083,
+    "stop_s": 55.5303,
+    "source": "sentences/run/source/inputs/weather_0.wav",
+    "caption": "[West Bengal] আমাকে আজকের আবহাওয়া জানাও / Tell me today's weather."
+  },
+  {
+    "start_s": 56.4083,
+    "stop_s": 62.2537,
+    "source": "Kokoro",
+    "caption": "Would you accept both of these? Our checker required the word tell. It rejected the question on the right."
+  },
+  {
+    "start_s": 62.9083,
+    "stop_s": 70.1403,
+    "source": "Kokoro",
+    "caption": "We gave both sides the same seventy two word spelling key, with no English translations. Now the outputs agree."
+  },
+  {
+    "start_s": 70.7833,
+    "stop_s": 78.7193,
+    "source": "Kokoro",
+    "caption": "Three checks must agree before playback: the direct translation, a readback of the English audio, and the second translator's answer."
+  },
+  {
+    "start_s": 79.3667,
+    "stop_s": 87.9853,
+    "source": "Kokoro",
+    "caption": "With the key, only the weather request passed on both sides. Without the key, our checker also accepted a sugar instruction that added rice."
+  },
+  {
+    "start_s": 88.6167,
+    "stop_s": 92.7767,
+    "source": "Kokoro",
+    "caption": "Imagine the weather request changes to this question about a raincoat."
+  },
+  {
+    "start_s": 93.4083,
+    "stop_s": 99.0403,
+    "source": "sentences/run/source/inputs/weather_1.wav",
+    "caption": "[West Bengal] আমার কি আজ রেনকোট লাগবে / Will I need a raincoat today?"
+  },
+  {
+    "start_s": 99.9083,
+    "stop_s": 107.567,
+    "source": "Kokoro",
+    "caption": "Neither spelling produced a clear raincoat translation with the key. The new request failed the check. What should happen to the old one?"
+  },
+  {
+    "start_s": 108.2,
+    "stop_s": 114.0027,
+    "source": "Kokoro",
+    "caption": "Both players wait one point two seconds. Listen for the original recording when the timer fires."
+  },
+  {
+    "start_s": 114.6083,
+    "stop_s": 118.3203,
+    "source": "Kokoro",
+    "caption": "The clock runs at half speed. The notice arrives before playback."
+  },
+  {
+    "start_s": 120.9603,
+    "stop_s": 123.5823,
+    "source": "sentences/run/source/inputs/weather_0.wav",
+    "caption": "[West Bengal] আমাকে আজকের আবহাওয়া জানাও / Tell me today's weather."
+  },
+  {
+    "start_s": 125.7583,
+    "stop_s": 131.3263,
+    "source": "Kokoro",
+    "caption": "The queue blocked the old request. The update failed the language check, so the listener got silence."
+  },
+  {
+    "start_s": 133.9083,
+    "stop_s": 141.0123,
+    "source": "Kokoro",
+    "caption": "Across six thousand one hundred forty four timing schedules, stale plays fell from a hundred and thirty six to twenty seven."
+  },
+  {
+    "start_s": 141.6583,
+    "stop_s": 149.8717,
+    "source": "Kokoro",
+    "caption": "Every one of those hundred and nine avoided plays became silence. The number of final matches stayed at four hundred and sixty two."
+  },
+  {
+    "start_s": 150.4917,
+    "stop_s": 159.1743,
+    "source": "Kokoro",
+    "caption": "In a separate test, we accepted the weather paraphrase. That alone changed the alternate spelling from zero passes to one, even without the key."
+  },
+  {
+    "start_s": 159.825,
+    "stop_s": 166.801,
+    "source": "Kokoro",
+    "caption": "The queue can block a stale message. It cannot judge a paraphrase. That needs a better test, with bilingual listeners."
+  }
+]

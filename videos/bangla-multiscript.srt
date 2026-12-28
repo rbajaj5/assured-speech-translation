@@ -1,0 +1,91 @@
+1
+00:00:00,200 --> 00:00:04,189
+Listen to this cooking instruction from Bangladesh. How long should you cook?
+
+2
+00:00:04,825 --> 00:00:09,125
+[Bangladesh] ১৫-২০ মিনিট রান্না করুন / Cook it for fifteen to twenty minutes.
+
+3
+00:00:09,992 --> 00:00:16,264
+Both translations kept fifteen to twenty minutes. But the one on the right tells you to run instead of cook.
+
+4
+00:00:16,908 --> 00:00:25,996
+We used the same twelve Bengali recordings. Only the second translator saw the spelling change. This time it was a model that can read Persian.
+
+5
+00:00:26,617 --> 00:00:35,939
+As a check, we gave it ordinary Persian and Urdu sentences. It translated both cooking times correctly. It missed both instructions about garlic.
+
+6
+00:00:36,575 --> 00:00:44,959
+Reading those letters is different from knowing our invented way of spelling Bengali. The model sees text. The calligraphy is just for us.
+
+7
+00:00:45,617 --> 00:00:52,251
+Now listen to a speaker from West Bengal. For the rest of the experiment, we use the speech recognizer's text.
+
+8
+00:00:52,908 --> 00:00:55,530
+[West Bengal] আমাকে আজকের আবহাওয়া জানাও / Tell me today's weather.
+
+9
+00:00:56,408 --> 00:01:02,254
+Would you accept both of these? Our checker required the word tell. It rejected the question on the right.
+
+10
+00:01:02,908 --> 00:01:10,140
+We gave both sides the same seventy two word spelling key, with no English translations. Now the outputs agree.
+
+11
+00:01:10,783 --> 00:01:18,719
+Three checks must agree before playback: the direct translation, a readback of the English audio, and the second translator's answer.
+
+12
+00:01:19,367 --> 00:01:27,985
+With the key, only the weather request passed on both sides. Without the key, our checker also accepted a sugar instruction that added rice.
+
+13
+00:01:28,617 --> 00:01:32,777
+Imagine the weather request changes to this question about a raincoat.
+
+14
+00:01:33,408 --> 00:01:39,040
+[West Bengal] আমার কি আজ রেনকোট লাগবে / Will I need a raincoat today?
+
+15
+00:01:39,908 --> 00:01:47,567
+Neither spelling produced a clear raincoat translation with the key. The new request failed the check. What should happen to the old one?
+
+16
+00:01:48,200 --> 00:01:54,003
+Both players wait one point two seconds. Listen for the original recording when the timer fires.
+
+17
+00:01:54,608 --> 00:01:58,320
+The clock runs at half speed. The notice arrives before playback.
+
+18
+00:02:00,960 --> 00:02:03,582
+[West Bengal] আমাকে আজকের আবহাওয়া জানাও / Tell me today's weather.
+
+19
+00:02:05,758 --> 00:02:11,326
+The queue blocked the old request. The update failed the language check, so the listener got silence.
+
+20
+00:02:13,908 --> 00:02:21,012
+Across six thousand one hundred forty four timing schedules, stale plays fell from a hundred and thirty six to twenty seven.
+
+21
+00:02:21,658 --> 00:02:29,872
+Every one of those hundred and nine avoided plays became silence. The number of final matches stayed at four hundred and sixty two.
+
+22
+00:02:30,492 --> 00:02:39,174
+In a separate test, we accepted the weather paraphrase. That alone changed the alternate spelling from zero passes to one, even without the key.
+
+23
+00:02:39,825 --> 00:02:46,801
+The queue can block a stale message. It cannot judge a paraphrase. That needs a better test, with bilingual listeners.

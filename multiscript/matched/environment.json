@@ -1,0 +1,20 @@
+{
+  "device": "cuda",
+  "hashes": {
+    "multiscript/protocol.py": "38fa2134fd740d19cd0f79e8f5dd510ba9959c9e31690d7f3e0a4cb1b7437da5",
+    "multiscript/translate.py": "83cf13ba43f90dd029034099e9a3eace14572abe81939b3a80a2f01da309e280",
+    "multiscript/replay.py": "e4475055fa7a7001baadc55de459b2962519f035b280d6888d7f13e5313f1052",
+    "multiscript/fetch.py": "2f98e0aff52a3e96d8d9d0a0f1d41afa5a37ca656f404fbd18a558e2833ca050",
+    "multiscript/run/environment.json": "4c66b267a89e4639ea4a14d3749773e1ad4b6c108cea87f4e391991554ca1d16",
+    "multiscript/run/outputs.json": "ee4f749e2fa041eca375b740c8ff8af36cc5a0e50aef196d641472001482163c",
+    "script_probe/spelling.py": "3c5d3ebea6eef3d8987d40c2b466a36743ade66c77fe0c654f1e067cd0b12b26",
+    "script_probe/run/translations.json": "99c9ea08f514d7826fbab8eef6e7a51938c1b93a07e2cf2ea2b080bb336a7cd2",
+    "sentences/matched/results.json": "e3963bfca2bdf980967a0a776ab110316139d1e2e88a2c0b28324777ac584c77",
+    "sentences/replay.py": "991b674e4ea14c1ed2ef629162c0dbb48a2c39c20f4958860bc1f45d6f89a0d7",
+    "regional/replay.py": "891428926ddb6d929d10a93130296c3d2b0199f2cb03c5dfdc6e236d5b8c2a1e",
+    "pilot.py": "27ac33193e52b1b7263989bb0cc2652b7c31b2473f1831c6f56595a1e1bbad3c"
+  },
+  "gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+  "torch": "2.12.0.dev20260408+cu128",
+  "cuda": "12.8"
+}

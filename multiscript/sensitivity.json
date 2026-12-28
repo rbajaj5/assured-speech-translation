@@ -1,0 +1,184 @@
+{
+  "result": {
+    "changed": [
+      [
+        "raw",
+        "weather_0",
+        true
+      ]
+    ],
+    "scores": {
+      "bangla": {
+        "first_ready": {
+          "n": 6144,
+          "no_play": 4630,
+          "stale": 152,
+          "later_revised": 375,
+          "current_slot_miss": 0,
+          "final_slot_match": 987,
+          "played": 1514,
+          "median_play_ms": 2720.0
+        },
+        "fixed": {
+          "n": 6144,
+          "no_play": 4675,
+          "stale": 271,
+          "later_revised": 256,
+          "current_slot_miss": 0,
+          "final_slot_match": 942,
+          "played": 1469,
+          "median_play_ms": 3887
+        },
+        "queue_now": {
+          "n": 6144,
+          "no_play": 4738,
+          "stale": 44,
+          "later_revised": 375,
+          "current_slot_miss": 0,
+          "final_slot_match": 987,
+          "played": 1406,
+          "median_play_ms": 2735.0
+        },
+        "queue_wait": {
+          "n": 6144,
+          "no_play": 4886,
+          "stale": 60,
+          "later_revised": 256,
+          "current_slot_miss": 0,
+          "final_slot_match": 942,
+          "played": 1258,
+          "median_play_ms": 3927.5
+        }
+      },
+      "raw": {
+        "first_ready": {
+          "n": 6144,
+          "no_play": 5396,
+          "stale": 78,
+          "later_revised": 179,
+          "current_slot_miss": 0,
+          "final_slot_match": 491,
+          "played": 748,
+          "median_play_ms": 2803.0
+        },
+        "fixed": {
+          "n": 6144,
+          "no_play": 5425,
+          "stale": 136,
+          "later_revised": 121,
+          "current_slot_miss": 0,
+          "final_slot_match": 462,
+          "played": 719,
+          "median_play_ms": 3973
+        },
+        "queue_now": {
+          "n": 6144,
+          "no_play": 5452,
+          "stale": 22,
+          "later_revised": 179,
+          "current_slot_miss": 0,
+          "final_slot_match": 491,
+          "played": 692,
+          "median_play_ms": 2809.5
+        },
+        "queue_wait": {
+          "n": 6144,
+          "no_play": 5534,
+          "stale": 27,
+          "later_revised": 121,
+          "current_slot_miss": 0,
+          "final_slot_match": 462,
+          "played": 610,
+          "median_play_ms": 4001.5
+        }
+      },
+      "bangla_key": {
+        "first_ready": {
+          "n": 6144,
+          "no_play": 5396,
+          "stale": 78,
+          "later_revised": 179,
+          "current_slot_miss": 0,
+          "final_slot_match": 491,
+          "played": 748,
+          "median_play_ms": 2803.0
+        },
+        "fixed": {
+          "n": 6144,
+          "no_play": 5425,
+          "stale": 136,
+          "later_revised": 121,
+          "current_slot_miss": 0,
+          "final_slot_match": 462,
+          "played": 719,
+          "median_play_ms": 3973
+        },
+        "queue_now": {
+          "n": 6144,
+          "no_play": 5452,
+          "stale": 22,
+          "later_revised": 179,
+          "current_slot_miss": 0,
+          "final_slot_match": 491,
+          "played": 692,
+          "median_play_ms": 2809.5
+        },
+        "queue_wait": {
+          "n": 6144,
+          "no_play": 5534,
+          "stale": 27,
+          "later_revised": 121,
+          "current_slot_miss": 0,
+          "final_slot_match": 462,
+          "played": 610,
+          "median_play_ms": 4001.5
+        }
+      },
+      "raw_key": {
+        "first_ready": {
+          "n": 6144,
+          "no_play": 5396,
+          "stale": 78,
+          "later_revised": 179,
+          "current_slot_miss": 0,
+          "final_slot_match": 491,
+          "played": 748,
+          "median_play_ms": 2803.0
+        },
+        "fixed": {
+          "n": 6144,
+          "no_play": 5425,
+          "stale": 136,
+          "later_revised": 121,
+          "current_slot_miss": 0,
+          "final_slot_match": 462,
+          "played": 719,
+          "median_play_ms": 3973
+        },
+        "queue_now": {
+          "n": 6144,
+          "no_play": 5452,
+          "stale": 22,
+          "later_revised": 179,
+          "current_slot_miss": 0,
+          "final_slot_match": 491,
+          "played": 692,
+          "median_play_ms": 2809.5
+        },
+        "queue_wait": {
+          "n": 6144,
+          "no_play": 5534,
+          "stale": 27,
+          "later_revised": 121,
+          "current_slot_miss": 0,
+          "final_slot_match": 462,
+          "played": 610,
+          "median_play_ms": 4001.5
+        }
+      }
+    }
+  },
+  "device": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+  "code": "9f14040c110491b928121896d3f46da16e65a8589b7922ad041ad570dcd45db2",
+  "primary": "e8cf1d7cd0bd0dab5110a77c883a238e64ddb1cbeb68cdfb2f500e258e1a06cc"
+}
