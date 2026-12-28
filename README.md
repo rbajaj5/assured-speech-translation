@@ -1,6 +1,18 @@
 # Assured speech translation
 
-**Can a bilingual announcement system avoid playing yesterday's answer after a correction?** This offline experiment sends paired Bangla messages through two wording agents and a third agent that decides whether to play, wait for a correction, or abstain.
+## Which number should play?
+
+[![Play the narrated film: the timer plays 15 liters, the queue waits for 50](videos/preview.png)](https://github.com/rbajaj5/assured-speech-translation/raw/refs/heads/main/videos/bangla-queue.mp4)
+
+**[Watch or download the MP4](https://github.com/rbajaj5/assured-speech-translation/raw/refs/heads/main/videos/bangla-queue.mp4)** · 2:41 · 1080p · 5.7 MB · [Captions](videos/bangla-queue.srt) · [Film notes](videos/README.md)
+
+At **0:26**, hear পানি and জল in two versions of the same sentence. At **1:25**, follow a correction from 15 to 50 liters and hear which number each policy plays. At **1:51**, see when waiting helps and when it leaves listeners with no message.
+
+The two scripts use Bangladesh- and West Bengal-associated wording, read by **one synthetic voice**. They are not recordings of regional accents. A mistake can begin in the synthesized input, before translation.
+
+## The experiment
+
+**Can an announcement system avoid playing an obsolete message after a correction?** This offline experiment sends paired Bangla messages through two wording agents and a third agent that decides whether to play, wait for a correction, or abstain.
 
 **Result:** in the main synthetic scenario, checking pending revisions reduced stale playback from **1,140 to 151** out of **6,144** matched schedules. It also left **469 more schedules silent**. All 520 additional final-message matches came from just two topics: liters of water and bottles of water. No gain was measured in the other four topics.
 

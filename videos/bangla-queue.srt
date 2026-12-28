@@ -1,0 +1,95 @@
+1
+00:00:00,190 --> 00:00:07,038
+Imagine you're waiting for a water delivery. You hear fifteen liters. But the sender has already corrected that to fifty.
+
+2
+00:00:07,690 --> 00:00:11,039
+Could a translator catch the change before the wrong number plays?
+
+3
+00:00:11,690 --> 00:00:18,325
+First, listen for two Bengali words for water. Both sentences mean, the water will arrive in the morning.
+
+4
+00:00:18,940 --> 00:00:26,044
+One synthetic voice reads both scripts. We're changing the wording, not comparing accents or identifying speakers.
+
+5
+00:00:26,690 --> 00:00:28,858
+সকালে পানি আসবে।
+
+6
+00:00:29,732 --> 00:00:32,076
+সকালে জল আসবে।
+
+7
+00:00:32,940 --> 00:00:37,036
+Now listen to what the speech translator actually produced in English.
+
+8
+00:00:37,648 --> 00:00:39,388
+The water will come in the morning.
+
+9
+00:00:40,273 --> 00:00:42,393
+In the morning, when the girl arrives...
+
+10
+00:00:43,273 --> 00:00:52,660
+The second version kept the morning, but lost the water. Our third agent checks whether the two translations and their audio readbacks agree on key details.
+
+11
+00:00:53,273 --> 00:01:01,743
+In this case they disagree, so it holds the announcement. But even when both translations agree, a correction can still make them obsolete.
+
+12
+00:01:02,357 --> 00:01:08,991
+Here are two announcements, first fifteen liters, then a correction to fifty. Listen for the change in quantity.
+
+13
+00:01:09,773 --> 00:01:12,005
+পনেরো লিটার পানি আছে।
+
+14
+00:01:12,815 --> 00:01:15,335
+পঞ্চাশ লিটার পানি আছে।
+
+15
+00:01:16,148 --> 00:01:24,468
+Both versions passed the language checks. Now watch a single replay at half speed. Both players use the same one point two second wait.
+
+16
+00:01:30,567 --> 00:01:33,575
+The notice arrives. The new recording isn't ready yet.
+
+17
+00:01:35,569 --> 00:01:37,009
+There's 15 liters of water.
+
+18
+00:01:37,997 --> 00:01:39,637
+There is 50 liters of water.
+
+19
+00:01:41,773 --> 00:01:50,477
+The timer played fifteen just fourteen milliseconds before the new clip was ready. The queue had already seen the notice, so it waited and played fifty.
+
+20
+00:01:51,148 --> 00:01:58,978
+What happens if we change the timing? We replayed the same clips across six thousand, one hundred and forty four synthetic schedules.
+
+21
+00:01:59,690 --> 00:02:07,882
+With a fixed wait, eleven hundred and forty messages were already stale when they played. Checking the queue cut that to a hundred and fifty one.
+
+22
+00:02:08,607 --> 00:02:18,399
+The queue delivered five hundred and twenty more up-to-date messages with the expected details. But four hundred and sixty nine more schedules ended in silence.
+
+23
+00:02:19,107 --> 00:02:28,728
+All the extra matches came from just two topics: liters and bottles. When every replacement recording was lost, the queue added no final matches at all.
+
+24
+00:02:29,440 --> 00:02:39,808
+So ask two separate questions. Did the translation preserve the meaning? And is this still the latest message? Listening tests with people from both communities come next.

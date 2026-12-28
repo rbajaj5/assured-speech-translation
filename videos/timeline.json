@@ -1,0 +1,146 @@
+[
+  {
+    "start_s": 0.19,
+    "stop_s": 7.038,
+    "source": "Kokoro",
+    "caption": "Imagine you're waiting for a water delivery. You hear fifteen liters. But the sender has already corrected that to fifty."
+  },
+  {
+    "start_s": 7.69,
+    "stop_s": 11.0393,
+    "source": "Kokoro",
+    "caption": "Could a translator catch the change before the wrong number plays?"
+  },
+  {
+    "start_s": 11.69,
+    "stop_s": 18.3247,
+    "source": "Kokoro",
+    "caption": "First, listen for two Bengali words for water. Both sentences mean, the water will arrive in the morning."
+  },
+  {
+    "start_s": 18.94,
+    "stop_s": 26.044,
+    "source": "Kokoro",
+    "caption": "One synthetic voice reads both scripts. We're changing the wording, not comparing accents or identifying speakers."
+  },
+  {
+    "start_s": 26.69,
+    "stop_s": 28.858,
+    "source": "regional/run/source/inputs/delivery_0_A.wav",
+    "caption": "সকালে পানি আসবে।"
+  },
+  {
+    "start_s": 29.7317,
+    "stop_s": 32.0757,
+    "source": "regional/run/source/inputs/delivery_0_B.wav",
+    "caption": "সকালে জল আসবে।"
+  },
+  {
+    "start_s": 32.94,
+    "stop_s": 37.036,
+    "source": "Kokoro",
+    "caption": "Now listen to what the speech translator actually produced in English."
+  },
+  {
+    "start_s": 37.6483,
+    "stop_s": 39.3883,
+    "source": "regional/run/direct/candidates/delivery_0_A.wav",
+    "caption": "The water will come in the morning."
+  },
+  {
+    "start_s": 40.2733,
+    "stop_s": 42.3933,
+    "source": "regional/run/direct/candidates/delivery_0_B.wav",
+    "caption": "In the morning, when the girl arrives..."
+  },
+  {
+    "start_s": 43.2733,
+    "stop_s": 52.66,
+    "source": "Kokoro",
+    "caption": "The second version kept the morning, but lost the water. Our third agent checks whether the two translations and their audio readbacks agree on key details."
+  },
+  {
+    "start_s": 53.2733,
+    "stop_s": 61.7427,
+    "source": "Kokoro",
+    "caption": "In this case they disagree, so it holds the announcement. But even when both translations agree, a correction can still make them obsolete."
+  },
+  {
+    "start_s": 62.3567,
+    "stop_s": 68.9913,
+    "source": "Kokoro",
+    "caption": "Here are two announcements, first fifteen liters, then a correction to fifty. Listen for the change in quantity."
+  },
+  {
+    "start_s": 69.7733,
+    "stop_s": 72.0053,
+    "source": "regional/run/source/inputs/volume_0_A.wav",
+    "caption": "পনেরো লিটার পানি আছে।"
+  },
+  {
+    "start_s": 72.815,
+    "stop_s": 75.335,
+    "source": "regional/run/source/inputs/volume_1_A.wav",
+    "caption": "পঞ্চাশ লিটার পানি আছে।"
+  },
+  {
+    "start_s": 76.1483,
+    "stop_s": 84.4683,
+    "source": "Kokoro",
+    "caption": "Both versions passed the language checks. Now watch a single replay at half speed. Both players use the same one point two second wait."
+  },
+  {
+    "start_s": 90.5673,
+    "stop_s": 93.5753,
+    "source": "Kokoro",
+    "caption": "The notice arrives. The new recording isn't ready yet."
+  },
+  {
+    "start_s": 95.5693,
+    "stop_s": 97.0093,
+    "source": "regional/run/direct/candidates/volume_0_A.wav",
+    "caption": "There's 15 liters of water."
+  },
+  {
+    "start_s": 97.9973,
+    "stop_s": 99.6373,
+    "source": "regional/run/direct/candidates/volume_1_A.wav",
+    "caption": "There is 50 liters of water."
+  },
+  {
+    "start_s": 101.7733,
+    "stop_s": 110.4773,
+    "source": "Kokoro",
+    "caption": "The timer played fifteen just fourteen milliseconds before the new clip was ready. The queue had already seen the notice, so it waited and played fifty."
+  },
+  {
+    "start_s": 111.1483,
+    "stop_s": 118.9777,
+    "source": "Kokoro",
+    "caption": "What happens if we change the timing? We replayed the same clips across six thousand, one hundred and forty four synthetic schedules."
+  },
+  {
+    "start_s": 119.69,
+    "stop_s": 127.882,
+    "source": "Kokoro",
+    "caption": "With a fixed wait, eleven hundred and forty messages were already stale when they played. Checking the queue cut that to a hundred and fifty one."
+  },
+  {
+    "start_s": 128.6067,
+    "stop_s": 138.3987,
+    "source": "Kokoro",
+    "caption": "The queue delivered five hundred and twenty more up-to-date messages with the expected details. But four hundred and sixty nine more schedules ended in silence."
+  },
+  {
+    "start_s": 139.1067,
+    "stop_s": 148.728,
+    "source": "Kokoro",
+    "caption": "All the extra matches came from just two topics: liters and bottles. When every replacement recording was lost, the queue added no final matches at all."
+  },
+  {
+    "start_s": 149.44,
+    "stop_s": 159.808,
+    "source": "Kokoro",
+    "caption": "So ask two separate questions. Did the translation preserve the meaning? And is this still the latest message? Listening tests with people from both communities come next."
+  }
+]
