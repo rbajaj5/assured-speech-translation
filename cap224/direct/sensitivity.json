@@ -1,0 +1,189 @@
+{
+  "limit": 224,
+  "previous_limit": 84,
+  "mode": "direct",
+  "original_results_sha256": "5b8e28dcc63d524e573e6f7391620931ac0559c6901cba015285de81f18a304b",
+  "script_sha256": "3b9502fe5089e5501a8af7acffabf931029a48956e2ff0265d07f2514d6957cc",
+  "rows": [
+    {
+      "id": "01_en_bn_chat",
+      "source_tokens": 9,
+      "readback_tokens": 79,
+      "source_changed": false,
+      "target_changed": false,
+      "readback_changed": false,
+      "old": "PASS_FOR_REVIEW",
+      "new": "PASS_FOR_REVIEW"
+    },
+    {
+      "id": "02_bn_en_chat",
+      "source_tokens": 91,
+      "readback_tokens": 9,
+      "source_changed": true,
+      "target_changed": false,
+      "readback_changed": false,
+      "old": "ABSTAIN",
+      "new": "ABSTAIN"
+    },
+    {
+      "id": "03_en_bn_diplomatic",
+      "source_tokens": 10,
+      "readback_tokens": 125,
+      "source_changed": false,
+      "target_changed": false,
+      "readback_changed": true,
+      "old": "ABSTAIN",
+      "new": "ABSTAIN"
+    },
+    {
+      "id": "04_bn_en_diplomatic",
+      "source_tokens": 130,
+      "readback_tokens": 11,
+      "source_changed": true,
+      "target_changed": false,
+      "readback_changed": false,
+      "old": "ABSTAIN",
+      "new": "PASS_FOR_REVIEW"
+    },
+    {
+      "id": "05_en_bn_measurement",
+      "source_tokens": 7,
+      "readback_tokens": 45,
+      "source_changed": false,
+      "target_changed": false,
+      "readback_changed": false,
+      "old": "ABSTAIN",
+      "new": "ABSTAIN"
+    },
+    {
+      "id": "06_bn_en_measurement",
+      "source_tokens": 53,
+      "readback_tokens": 7,
+      "source_changed": false,
+      "target_changed": false,
+      "readback_changed": false,
+      "old": "ABSTAIN",
+      "new": "ABSTAIN"
+    },
+    {
+      "id": "07_en_bn_negative",
+      "source_tokens": 6,
+      "readback_tokens": 29,
+      "source_changed": false,
+      "target_changed": false,
+      "readback_changed": false,
+      "old": "PASS_FOR_REVIEW",
+      "new": "PASS_FOR_REVIEW"
+    },
+    {
+      "id": "08_bn_en_negative",
+      "source_tokens": 26,
+      "readback_tokens": 6,
+      "source_changed": false,
+      "target_changed": false,
+      "readback_changed": false,
+      "old": "ABSTAIN",
+      "new": "ABSTAIN"
+    },
+    {
+      "id": "09_en_bn_affirmative",
+      "source_tokens": 4,
+      "readback_tokens": 27,
+      "source_changed": false,
+      "target_changed": false,
+      "readback_changed": false,
+      "old": "PASS_FOR_REVIEW",
+      "new": "PASS_FOR_REVIEW"
+    },
+    {
+      "id": "10_bn_en_affirmative",
+      "source_tokens": 22,
+      "readback_tokens": 9,
+      "source_changed": false,
+      "target_changed": false,
+      "readback_changed": false,
+      "old": "ABSTAIN",
+      "new": "ABSTAIN"
+    },
+    {
+      "id": "11_en_bn_contradiction",
+      "source_tokens": 10,
+      "readback_tokens": 50,
+      "source_changed": false,
+      "target_changed": false,
+      "readback_changed": false,
+      "old": "ABSTAIN",
+      "new": "ABSTAIN"
+    },
+    {
+      "id": "12_bn_en_contradiction",
+      "source_tokens": 51,
+      "readback_tokens": 9,
+      "source_changed": false,
+      "target_changed": false,
+      "readback_changed": false,
+      "old": "PASS_FOR_REVIEW",
+      "new": "PASS_FOR_REVIEW"
+    },
+    {
+      "id": "13_en_bn_noise",
+      "source_tokens": 9,
+      "readback_tokens": 79,
+      "source_changed": false,
+      "target_changed": false,
+      "readback_changed": false,
+      "old": "PASS_FOR_REVIEW",
+      "new": "PASS_FOR_REVIEW"
+    },
+    {
+      "id": "14_bn_en_noise",
+      "source_tokens": 100,
+      "readback_tokens": 9,
+      "source_changed": true,
+      "target_changed": false,
+      "readback_changed": false,
+      "old": "ABSTAIN",
+      "new": "ABSTAIN"
+    },
+    {
+      "id": "15_en_bn_mixed",
+      "source_tokens": 11,
+      "readback_tokens": 54,
+      "source_changed": false,
+      "target_changed": false,
+      "readback_changed": false,
+      "old": "ABSTAIN",
+      "new": "ABSTAIN"
+    },
+    {
+      "id": "16_bn_en_mixed",
+      "source_tokens": 23,
+      "readback_tokens": 4,
+      "source_changed": false,
+      "target_changed": false,
+      "readback_changed": false,
+      "old": "ABSTAIN",
+      "new": "ABSTAIN"
+    },
+    {
+      "id": "17_en_bn_simulator",
+      "source_tokens": 11,
+      "readback_tokens": 71,
+      "source_changed": false,
+      "target_changed": false,
+      "readback_changed": false,
+      "old": "ABSTAIN",
+      "new": "ABSTAIN"
+    },
+    {
+      "id": "18_bn_en_simulator",
+      "source_tokens": 64,
+      "readback_tokens": 10,
+      "source_changed": false,
+      "target_changed": false,
+      "readback_changed": false,
+      "old": "ABSTAIN",
+      "new": "ABSTAIN"
+    }
+  ]
+}

@@ -1,0 +1,759 @@
+{
+  "pilot02": {
+    "bn": {
+      "n": 9,
+      "target_slots": 0,
+      "readback_slots": 0,
+      "median_chrf_target": 19.28,
+      "median_chrf_readback": 19.28,
+      "median_chrf_source": 0.0,
+      "median_chrf_roundtrip": 0.0,
+      "median_asr_logp": -0.32,
+      "peak_alloc_mib": 6164.0,
+      "peak_reserved_mib": 6486.0,
+      "median_ms": 2171.74,
+      "median_checked_ms": 2769.53,
+      "median_mt_logp": -0.92,
+      "median_asr_ms": 1928.32,
+      "median_mt_ms": 169.06,
+      "median_tts_ms": 81.74,
+      "base_proxy_alerts": 9,
+      "policies": {
+        "all": {
+          "passed": 9,
+          "flagged_passes": 9,
+          "proxy_risk": 1.0,
+          "proxy_clear_held": 0,
+          "review_ids": [
+            "02",
+            "04",
+            "06",
+            "08",
+            "10",
+            "12",
+            "14",
+            "16",
+            "18"
+          ]
+        },
+        "rtt_score_only": {
+          "passed": 0,
+          "flagged_passes": 0,
+          "proxy_risk": null,
+          "proxy_clear_held": 0,
+          "review_ids": []
+        },
+        "no_roundtrip": {
+          "passed": 0,
+          "flagged_passes": 0,
+          "proxy_risk": null,
+          "proxy_clear_held": 0,
+          "review_ids": []
+        },
+        "original": {
+          "passed": 0,
+          "flagged_passes": 0,
+          "proxy_risk": null,
+          "proxy_clear_held": 0,
+          "review_ids": []
+        },
+        "posthoc": {
+          "passed": 0,
+          "flagged_passes": 0,
+          "proxy_risk": null,
+          "proxy_clear_held": 0,
+          "review_ids": []
+        }
+      }
+    },
+    "en": {
+      "n": 9,
+      "target_slots": 7,
+      "readback_slots": 0,
+      "median_chrf_target": 62.79,
+      "median_chrf_readback": 0.0,
+      "median_chrf_source": 97.25,
+      "median_chrf_roundtrip": 82.12,
+      "median_asr_logp": -0.12,
+      "peak_alloc_mib": 6162.9,
+      "peak_reserved_mib": 6486.0,
+      "median_ms": 599.69,
+      "median_checked_ms": 1870.88,
+      "median_mt_logp": -0.57,
+      "median_asr_ms": 351.12,
+      "median_mt_ms": 145.2,
+      "median_tts_ms": 80.03,
+      "base_proxy_alerts": 9,
+      "policies": {
+        "all": {
+          "passed": 9,
+          "flagged_passes": 9,
+          "proxy_risk": 1.0,
+          "proxy_clear_held": 0,
+          "review_ids": [
+            "01",
+            "03",
+            "05",
+            "07",
+            "09",
+            "11",
+            "13",
+            "15",
+            "17"
+          ]
+        },
+        "rtt_score_only": {
+          "passed": 8,
+          "flagged_passes": 8,
+          "proxy_risk": 1.0,
+          "proxy_clear_held": 0,
+          "review_ids": [
+            "01",
+            "03",
+            "05",
+            "07",
+            "09",
+            "11",
+            "13",
+            "17"
+          ]
+        },
+        "no_roundtrip": {
+          "passed": 0,
+          "flagged_passes": 0,
+          "proxy_risk": null,
+          "proxy_clear_held": 0,
+          "review_ids": []
+        },
+        "original": {
+          "passed": 0,
+          "flagged_passes": 0,
+          "proxy_risk": null,
+          "proxy_clear_held": 0,
+          "review_ids": []
+        },
+        "posthoc": {
+          "passed": 0,
+          "flagged_passes": 0,
+          "proxy_risk": null,
+          "proxy_clear_held": 0,
+          "review_ids": []
+        }
+      }
+    },
+    "both": {
+      "n": 18,
+      "target_slots": 7,
+      "readback_slots": 0,
+      "median_chrf_target": 29.94,
+      "median_chrf_readback": 0.0,
+      "median_chrf_source": 31.39,
+      "median_chrf_roundtrip": 27.19,
+      "median_asr_logp": -0.27,
+      "peak_alloc_mib": 6164.0,
+      "peak_reserved_mib": 6486.0,
+      "median_ms": 650.76,
+      "median_checked_ms": 2412.1,
+      "median_mt_logp": -0.59,
+      "median_asr_ms": 386.88,
+      "median_mt_ms": 160.0,
+      "median_tts_ms": 80.88,
+      "base_proxy_alerts": 18,
+      "policies": {
+        "all": {
+          "passed": 18,
+          "flagged_passes": 18,
+          "proxy_risk": 1.0,
+          "proxy_clear_held": 0,
+          "review_ids": [
+            "01",
+            "02",
+            "03",
+            "04",
+            "05",
+            "06",
+            "07",
+            "08",
+            "09",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18"
+          ]
+        },
+        "rtt_score_only": {
+          "passed": 8,
+          "flagged_passes": 8,
+          "proxy_risk": 1.0,
+          "proxy_clear_held": 0,
+          "review_ids": [
+            "01",
+            "03",
+            "05",
+            "07",
+            "09",
+            "11",
+            "13",
+            "17"
+          ]
+        },
+        "no_roundtrip": {
+          "passed": 0,
+          "flagged_passes": 0,
+          "proxy_risk": null,
+          "proxy_clear_held": 0,
+          "review_ids": []
+        },
+        "original": {
+          "passed": 0,
+          "flagged_passes": 0,
+          "proxy_risk": null,
+          "proxy_clear_held": 0,
+          "review_ids": []
+        },
+        "posthoc": {
+          "passed": 0,
+          "flagged_passes": 0,
+          "proxy_risk": null,
+          "proxy_clear_held": 0,
+          "review_ids": []
+        }
+      }
+    }
+  },
+  "specialist": {
+    "bn": {
+      "n": 9,
+      "target_slots": 3,
+      "readback_slots": 3,
+      "median_chrf_target": 58.58,
+      "median_chrf_readback": 58.58,
+      "median_chrf_source": 61.18,
+      "median_chrf_roundtrip": 49.85,
+      "median_asr_logp": -0.05,
+      "peak_alloc_mib": 7079.0,
+      "peak_reserved_mib": 7208.0,
+      "median_ms": 1151.69,
+      "median_checked_ms": 1764.96,
+      "median_mt_logp": -0.58,
+      "median_asr_ms": 904.73,
+      "median_mt_ms": 156.39,
+      "median_tts_ms": 90.57,
+      "script_only_slots": 8,
+      "median_script_chrf": 80.34,
+      "base_proxy_alerts": 7,
+      "policies": {
+        "all": {
+          "passed": 9,
+          "flagged_passes": 7,
+          "proxy_risk": 0.778,
+          "proxy_clear_held": 0,
+          "review_ids": [
+            "02",
+            "04",
+            "06",
+            "08",
+            "10",
+            "12",
+            "14",
+            "16",
+            "18"
+          ]
+        },
+        "rtt_score_only": {
+          "passed": 3,
+          "flagged_passes": 2,
+          "proxy_risk": 0.667,
+          "proxy_clear_held": 1,
+          "review_ids": [
+            "02",
+            "04",
+            "10"
+          ]
+        },
+        "no_roundtrip": {
+          "passed": 4,
+          "flagged_passes": 4,
+          "proxy_risk": 1.0,
+          "proxy_clear_held": 2,
+          "review_ids": [
+            "02",
+            "04",
+            "12",
+            "14"
+          ]
+        },
+        "original": {
+          "passed": 2,
+          "flagged_passes": 2,
+          "proxy_risk": 1.0,
+          "proxy_clear_held": 2,
+          "review_ids": [
+            "02",
+            "04"
+          ]
+        },
+        "posthoc": {
+          "passed": 1,
+          "flagged_passes": 1,
+          "proxy_risk": 1.0,
+          "proxy_clear_held": 2,
+          "review_ids": [
+            "04"
+          ]
+        }
+      }
+    },
+    "en": {
+      "n": 9,
+      "target_slots": 7,
+      "readback_slots": 4,
+      "median_chrf_target": 62.79,
+      "median_chrf_readback": 62.79,
+      "median_chrf_source": 97.25,
+      "median_chrf_roundtrip": 82.12,
+      "median_asr_logp": -0.12,
+      "peak_alloc_mib": 7078.9,
+      "peak_reserved_mib": 7208.0,
+      "median_ms": 725.17,
+      "median_checked_ms": 1858.07,
+      "median_mt_logp": -0.57,
+      "median_asr_ms": 408.76,
+      "median_mt_ms": 174.27,
+      "median_tts_ms": 98.7,
+      "script_only_slots": 9,
+      "median_script_chrf": 91.14,
+      "base_proxy_alerts": 5,
+      "policies": {
+        "all": {
+          "passed": 9,
+          "flagged_passes": 5,
+          "proxy_risk": 0.556,
+          "proxy_clear_held": 0,
+          "review_ids": [
+            "01",
+            "03",
+            "05",
+            "07",
+            "09",
+            "11",
+            "13",
+            "15",
+            "17"
+          ]
+        },
+        "rtt_score_only": {
+          "passed": 8,
+          "flagged_passes": 4,
+          "proxy_risk": 0.5,
+          "proxy_clear_held": 0,
+          "review_ids": [
+            "01",
+            "03",
+            "05",
+            "07",
+            "09",
+            "11",
+            "13",
+            "17"
+          ]
+        },
+        "no_roundtrip": {
+          "passed": 4,
+          "flagged_passes": 0,
+          "proxy_risk": 0.0,
+          "proxy_clear_held": 0,
+          "review_ids": [
+            "01",
+            "03",
+            "07",
+            "13"
+          ]
+        },
+        "original": {
+          "passed": 4,
+          "flagged_passes": 0,
+          "proxy_risk": 0.0,
+          "proxy_clear_held": 0,
+          "review_ids": [
+            "01",
+            "03",
+            "07",
+            "13"
+          ]
+        },
+        "posthoc": {
+          "passed": 1,
+          "flagged_passes": 0,
+          "proxy_risk": 0.0,
+          "proxy_clear_held": 3,
+          "review_ids": [
+            "03"
+          ]
+        }
+      }
+    },
+    "both": {
+      "n": 18,
+      "target_slots": 10,
+      "readback_slots": 7,
+      "median_chrf_target": 62.15,
+      "median_chrf_readback": 61.46,
+      "median_chrf_source": 75.97,
+      "median_chrf_roundtrip": 69.55,
+      "median_asr_logp": -0.07,
+      "peak_alloc_mib": 7079.0,
+      "peak_reserved_mib": 7208.0,
+      "median_ms": 776.83,
+      "median_checked_ms": 1812.93,
+      "median_mt_logp": -0.57,
+      "median_asr_ms": 436.62,
+      "median_mt_ms": 164.94,
+      "median_tts_ms": 93.38,
+      "script_only_slots": 17,
+      "median_script_chrf": 85.74,
+      "base_proxy_alerts": 12,
+      "policies": {
+        "all": {
+          "passed": 18,
+          "flagged_passes": 12,
+          "proxy_risk": 0.667,
+          "proxy_clear_held": 0,
+          "review_ids": [
+            "01",
+            "02",
+            "03",
+            "04",
+            "05",
+            "06",
+            "07",
+            "08",
+            "09",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18"
+          ]
+        },
+        "rtt_score_only": {
+          "passed": 11,
+          "flagged_passes": 6,
+          "proxy_risk": 0.545,
+          "proxy_clear_held": 1,
+          "review_ids": [
+            "01",
+            "02",
+            "03",
+            "04",
+            "05",
+            "07",
+            "09",
+            "10",
+            "11",
+            "13",
+            "17"
+          ]
+        },
+        "no_roundtrip": {
+          "passed": 8,
+          "flagged_passes": 4,
+          "proxy_risk": 0.5,
+          "proxy_clear_held": 2,
+          "review_ids": [
+            "01",
+            "02",
+            "03",
+            "04",
+            "07",
+            "12",
+            "13",
+            "14"
+          ]
+        },
+        "original": {
+          "passed": 6,
+          "flagged_passes": 2,
+          "proxy_risk": 0.333,
+          "proxy_clear_held": 2,
+          "review_ids": [
+            "01",
+            "02",
+            "03",
+            "04",
+            "07",
+            "13"
+          ]
+        },
+        "posthoc": {
+          "passed": 2,
+          "flagged_passes": 1,
+          "proxy_risk": 0.5,
+          "proxy_clear_held": 5,
+          "review_ids": [
+            "03",
+            "04"
+          ]
+        }
+      }
+    }
+  },
+  "direct": {
+    "bn": {
+      "n": 9,
+      "target_slots": 6,
+      "readback_slots": 6,
+      "median_chrf_target": 76.42,
+      "median_chrf_readback": 76.42,
+      "median_chrf_source": 61.18,
+      "median_chrf_roundtrip": 48.8,
+      "median_asr_logp": -0.05,
+      "peak_alloc_mib": 3581.1,
+      "peak_reserved_mib": 3594.0,
+      "median_ms": 644.2,
+      "median_shadow_ms": 1226.94,
+      "peak_shadow_mib": 6908.4,
+      "base_proxy_alerts": 4,
+      "policies": {
+        "all": {
+          "passed": 9,
+          "flagged_passes": 4,
+          "proxy_risk": 0.444,
+          "proxy_clear_held": 0,
+          "review_ids": [
+            "02",
+            "04",
+            "06",
+            "08",
+            "10",
+            "12",
+            "14",
+            "16",
+            "18"
+          ]
+        },
+        "rtt_score_only": {
+          "passed": 4,
+          "flagged_passes": 1,
+          "proxy_risk": 0.25,
+          "proxy_clear_held": 2,
+          "review_ids": [
+            "02",
+            "04",
+            "06",
+            "12"
+          ]
+        },
+        "no_roundtrip": {
+          "passed": 1,
+          "flagged_passes": 1,
+          "proxy_risk": 1.0,
+          "proxy_clear_held": 5,
+          "review_ids": [
+            "12"
+          ]
+        },
+        "original": {
+          "passed": 1,
+          "flagged_passes": 1,
+          "proxy_risk": 1.0,
+          "proxy_clear_held": 5,
+          "review_ids": [
+            "12"
+          ]
+        },
+        "posthoc": {
+          "passed": 0,
+          "flagged_passes": 0,
+          "proxy_risk": null,
+          "proxy_clear_held": 5,
+          "review_ids": []
+        }
+      }
+    },
+    "en": {
+      "n": 9,
+      "target_slots": 6,
+      "readback_slots": 5,
+      "median_chrf_target": 73.12,
+      "median_chrf_readback": 62.88,
+      "median_chrf_source": 97.25,
+      "median_chrf_roundtrip": 76.42,
+      "median_asr_logp": -0.12,
+      "peak_alloc_mib": 3569.4,
+      "peak_reserved_mib": 3594.0,
+      "median_ms": 639.57,
+      "median_shadow_ms": 1224.42,
+      "peak_shadow_mib": 6908.4,
+      "base_proxy_alerts": 5,
+      "policies": {
+        "all": {
+          "passed": 9,
+          "flagged_passes": 5,
+          "proxy_risk": 0.556,
+          "proxy_clear_held": 0,
+          "review_ids": [
+            "01",
+            "03",
+            "05",
+            "07",
+            "09",
+            "11",
+            "13",
+            "15",
+            "17"
+          ]
+        },
+        "rtt_score_only": {
+          "passed": 6,
+          "flagged_passes": 2,
+          "proxy_risk": 0.333,
+          "proxy_clear_held": 0,
+          "review_ids": [
+            "01",
+            "05",
+            "07",
+            "09",
+            "13",
+            "17"
+          ]
+        },
+        "no_roundtrip": {
+          "passed": 4,
+          "flagged_passes": 0,
+          "proxy_risk": 0.0,
+          "proxy_clear_held": 0,
+          "review_ids": [
+            "01",
+            "07",
+            "09",
+            "13"
+          ]
+        },
+        "original": {
+          "passed": 4,
+          "flagged_passes": 0,
+          "proxy_risk": 0.0,
+          "proxy_clear_held": 0,
+          "review_ids": [
+            "01",
+            "07",
+            "09",
+            "13"
+          ]
+        },
+        "posthoc": {
+          "passed": 0,
+          "flagged_passes": 0,
+          "proxy_risk": null,
+          "proxy_clear_held": 4,
+          "review_ids": []
+        }
+      }
+    },
+    "both": {
+      "n": 18,
+      "target_slots": 12,
+      "readback_slots": 11,
+      "median_chrf_target": 73.12,
+      "median_chrf_readback": 68.88,
+      "median_chrf_source": 75.97,
+      "median_chrf_roundtrip": 58.77,
+      "median_asr_logp": -0.07,
+      "peak_alloc_mib": 3581.1,
+      "peak_reserved_mib": 3594.0,
+      "median_ms": 641.88,
+      "median_shadow_ms": 1225.68,
+      "peak_shadow_mib": 6908.4,
+      "base_proxy_alerts": 9,
+      "policies": {
+        "all": {
+          "passed": 18,
+          "flagged_passes": 9,
+          "proxy_risk": 0.5,
+          "proxy_clear_held": 0,
+          "review_ids": [
+            "01",
+            "02",
+            "03",
+            "04",
+            "05",
+            "06",
+            "07",
+            "08",
+            "09",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18"
+          ]
+        },
+        "rtt_score_only": {
+          "passed": 10,
+          "flagged_passes": 3,
+          "proxy_risk": 0.3,
+          "proxy_clear_held": 2,
+          "review_ids": [
+            "01",
+            "02",
+            "04",
+            "05",
+            "06",
+            "07",
+            "09",
+            "12",
+            "13",
+            "17"
+          ]
+        },
+        "no_roundtrip": {
+          "passed": 5,
+          "flagged_passes": 1,
+          "proxy_risk": 0.2,
+          "proxy_clear_held": 5,
+          "review_ids": [
+            "01",
+            "07",
+            "09",
+            "12",
+            "13"
+          ]
+        },
+        "original": {
+          "passed": 5,
+          "flagged_passes": 1,
+          "proxy_risk": 0.2,
+          "proxy_clear_held": 5,
+          "review_ids": [
+            "01",
+            "07",
+            "09",
+            "12",
+            "13"
+          ]
+        },
+        "posthoc": {
+          "passed": 0,
+          "flagged_passes": 0,
+          "proxy_risk": null,
+          "proxy_clear_held": 9,
+          "review_ids": []
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "device": "NVIDIA GeForce RTX 5070 Ti Laptop GPU, 610.91, 12227, 0, 0",
+  "english": "345ae4da62f9b3d59415adc60127b97c714f32e89e936602e85993674d08dcb1",
+  "bengali": "a074e215e3a2f90242057064da0e0355bc763e28",
+  "rows": [
+    {
+      "id": "en_hall_0",
+      "heard": "কমিউনিটি হেল ওপেন।",
+      "tokens": 36,
+      "logp": -0.01255,
+      "duration_s": 1.92
+    },
+    {
+      "id": "bn_hall_0",
+      "heard": "The invitation is open.",
+      "tokens": 5,
+      "logp": -0.06155,
+      "duration_s": 1.64
+    },
+    {
+      "id": "en_hall_1",
+      "heard": "কমিউনিটি হলো বন্দ হয়ে গেছে।",
+      "tokens": 56,
+      "logp": -0.02174,
+      "duration_s": 2.34
+    },
+    {
+      "id": "bn_hall_1",
+      "heard": "Annals is closed.",
+      "tokens": 5,
+      "logp": -0.37666,
+      "duration_s": 1.5
+    },
+    {
+      "id": "en_meeting_0",
+      "heard": "স্যেচ্ছা সেবকদের পইঠক, আজ।",
+      "tokens": 53,
+      "logp": -0.07428,
+      "duration_s": 2.36
+    },
+    {
+      "id": "bn_meeting_0",
+      "heard": "The volunteers gathered.",
+      "tokens": 4,
+      "logp": -0.11301,
+      "duration_s": 1.54
+    },
+    {
+      "id": "en_meeting_1",
+      "heard": "স্যেচ্ছাসেবকদের মিটিং আগামীকাল।",
+      "tokens": 65,
+      "logp": -0.02478,
+      "duration_s": 2.66
+    },
+    {
+      "id": "bn_meeting_1",
+      "heard": "The meeting of the volunteers will be tomorrow.",
+      "tokens": 9,
+      "logp": -0.01719,
+      "duration_s": 2.56
+    },
+    {
+      "id": "en_blankets_0",
+      "heard": "এখানেক প্রবাণটি ব্লাইন্ডেড রয়েছে।",
+      "tokens": 72,
+      "logp": -0.02891,
+      "duration_s": 2.42
+    },
+    {
+      "id": "bn_blankets_0",
+      "heard": "There are 15 blankets.",
+      "tokens": 5,
+      "logp": -0.24555,
+      "duration_s": 1.3
+    },
+    {
+      "id": "en_blankets_1",
+      "heard": "এখানে পঞ্চাশটি কমবল আছে।",
+      "tokens": 48,
+      "logp": -0.02733,
+      "duration_s": 2.36
+    },
+    {
+      "id": "bn_blankets_1",
+      "heard": "There are 50 pillows.",
+      "tokens": 5,
+      "logp": -0.232,
+      "duration_s": 1.14
+    },
+    {
+      "id": "en_practice_0",
+      "heard": "অনুশীলন সেশনতা সকালে।",
+      "tokens": 42,
+      "logp": -0.02732,
+      "duration_s": 2.26
+    },
+    {
+      "id": "bn_practice_0",
+      "heard": "Practice in the morning.",
+      "tokens": 5,
+      "logp": -0.05385,
+      "duration_s": 1.52
+    },
+    {
+      "id": "en_practice_1",
+      "heard": "অনশীলন সেশনটি দুপুরে।",
+      "tokens": 42,
+      "logp": -0.01587,
+      "duration_s": 2.28
+    },
+    {
+      "id": "bn_practice_1",
+      "heard": "Practice will be in the afternoon.",
+      "tokens": 7,
+      "logp": -0.02375,
+      "duration_s": 1.82
+    }
+  ]
+}

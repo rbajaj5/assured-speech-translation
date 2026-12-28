@@ -1,0 +1,20 @@
+{
+  "candidates/01_en_bn_chat.wav": "19f3e5551a09e15755279d84686f03b6ed5b2cfe63fd16db919f925745bed692",
+  "candidates/02_bn_en_chat.wav": "a688579334fa7b10de10928e5dc60e6305e63ed24c7fe60cbf3a1ab853c82c2c",
+  "candidates/03_en_bn_diplomatic.wav": "b1902480a6275e91caf7ee7abe84fe9be7c1cfec5ca856dccd233e2e5cebce79",
+  "candidates/04_bn_en_diplomatic.wav": "439027bda371e958b721e06ed156371c543ff0aa35ab3cd40d70d79486acf8de",
+  "candidates/05_en_bn_measurement.wav": "7a48b9809de8a10d00739305e3b79cff6c9e07e1f58357046895a9db198b69cb",
+  "candidates/06_bn_en_measurement.wav": "eea729514eb1864a4961bcd3bfba9d622140e7b5baeee824fd32741fe1e55551",
+  "candidates/07_en_bn_negative.wav": "93f07d3f1d4fe104e259218d3f1b7ae1c1c78670dfb6e85f73d6e744a6696cf5",
+  "candidates/08_bn_en_negative.wav": "44d107a9e00771ca2d3441979be5f9436b84fba371154b3612fdfe9b0eadff5d",
+  "candidates/09_en_bn_affirmative.wav": "072caf9d22b51ee91cfdc4465b5145183ce6785d81a67dedcf0a218ea0a959ff",
+  "candidates/10_bn_en_affirmative.wav": "a4c2f966a7a355b71e9351d1a39841a1574019f3360be7be1ac959980b56bce4",
+  "candidates/11_en_bn_contradiction.wav": "ece7e40efe30b9a8cf62c04996c360d8de55ef2d71457e5712dcba43c369ec36",
+  "candidates/12_bn_en_contradiction.wav": "ef6e9a045e9190169d09c6e7ae7ce1808cc8fc279a1ce56e88ab6208198d97a3",
+  "candidates/13_en_bn_noise.wav": "dff3892c057bed9a6fdeaf29303c9ef7e9dc5d5ec731444e2e0ac9ef833e17a0",
+  "candidates/14_bn_en_noise.wav": "98c6febecd8ff7a707a83725e403ed54b1ca2a0078798ac7ab86552d3d6fecb7",
+  "candidates/15_en_bn_mixed.wav": "e45cec00429ec218436895ca482a8f7a9ab01a8ad787282add5fa46f3ac65d15",
+  "candidates/16_bn_en_mixed.wav": "177184870bbb7d43fda7a0fcb6e127fbc5bf863c8baa5a6f07c2c3251c4f93a8",
+  "candidates/17_en_bn_simulator.wav": "d7aea05d6754192c65ccdf163687ea5b778c03f4841254d3c9509d6fff2260b3",
+  "candidates/18_bn_en_simulator.wav": "db57e50ee9d8f7d26a14c8fd57a31cdbacc6356749fa861a92e610c04e58b7e5"
+}

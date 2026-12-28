@@ -1,0 +1,18 @@
+{
+  "inputs/en_hall_0.wav": "60106a9f97c06e7b69fbdba91dd8faba1dececcc204a3e846cdbe065767e338e",
+  "inputs/bn_hall_0.wav": "c0a74ab6f01700ae744d84dcf77001d79a899262f6b7c814ac3bd250c792a61c",
+  "inputs/en_hall_1.wav": "e297f80e1b4f767569a0e51aef0432df6fe0db56bd51a70a158eb3243d60c0b5",
+  "inputs/bn_hall_1.wav": "bc9e7199d49416db222f9c21307c988b51645756862cfd8e64b087d6ab65b9ba",
+  "inputs/en_meeting_0.wav": "dadac6f58416cbfa92c2f6b0d05e99b2a1738cf3b6e8a312da0e32f7033eb630",
+  "inputs/bn_meeting_0.wav": "3c9cf595c63dc0154ccef6c687fb49f6dd15b55f1297e27329456eff82655b92",
+  "inputs/en_meeting_1.wav": "3533f162bdea3c2e3fb3dd5e583f128d109d60592da017404f733609b8eb5e62",
+  "inputs/bn_meeting_1.wav": "f1bad1b7854bf238790c04b8ff0a0613d09a18c2056d7bd9f9bc50bd184d0d7a",
+  "inputs/en_blankets_0.wav": "254eacb243a25f93634f44427374073c446153d32b0c655e461bfe7c352d0e4e",
+  "inputs/bn_blankets_0.wav": "fc21d67eda527aa95ce15a6a9cc6f4f7acf148b95166e9399a1a4976e3bba48b",
+  "inputs/en_blankets_1.wav": "edadb09004b05d17993e2c92863e929b98ebe781bb37742ff4d9aa5c125ca13f",
+  "inputs/bn_blankets_1.wav": "ff0e5c0cb1bb23e54e7ddddfa4ee93641e27c0531c5be02e69599c1529221204",
+  "inputs/en_practice_0.wav": "279491195fe4299fe83ff3470e8487529199426b6981ab5faa619871bfd0875f",
+  "inputs/bn_practice_0.wav": "9b90940cb2d0377e3135750bced2e3c3292b02d4f1a65a5d402b245bfb6cf2b9",
+  "inputs/en_practice_1.wav": "35330d92832074ad7d30ae471a934542ff9955748ecfca9b9bcbc48559c0e6f1",
+  "inputs/bn_practice_1.wav": "5660e37d6ad29a5a29add660fe9f8f6f89f6b16c16e12945da7a5c8bf5a72297"
+}

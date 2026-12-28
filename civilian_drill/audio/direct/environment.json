@@ -1,0 +1,9 @@
+{
+  "gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU, 610.91, 12227, 0, 0",
+  "revision": "5f8cc790b19fc3f67a61c105133b20b34e3dcb76",
+  "repo": "facebook/seamless-m4t-v2-large",
+  "load_s": 7.76,
+  "precision": "bf16",
+  "source": "civilian_drill/audio/source",
+  "script_sha256": "c2c2c74f47578a5b459584f96f76f626b9649329db50b5a4ac3982969ca7ac4f"
+}

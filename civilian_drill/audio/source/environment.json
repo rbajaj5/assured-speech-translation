@@ -1,0 +1,18 @@
+{
+  "device": "NVIDIA GeForce RTX 5070 Ti Laptop GPU, 610.91, 12227, 0, 0",
+  "seed": 1729,
+  "torch": "2.12.0.dev20260408+cu128",
+  "python": "3.12.10",
+  "cuda": "12.8",
+  "scripts": {
+    "pilot.py": "27ac33193e52b1b7263989bb0cc2652b7c31b2473f1831c6f56595a1e1bbad3c",
+    "direct.py": "c2c2c74f47578a5b459584f96f76f626b9649329db50b5a4ac3982969ca7ac4f",
+    "paired.py": "5bd36e89c9431630636f95306e389a50b85855ef8320680a51baedee12ab3a26",
+    "monitor.py": "1e11694936b379af3fdbf83a24d499b8b0848d47e676da3a7f109ae666aec953",
+    "civilian_drill/speech.py": "60ee98cf5d446c79cecd6ce1449a48272ddaab7d7e4794c29597cbfabdb65b9e"
+  },
+  "voices": {
+    "mms-tts-ben": "0da99de6074c8829121cdabfbdba423af18e8e56",
+    "mms-tts-eng": "c71de0fe7204c83f1c10820a7d696d0b450048ba"
+  }
+}

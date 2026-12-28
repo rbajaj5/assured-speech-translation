@@ -1,0 +1,44 @@
+{
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "device": "NVIDIA GeForce RTX 5070 Ti Laptop GPU, 610.91, 12227, 0, 0",
+  "torch": "2.12.0.dev20260408+cu128",
+  "cuda": "12.8",
+  "models": {
+    "mms-tts-ben": "0da99de6074c8829121cdabfbdba423af18e8e56",
+    "mms-tts-eng": "c71de0fe7204c83f1c10820a7d696d0b450048ba",
+    "nllb-200-distilled-600M": "f8d333a098d19b4fd9a8b18f94170487ad3f821d"
+  },
+  "whisper": "medium",
+  "seed": 1729,
+  "monitor": {
+    "asr_min_logp": -0.65,
+    "mt_min_logp": -0.8,
+    "roundtrip_min_chrf": 55,
+    "readback_min_chrf": 45,
+    "asr_max_no_speech": 0.55
+  },
+  "packages": {
+    "openai-whisper": "20250625",
+    "torch": "2.12.0.dev20260408+cu128",
+    "transformers": "5.3.0",
+    "tokenizers": "0.22.2",
+    "numpy": "2.4.2",
+    "scipy": "1.17.1",
+    "sacrebleu": "2.5.1",
+    "numba": "0.64.0",
+    "sentencepiece": "0.2.1",
+    "tiktoken": "0.12.0"
+  },
+  "load_s": 11.21,
+  "scripts": {
+    "pilot.py": "27ac33193e52b1b7263989bb0cc2652b7c31b2473f1831c6f56595a1e1bbad3c",
+    "monitor.py": "1e11694936b379af3fdbf83a24d499b8b0848d47e676da3a7f109ae666aec953",
+    "fetch_models.py": "dd0cdf613ceaeab789c4f6754a841bd1f0761ad24c963a1aa6ac01d229317982",
+    "cases.json": "75ac1a923d01233f07d794de0ce5a75c768f02b0320825e4f57a4eb0e89c9889",
+    "paired.py": "5bd36e89c9431630636f95306e389a50b85855ef8320680a51baedee12ab3a26",
+    "fetch_bn.py": "32abde5eabe1416c3c226e9af284fcd14e7f9b7d5697c23e6061f19a0effeced"
+  },
+  "bengali_recognizer": "Noobbbbb/whisper-small-bn-v2",
+  "revision": "a074e215e3a2f90242057064da0e0355bc763e28"
+}

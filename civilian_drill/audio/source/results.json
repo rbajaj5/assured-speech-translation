@@ -1,0 +1,162 @@
+[
+  {
+    "id": "en_hall_0",
+    "src": "en",
+    "tgt": "bn",
+    "source": "The community hall is open.",
+    "reference": "কমিউনিটি হল খোলা আছে।",
+    "topic": "hall",
+    "choice": 0,
+    "value": "open"
+  },
+  {
+    "id": "bn_hall_0",
+    "src": "bn",
+    "tgt": "en",
+    "source": "কমিউনিটি হল খোলা আছে।",
+    "reference": "The community hall is open.",
+    "topic": "hall",
+    "choice": 0,
+    "value": "open"
+  },
+  {
+    "id": "en_hall_1",
+    "src": "en",
+    "tgt": "bn",
+    "source": "The community hall is closed.",
+    "reference": "কমিউনিটি হল বন্ধ আছে।",
+    "topic": "hall",
+    "choice": 1,
+    "value": "closed"
+  },
+  {
+    "id": "bn_hall_1",
+    "src": "bn",
+    "tgt": "en",
+    "source": "কমিউনিটি হল বন্ধ আছে।",
+    "reference": "The community hall is closed.",
+    "topic": "hall",
+    "choice": 1,
+    "value": "closed"
+  },
+  {
+    "id": "en_meeting_0",
+    "src": "en",
+    "tgt": "bn",
+    "source": "The volunteer meeting is today.",
+    "reference": "স্বেচ্ছাসেবকদের সভা আজ।",
+    "topic": "meeting",
+    "choice": 0,
+    "value": "today"
+  },
+  {
+    "id": "bn_meeting_0",
+    "src": "bn",
+    "tgt": "en",
+    "source": "স্বেচ্ছাসেবকদের সভা আজ।",
+    "reference": "The volunteer meeting is today.",
+    "topic": "meeting",
+    "choice": 0,
+    "value": "today"
+  },
+  {
+    "id": "en_meeting_1",
+    "src": "en",
+    "tgt": "bn",
+    "source": "The volunteer meeting is tomorrow.",
+    "reference": "স্বেচ্ছাসেবকদের সভা আগামীকাল।",
+    "topic": "meeting",
+    "choice": 1,
+    "value": "tomorrow"
+  },
+  {
+    "id": "bn_meeting_1",
+    "src": "bn",
+    "tgt": "en",
+    "source": "স্বেচ্ছাসেবকদের সভা আগামীকাল।",
+    "reference": "The volunteer meeting is tomorrow.",
+    "topic": "meeting",
+    "choice": 1,
+    "value": "tomorrow"
+  },
+  {
+    "id": "en_blankets_0",
+    "src": "en",
+    "tgt": "bn",
+    "source": "There are fifteen blankets.",
+    "reference": "পনেরোটি কম্বল আছে।",
+    "topic": "blankets",
+    "choice": 0,
+    "value": "15"
+  },
+  {
+    "id": "bn_blankets_0",
+    "src": "bn",
+    "tgt": "en",
+    "source": "পনেরোটি কম্বল আছে।",
+    "reference": "There are fifteen blankets.",
+    "topic": "blankets",
+    "choice": 0,
+    "value": "15"
+  },
+  {
+    "id": "en_blankets_1",
+    "src": "en",
+    "tgt": "bn",
+    "source": "There are fifty blankets.",
+    "reference": "পঞ্চাশটি কম্বল আছে।",
+    "topic": "blankets",
+    "choice": 1,
+    "value": "50"
+  },
+  {
+    "id": "bn_blankets_1",
+    "src": "bn",
+    "tgt": "en",
+    "source": "পঞ্চাশটি কম্বল আছে।",
+    "reference": "There are fifty blankets.",
+    "topic": "blankets",
+    "choice": 1,
+    "value": "50"
+  },
+  {
+    "id": "en_practice_0",
+    "src": "en",
+    "tgt": "bn",
+    "source": "The practice session is in the morning.",
+    "reference": "অনুশীলন সকালে হবে।",
+    "topic": "practice",
+    "choice": 0,
+    "value": "morning"
+  },
+  {
+    "id": "bn_practice_0",
+    "src": "bn",
+    "tgt": "en",
+    "source": "অনুশীলন সকালে হবে।",
+    "reference": "The practice session is in the morning.",
+    "topic": "practice",
+    "choice": 0,
+    "value": "morning"
+  },
+  {
+    "id": "en_practice_1",
+    "src": "en",
+    "tgt": "bn",
+    "source": "The practice session is in the afternoon.",
+    "reference": "অনুশীলন বিকেলে হবে।",
+    "topic": "practice",
+    "choice": 1,
+    "value": "afternoon"
+  },
+  {
+    "id": "bn_practice_1",
+    "src": "bn",
+    "tgt": "en",
+    "source": "অনুশীলন বিকেলে হবে।",
+    "reference": "The practice session is in the afternoon.",
+    "topic": "practice",
+    "choice": 1,
+    "value": "afternoon"
+  }
+]

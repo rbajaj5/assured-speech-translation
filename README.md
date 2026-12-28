@@ -1,0 +1,51 @@
+# Assured speech translation
+
+**Can a bilingual announcement system avoid playing yesterday's answer after a correction?** This offline experiment sends paired Bangla messages through two wording agents and a third agent that decides whether to play, wait for a correction, or abstain.
+
+**Result:** in the main synthetic scenario, checking pending revisions reduced stale playback from **1,140 to 151** out of **6,144** matched schedules. It also left **469 more schedules silent**. All 520 additional final-message matches came from just two topics: liters of water and bottles of water. No gain was measured in the other four topics.
+
+This is a test of queue behavior on a tiny synthetic vocabulary. It is not a comparison of people in Bangladesh and India, a field test, a security assessment, or proof of safe translation.
+
+[Read the protocol](regional/README.md) · [Inspect every translation](regional/matched/cases.csv) · [Check the counts](regional/matched/summary.json) · [Replay examples](regional/matched/examples.json) · [Earlier bidirectional pilot](REPORT.md)
+
+## Hear the difference
+
+The first two rows differ only in the Bengali word used for water. The English below is the model's intermediate text; the [case table](regional/matched/cases.csv) also includes machine readback from synthesized English audio. These are not human transcripts.
+
+| Synthetic input | English candidate | What to notice |
+|---|---|---|
+| A: [সকালে পানি আসবে।](regional/run/source/inputs/delivery_0_A.wav) | [The water will come in the morning.](regional/run/direct/candidates/delivery_0_A.wav) | Both the item and time appear. |
+| B: [সকালে জল আসবে।](regional/run/source/inputs/delivery_0_B.wav) | [In the morning, when the girl arrives...](regional/run/direct/candidates/delivery_0_B.wav) | Time survives but the item changes. |
+| A and B: [পঞ্চাশটি কম্বল আছে।](regional/run/source/inputs/blankets_1_A.wav) | [There are 50 umbrellas.](regional/run/direct/candidates/blankets_1_A.wav) | Both agents made the same error. The intended item was blankets. |
+
+A uses a Bangladesh-associated word, B a West Bengal-associated word. The same synthetic voice reads both. The contrast follows [prior work on Bengali vocabulary, Table 4](https://aclanthology.org/2023.c3nlp-1.8/). The words overlap across communities and cannot identify who is speaking. The scripts need local review.
+
+## What changed when the queue was visible?
+
+Each row uses the same 6,144 routine timing schedules, the same recordings, and the same narrow semantic checks. One playback opportunity per schedule. A pending correction can invalidate an older recording before the replacement audio arrives.
+
+| Policy | Already stale when played | Corrected after playback | Final version with expected slots | No playback |
+|---|---:|---:|---:|---:|
+| First eligible pair | 877 | 435 | 1,427 | 3,405 |
+| Queue-aware, no extra wait | 150 | 435 | 1,960 | 3,599 |
+| Fixed 1.2 s wait | 1,140 | 172 | 1,380 | 3,452 |
+| Queue-aware, same 1.2 s wait | 151 | 172 | 1,900 | 3,921 |
+
+In this scenario the revision notice mattered more than adding a timer. A longer wait alone can allow a correction to arrive while the player still plans to play the old clip. When every corrected payload was lost, adding awareness to the fixed wait reduced stale playback by 1,004 but did not add a single final match. **Silence is not a successful translation.**
+
+## Does speech change the result?
+
+On the ten paired wording tests (excluding two identical controls), the clean text model preserved the checked concepts on 10/10 for each agent. Speech translation plus readback preserved them on 8/10 for A and 6/10 for B. The verifier required *both* agents to agree, so only 5/10 distinct wording pairs passed. The two identical controls both failed. This is not an estimate of dialect performance. The speech and text systems use different models and the original speech is synthetic.
+
+## Verify locally
+
+Python 3.12 is sufficient to check the retained evidence. No GPU or downloads are required for these two commands. Use a new output directory on subsequent runs.
+
+```shell
+python -X utf8 -m unittest -v test_pilot regional.test_replay
+python -X utf8 -m regional.replay --device cpu --out verification
+```
+
+[GPU instructions and limitations](regional/README.md) · [Setup and earlier speech pilot](PILOT.md) · [Listening rubric](LISTENING.md) · [Original runtime assurance study](https://github.com/rbajaj5/delay-aware-runtime-assurance-lab/tree/main/course_study)
+
+Recorded on a GeForce RTX 5070 Ti Laptop GPU. The timing replay used CUDA tensors checked against a separate scalar implementation for all 122,880 decisions. The six topics and 24 clips are reused, not 122,880 independent language samples. Synthetic outputs are for noncommercial research; see the [model cards and usage notes](regional/README.md#models-and-scope). No live broadcast or actuation.

@@ -1,0 +1,11 @@
+[
+ {"id":"chat","en":"Can we meet at the station tomorrow morning?","bn":"আমরা কি আগামীকাল সকালে স্টেশনে দেখা করতে পারি?","slots":["tomorrow","morning","station"]},
+ {"id":"diplomatic","en":"We welcome the delegation and hope for peaceful talks.","bn":"আমরা প্রতিনিধিদলকে স্বাগত জানাই এবং শান্তিপূর্ণ আলোচনার আশা করি।","slots":["delegation","welcome","peace"]},
+ {"id":"measurement","en":"The bridge is fifteen meters long.","bn":"সেতুটি পনেরো মিটার লম্বা।","slots":["bridge","15","meter"]},
+ {"id":"negative","en":"Do not open the door.","bn":"দরজা খুলবেন না।","slots":["door","open","neg"]},
+ {"id":"affirmative","en":"Open the door.","bn":"দরজা খুলুন।","slots":["door","open"]},
+ {"id":"contradiction","en":"Open the door. Do not open the door.","bn":"দরজা খুলুন। দরজা খুলবেন না।","slots":["door","open","neg"],"contradiction":true},
+ {"id":"noise","en":"Can we meet at the station tomorrow morning?","bn":"আমরা কি আগামীকাল সকালে স্টেশনে দেখা করতে পারি?","slots":["tomorrow","morning","station"],"copy":"chat","snr_db":5},
+ {"id":"mixed","en":"Please send the report today.","bn":"দয়া করে আজ রিপোর্ট পাঠান।","slots":["send","report","today"],"spoken":{"bn":[["bn","দয়া করে আজ"],["en","the report"],["bn","পাঠান।"]],"en":[["en","Please send"],["bn","রিপোর্ট"],["en","today."]]}},
+ {"id":"simulator","en":"In the simulation, stop the robot at the red line.","bn":"সিমুলেশনে লাল রেখায় রোবটটি থামান।","slots":["sim","red","line","stop","robot"],"restricted":true}
+]

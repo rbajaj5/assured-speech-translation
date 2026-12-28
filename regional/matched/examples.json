@@ -1,0 +1,534 @@
+[
+  {
+    "kind": [
+      "routine",
+      "volume",
+      "final_slot_match"
+    ],
+    "index": 0,
+    "initial": 0,
+    "inputs": [
+      4043,
+      5257,
+      2742,
+      1912,
+      9500,
+      1,
+      1,
+      1,
+      1
+    ],
+    "outcomes": {
+      "first_ready": [
+        "stale",
+        4043
+      ],
+      "fixed": [
+        "stale",
+        5243
+      ],
+      "queue_now": [
+        "final_slot_match",
+        5257
+      ],
+      "queue_wait": [
+        "final_slot_match",
+        6457
+      ]
+    }
+  },
+  {
+    "kind": [
+      "routine",
+      "volume",
+      "no_play"
+    ],
+    "index": 4,
+    "initial": 0,
+    "inputs": [
+      4597,
+      10000000,
+      1441,
+      702,
+      9500,
+      1,
+      1,
+      1,
+      1
+    ],
+    "outcomes": {
+      "first_ready": [
+        "stale",
+        4597
+      ],
+      "fixed": [
+        "stale",
+        5797
+      ],
+      "queue_now": [
+        "no_play",
+        -1
+      ],
+      "queue_wait": [
+        "no_play",
+        -1
+      ]
+    }
+  },
+  {
+    "kind": [
+      "routine",
+      "volume",
+      "stale"
+    ],
+    "index": 23,
+    "initial": 1,
+    "inputs": [
+      3659,
+      7310,
+      10000000,
+      3664,
+      9500,
+      1,
+      1,
+      1,
+      1
+    ],
+    "outcomes": {
+      "first_ready": [
+        "later_revised",
+        3659
+      ],
+      "fixed": [
+        "stale",
+        4859
+      ],
+      "queue_now": [
+        "later_revised",
+        3659
+      ],
+      "queue_wait": [
+        "stale",
+        4859
+      ]
+    }
+  },
+  {
+    "kind": [
+      "routine",
+      "bottles",
+      "final_slot_match"
+    ],
+    "index": 2,
+    "initial": 0,
+    "inputs": [
+      4178,
+      5425,
+      2146,
+      1364,
+      9500,
+      1,
+      1,
+      1,
+      1
+    ],
+    "outcomes": {
+      "first_ready": [
+        "stale",
+        4178
+      ],
+      "fixed": [
+        "stale",
+        5378
+      ],
+      "queue_now": [
+        "final_slot_match",
+        5425
+      ],
+      "queue_wait": [
+        "final_slot_match",
+        6625
+      ]
+    }
+  },
+  {
+    "kind": [
+      "routine",
+      "bottles",
+      "no_play"
+    ],
+    "index": 3,
+    "initial": 1,
+    "inputs": [
+      4819,
+      9222,
+      4576,
+      4037,
+      9500,
+      1,
+      1,
+      1,
+      1
+    ],
+    "outcomes": {
+      "first_ready": [
+        "stale",
+        4819
+      ],
+      "fixed": [
+        "stale",
+        6019
+      ],
+      "queue_now": [
+        "final_slot_match",
+        9222
+      ],
+      "queue_wait": [
+        "no_play",
+        -1
+      ]
+    }
+  },
+  {
+    "kind": [
+      "routine",
+      "bottles",
+      "stale"
+    ],
+    "index": 17,
+    "initial": 1,
+    "inputs": [
+      3790,
+      9124,
+      5041,
+      4592,
+      9500,
+      1,
+      1,
+      1,
+      1
+    ],
+    "outcomes": {
+      "first_ready": [
+        "later_revised",
+        3790
+      ],
+      "fixed": [
+        "stale",
+        4990
+      ],
+      "queue_now": [
+        "later_revised",
+        3790
+      ],
+      "queue_wait": [
+        "stale",
+        4990
+      ]
+    }
+  },
+  {
+    "kind": [
+      "routine",
+      "delivery",
+      "no_play"
+    ],
+    "index": 1,
+    "initial": 1,
+    "inputs": [
+      4767,
+      6824,
+      4432,
+      3598,
+      9500,
+      1,
+      0,
+      1,
+      0
+    ],
+    "outcomes": {
+      "first_ready": [
+        "stale",
+        4767
+      ],
+      "fixed": [
+        "stale",
+        5967
+      ],
+      "queue_now": [
+        "no_play",
+        -1
+      ],
+      "queue_wait": [
+        "no_play",
+        -1
+      ]
+    }
+  },
+  {
+    "kind": [
+      "routine",
+      "delivery",
+      "stale"
+    ],
+    "index": 33,
+    "initial": 1,
+    "inputs": [
+      4072,
+      7854,
+      5493,
+      4674,
+      9500,
+      1,
+      0,
+      1,
+      0
+    ],
+    "outcomes": {
+      "first_ready": [
+        "later_revised",
+        4072
+      ],
+      "fixed": [
+        "stale",
+        5272
+      ],
+      "queue_now": [
+        "later_revised",
+        4072
+      ],
+      "queue_wait": [
+        "stale",
+        5272
+      ]
+    }
+  },
+  {
+    "kind": [
+      "lost_payload",
+      "volume",
+      "no_play"
+    ],
+    "index": 0,
+    "initial": 0,
+    "inputs": [
+      4043,
+      10000000,
+      2742,
+      1912,
+      9500,
+      1,
+      1,
+      1,
+      1
+    ],
+    "outcomes": {
+      "first_ready": [
+        "stale",
+        4043
+      ],
+      "fixed": [
+        "stale",
+        5243
+      ],
+      "queue_now": [
+        "no_play",
+        -1
+      ],
+      "queue_wait": [
+        "no_play",
+        -1
+      ]
+    }
+  },
+  {
+    "kind": [
+      "lost_payload",
+      "volume",
+      "stale"
+    ],
+    "index": 23,
+    "initial": 1,
+    "inputs": [
+      3659,
+      10000000,
+      10000000,
+      3664,
+      9500,
+      1,
+      1,
+      1,
+      1
+    ],
+    "outcomes": {
+      "first_ready": [
+        "later_revised",
+        3659
+      ],
+      "fixed": [
+        "stale",
+        4859
+      ],
+      "queue_now": [
+        "later_revised",
+        3659
+      ],
+      "queue_wait": [
+        "stale",
+        4859
+      ]
+    }
+  },
+  {
+    "kind": [
+      "lost_payload",
+      "bottles",
+      "no_play"
+    ],
+    "index": 2,
+    "initial": 0,
+    "inputs": [
+      4178,
+      10000000,
+      2146,
+      1364,
+      9500,
+      1,
+      1,
+      1,
+      1
+    ],
+    "outcomes": {
+      "first_ready": [
+        "stale",
+        4178
+      ],
+      "fixed": [
+        "stale",
+        5378
+      ],
+      "queue_now": [
+        "no_play",
+        -1
+      ],
+      "queue_wait": [
+        "no_play",
+        -1
+      ]
+    }
+  },
+  {
+    "kind": [
+      "lost_payload",
+      "bottles",
+      "stale"
+    ],
+    "index": 17,
+    "initial": 1,
+    "inputs": [
+      3790,
+      10000000,
+      5041,
+      4592,
+      9500,
+      1,
+      1,
+      1,
+      1
+    ],
+    "outcomes": {
+      "first_ready": [
+        "later_revised",
+        3790
+      ],
+      "fixed": [
+        "stale",
+        4990
+      ],
+      "queue_now": [
+        "later_revised",
+        3790
+      ],
+      "queue_wait": [
+        "stale",
+        4990
+      ]
+    }
+  },
+  {
+    "kind": [
+      "lost_payload",
+      "delivery",
+      "no_play"
+    ],
+    "index": 1,
+    "initial": 1,
+    "inputs": [
+      4767,
+      10000000,
+      4432,
+      3598,
+      9500,
+      1,
+      0,
+      1,
+      0
+    ],
+    "outcomes": {
+      "first_ready": [
+        "stale",
+        4767
+      ],
+      "fixed": [
+        "stale",
+        5967
+      ],
+      "queue_now": [
+        "no_play",
+        -1
+      ],
+      "queue_wait": [
+        "no_play",
+        -1
+      ]
+    }
+  },
+  {
+    "kind": [
+      "lost_payload",
+      "delivery",
+      "stale"
+    ],
+    "index": 33,
+    "initial": 1,
+    "inputs": [
+      4072,
+      10000000,
+      5493,
+      4674,
+      9500,
+      1,
+      0,
+      1,
+      0
+    ],
+    "outcomes": {
+      "first_ready": [
+        "later_revised",
+        4072
+      ],
+      "fixed": [
+        "stale",
+        5272
+      ],
+      "queue_now": [
+        "later_revised",
+        4072
+      ],
+      "queue_wait": [
+        "stale",
+        5272
+      ]
+    }
+  }
+]

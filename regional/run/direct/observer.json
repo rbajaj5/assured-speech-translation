@@ -1,0 +1,198 @@
+{
+  "device": "NVIDIA GeForce RTX 5070 Ti Laptop GPU, 610.91, 12227, 0, 0",
+  "whisper_medium": "345ae4da62f9b3d59415adc60127b97c714f32e89e936602e85993674d08dcb1",
+  "rows": [
+    {
+      "id": "volume_0_A",
+      "heard": "There's 15 liters of water.",
+      "logp": -0.18,
+      "no_speech": 0.03483,
+      "ms": 1150.01,
+      "peak_mib": 3195.6
+    },
+    {
+      "id": "volume_0_B",
+      "heard": "There's 15 liters of water.",
+      "logp": -0.13617,
+      "no_speech": 0.01483,
+      "ms": 1271.29,
+      "peak_mib": 3195.6
+    },
+    {
+      "id": "volume_1_A",
+      "heard": "There's 50 liters of water.",
+      "logp": -0.19403,
+      "no_speech": 0.01078,
+      "ms": 1160.94,
+      "peak_mib": 3195.6
+    },
+    {
+      "id": "volume_1_B",
+      "heard": "There is 50 liters of water.",
+      "logp": -0.15966,
+      "no_speech": 0.01061,
+      "ms": 1152.27,
+      "peak_mib": 3195.6
+    },
+    {
+      "id": "distribution_0_A",
+      "heard": "Water will be provided today.",
+      "logp": -0.03521,
+      "no_speech": 0.00658,
+      "ms": 1031.84,
+      "peak_mib": 3195.6
+    },
+    {
+      "id": "distribution_0_B",
+      "heard": "Today will be the day of recording.",
+      "logp": -0.11035,
+      "no_speech": 0.03118,
+      "ms": 1252.46,
+      "peak_mib": 3195.6
+    },
+    {
+      "id": "distribution_1_A",
+      "heard": "Water will be provided in the autumn.",
+      "logp": -0.03465,
+      "no_speech": 0.01127,
+      "ms": 1281.3,
+      "peak_mib": 3195.6
+    },
+    {
+      "id": "distribution_1_B",
+      "heard": "Water will be given for the next reason.",
+      "logp": -0.03066,
+      "no_speech": 0.00432,
+      "ms": 1433.62,
+      "peak_mib": 3195.7
+    },
+    {
+      "id": "temperature_0_A",
+      "heard": "This water is not.",
+      "logp": -0.06566,
+      "no_speech": 0.00599,
+      "ms": 906.95,
+      "peak_mib": 3195.6
+    },
+    {
+      "id": "temperature_0_B",
+      "heard": "This water is cold.",
+      "logp": -0.04999,
+      "no_speech": 0.00267,
+      "ms": 901.77,
+      "peak_mib": 3195.6
+    },
+    {
+      "id": "temperature_1_A",
+      "heard": "This water is hot.",
+      "logp": -0.04963,
+      "no_speech": 0.00536,
+      "ms": 912.19,
+      "peak_mib": 3195.6
+    },
+    {
+      "id": "temperature_1_B",
+      "heard": "and Joe Golu.",
+      "logp": -0.32946,
+      "no_speech": 0.06808,
+      "ms": 755.79,
+      "peak_mib": 3195.6
+    },
+    {
+      "id": "bottles_0_A",
+      "heard": "There are 15 bottles of water here.",
+      "logp": -0.0937,
+      "no_speech": 0.00969,
+      "ms": 1085.14,
+      "peak_mib": 3195.6
+    },
+    {
+      "id": "bottles_0_B",
+      "heard": "There are 15 water bottles here.",
+      "logp": -0.16666,
+      "no_speech": 0.0094,
+      "ms": 1065.1,
+      "peak_mib": 3195.6
+    },
+    {
+      "id": "bottles_1_A",
+      "heard": "There are 50 bottles of water here.",
+      "logp": -0.12128,
+      "no_speech": 0.01201,
+      "ms": 1163.38,
+      "peak_mib": 3195.6
+    },
+    {
+      "id": "bottles_1_B",
+      "heard": "There are 50 bottles of water here.",
+      "logp": -0.12128,
+      "no_speech": 0.01201,
+      "ms": 1228.69,
+      "peak_mib": 3195.6
+    },
+    {
+      "id": "delivery_0_A",
+      "heard": "The water will come in the morning.",
+      "logp": -0.03415,
+      "no_speech": 0.03396,
+      "ms": 1224.05,
+      "peak_mib": 3195.6
+    },
+    {
+      "id": "delivery_0_B",
+      "heard": "in the morning when the girl arrives.",
+      "logp": -0.11303,
+      "no_speech": 0.01178,
+      "ms": 1321.11,
+      "peak_mib": 3195.6
+    },
+    {
+      "id": "delivery_1_A",
+      "heard": "The water will come in the afternoon.",
+      "logp": -0.02479,
+      "no_speech": 0.00917,
+      "ms": 1425.08,
+      "peak_mib": 3195.6
+    },
+    {
+      "id": "delivery_1_B",
+      "heard": "In the afternoon, the water will come.",
+      "logp": -0.07566,
+      "no_speech": 0.01591,
+      "ms": 1646.78,
+      "peak_mib": 3195.7
+    },
+    {
+      "id": "blankets_0_A",
+      "heard": "There are 15 corals.",
+      "logp": -0.47033,
+      "no_speech": 0.02961,
+      "ms": 1377.29,
+      "peak_mib": 3195.6
+    },
+    {
+      "id": "blankets_0_B",
+      "heard": "There are 15 corals.",
+      "logp": -0.47033,
+      "no_speech": 0.02961,
+      "ms": 1401.37,
+      "peak_mib": 3195.6
+    },
+    {
+      "id": "blankets_1_A",
+      "heard": "There are 50 umbrellas.",
+      "logp": -0.13398,
+      "no_speech": 0.0569,
+      "ms": 2203.38,
+      "peak_mib": 3195.6
+    },
+    {
+      "id": "blankets_1_B",
+      "heard": "There are 50 umbrellas.",
+      "logp": -0.13398,
+      "no_speech": 0.0569,
+      "ms": 6022.81,
+      "peak_mib": 3195.6
+    }
+  ]
+}
