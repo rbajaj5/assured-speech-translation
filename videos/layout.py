@@ -41,7 +41,8 @@ def bengali(s,px):
     hb.shape(hf,buf)
     ft=freetype.Face(str(FONTS/"Nirmala.ttc"),index=1)
     ft.set_pixel_sizes(0,px)
-    m=np.zeros((px*3,px*20),dtype="uint8")
+    width=sum(pos.x_advance for pos in buf.glyph_positions)//64+3*px
+    m=np.zeros((px*3,width),dtype="uint8")
     pen=px
     for info,pos in zip(buf.glyph_infos,buf.glyph_positions):
         assert info.codepoint!=0

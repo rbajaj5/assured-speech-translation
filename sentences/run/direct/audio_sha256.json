@@ -1,0 +1,14 @@
+{
+  "candidates/alarm_0.wav": "662f281d9cc5c9d45062aef3a4d4b569bf48670d89424a5f02293af822c28fad",
+  "candidates/alarm_1.wav": "2533a8604364b0cde13d1e2a77817c32c0b194fedf431db027f8a98944f93348",
+  "candidates/cook_0.wav": "43983dd5f332297a660aecad899dda890e2e37b860894b2c02b6eafc1c8e2f56",
+  "candidates/cook_1.wav": "8a0f50c9bcc30f2b373436012a27785a7610910cccf2c4901c57590b26039457",
+  "candidates/fry_0.wav": "2935e4b40ed6f304dea219c27037a1ef6bacf18e17642d02a6f50bb0520c4ddc",
+  "candidates/fry_1.wav": "2cb20d0cd9b89bb383f0f4a008f423ee992dc3d2491dee29fe8670075aec7eaa",
+  "candidates/mix_0.wav": "3325e5de04d4136a641cedca03416750ec339c61c03949032d73bca1ce512526",
+  "candidates/mix_1.wav": "61b3e5ae60c00a711ad01306f9cd2c24d53f76415b75ea2047cde3e641ba4cfe",
+  "candidates/query_0.wav": "3c90f10ba4fec8914363163d56ca6b43c37ad0d916ee004fdb1f8a000b5e13ec",
+  "candidates/query_1.wav": "a271c509ba2511886d10a2b7da17038dd8b00fe7734da34b78c769cd0a5b4027",
+  "candidates/weather_0.wav": "65ac43fed635de89c68829679c294914631130a31dc8cacb101f29a1f8d2090c",
+  "candidates/weather_1.wav": "dc5183a265c2840e968d14aff08c38718fbfd80357bfcae81f36bd8f1a04e2fe"
+}

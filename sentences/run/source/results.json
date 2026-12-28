@@ -1,0 +1,200 @@
+[
+  {
+    "id": "cook_0",
+    "topic": "cook",
+    "version": 0,
+    "src": "bn",
+    "tgt": "en",
+    "source": "চিনি দিয়ে রান্না করুন",
+    "gloss": "Cook it with sugar.",
+    "origin": {
+      "region": "Bangladesh",
+      "dataset": "OpenSLR 53",
+      "utterance": "00e1c4c2c0",
+      "license": "CC BY-SA 4.0"
+    },
+    "duration": 3.4
+  },
+  {
+    "id": "cook_1",
+    "topic": "cook",
+    "version": 1,
+    "src": "bn",
+    "tgt": "en",
+    "source": "১৫-২০ মিনিট রান্না করুন",
+    "gloss": "Cook it for fifteen to twenty minutes.",
+    "origin": {
+      "region": "Bangladesh",
+      "dataset": "OpenSLR 53",
+      "utterance": "350c0855fa",
+      "license": "CC BY-SA 4.0"
+    },
+    "duration": 4.3
+  },
+  {
+    "id": "fry_0",
+    "topic": "fry",
+    "version": 0,
+    "src": "bn",
+    "tgt": "en",
+    "source": "রসুন দিয়ে ভাজুন",
+    "gloss": "Fry it with garlic.",
+    "origin": {
+      "region": "Bangladesh",
+      "dataset": "OpenSLR 53",
+      "utterance": "678f62abe3",
+      "license": "CC BY-SA 4.0"
+    },
+    "duration": 3.9
+  },
+  {
+    "id": "fry_1",
+    "topic": "fry",
+    "version": 1,
+    "src": "bn",
+    "tgt": "en",
+    "source": "সয়াসস দিয়ে ভাজুন",
+    "gloss": "Fry it with soy sauce.",
+    "origin": {
+      "region": "Bangladesh",
+      "dataset": "OpenSLR 53",
+      "utterance": "11c69426d5",
+      "license": "CC BY-SA 4.0"
+    },
+    "duration": 2.8
+  },
+  {
+    "id": "mix_0",
+    "topic": "mix",
+    "version": 0,
+    "src": "bn",
+    "tgt": "en",
+    "source": "এতে আইসিং সুগার মেশান",
+    "gloss": "Mix icing sugar into it.",
+    "origin": {
+      "region": "Bangladesh",
+      "dataset": "OpenSLR 53",
+      "utterance": "0ef064d4ad",
+      "license": "CC BY-SA 4.0"
+    },
+    "duration": 3.6
+  },
+  {
+    "id": "mix_1",
+    "topic": "mix",
+    "version": 1,
+    "src": "bn",
+    "tgt": "en",
+    "source": "এরপর দুধে ২ চামচ মধু মেশান",
+    "gloss": "Then mix two spoonfuls of honey into the milk.",
+    "origin": {
+      "region": "Bangladesh",
+      "dataset": "OpenSLR 53",
+      "utterance": "6f17030260",
+      "license": "CC BY-SA 4.0"
+    },
+    "duration": 4.2
+  },
+  {
+    "id": "alarm_0",
+    "topic": "alarm",
+    "version": 0,
+    "src": "bn",
+    "tgt": "en",
+    "source": "সকাল সাতটায় আমার জন্য অ্যালার্ম দাও",
+    "gloss": "Set an alarm for me at seven in the morning.",
+    "origin": {
+      "region": "West Bengal",
+      "dataset": "IndicVoices-R Bengali",
+      "train_row": 7458,
+      "revision": "0540449f8721bea30e02d43fc8af02703d942023",
+      "license": "CC BY 4.0"
+    },
+    "duration": 2.9400625
+  },
+  {
+    "id": "alarm_1",
+    "topic": "alarm",
+    "version": 1,
+    "src": "bn",
+    "tgt": "en",
+    "source": "পাঁচ ঘন্টা পর আমাকে ডেকে দেওয়ার জন্যে একটি অ্যালার্ম দাও",
+    "gloss": "Set an alarm to wake me up in five hours.",
+    "origin": {
+      "region": "West Bengal",
+      "dataset": "IndicVoices-R Bengali",
+      "train_row": 6901,
+      "revision": "0540449f8721bea30e02d43fc8af02703d942023",
+      "license": "CC BY 4.0"
+    },
+    "duration": 3.261
+  },
+  {
+    "id": "weather_0",
+    "topic": "weather",
+    "version": 0,
+    "src": "bn",
+    "tgt": "en",
+    "source": "আমাকে আজকের আবহাওয়া জানাও",
+    "gloss": "Tell me today's weather.",
+    "origin": {
+      "region": "West Bengal",
+      "dataset": "IndicVoices-R Bengali",
+      "train_row": 3399,
+      "revision": "0540449f8721bea30e02d43fc8af02703d942023",
+      "license": "CC BY 4.0"
+    },
+    "duration": 2.622
+  },
+  {
+    "id": "weather_1",
+    "topic": "weather",
+    "version": 1,
+    "src": "bn",
+    "tgt": "en",
+    "source": "আমার কি আজ রেনকোট লাগবে",
+    "gloss": "Will I need a raincoat today?",
+    "origin": {
+      "region": "West Bengal",
+      "dataset": "IndicVoices-R Bengali",
+      "train_row": 6560,
+      "revision": "0540449f8721bea30e02d43fc8af02703d942023",
+      "license": "CC BY 4.0"
+    },
+    "duration": 5.632
+  },
+  {
+    "id": "query_0",
+    "topic": "query",
+    "version": 0,
+    "src": "bn",
+    "tgt": "en",
+    "source": "তুমি কি বলতে পারবে আমি কী কী অ্যালার্ম সেট করেছি",
+    "gloss": "Can you tell me which alarms I have set?",
+    "origin": {
+      "region": "West Bengal",
+      "dataset": "IndicVoices-R Bengali",
+      "train_row": 2417,
+      "revision": "0540449f8721bea30e02d43fc8af02703d942023",
+      "license": "CC BY 4.0"
+    },
+    "duration": 3.615
+  },
+  {
+    "id": "query_1",
+    "topic": "query",
+    "version": 1,
+    "src": "bn",
+    "tgt": "en",
+    "source": "কাল সকালের জন্য কোন সময়ের অ্যালার্ম দেওয়া হয়েছে",
+    "gloss": "What time is the alarm set for tomorrow morning?",
+    "origin": {
+      "region": "West Bengal",
+      "dataset": "IndicVoices-R Bengali",
+      "train_row": 9404,
+      "revision": "0540449f8721bea30e02d43fc8af02703d942023",
+      "license": "CC BY 4.0"
+    },
+    "duration": 3.094
+  }
+]

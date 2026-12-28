@@ -1,0 +1,17 @@
+{
+  "device": "cuda",
+  "hashes": {
+    "sentences/replay.py": "991b674e4ea14c1ed2ef629162c0dbb48a2c39c20f4958860bc1f45d6f89a0d7",
+    "sentences/prepare.py": "247e9084825ef13577b8a0c60bb3302407ff9ef2a985081bce7a737b4a28c12b",
+    "sentences/shadow.py": "df2382746d175cc89926175e1f59961f10ef12bd4b0c13bbcef8cad4041888c4",
+    "direct.py": "c2c2c74f47578a5b459584f96f76f626b9649329db50b5a4ac3982969ca7ac4f",
+    "pilot.py": "27ac33193e52b1b7263989bb0cc2652b7c31b2473f1831c6f56595a1e1bbad3c",
+    "paired.py": "5bd36e89c9431630636f95306e389a50b85855ef8320680a51baedee12ab3a26",
+    "regional/agents.py": "8bb7e65e3bc9303be88789dbf61cd63314743b0928e1bca60b1e1cb7f3467629",
+    "regional/replay.py": "891428926ddb6d929d10a93130296c3d2b0199f2cb03c5dfdc6e236d5b8c2a1e",
+    "civilian_drill/speech.py": "60ee98cf5d446c79cecd6ce1449a48272ddaab7d7e4794c29597cbfabdb65b9e"
+  },
+  "torch": "2.12.0.dev20260408+cu128",
+  "gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+  "cuda": "12.8"
+}

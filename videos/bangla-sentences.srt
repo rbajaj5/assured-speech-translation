@@ -1,0 +1,91 @@
+1
+00:00:00,200 --> 00:00:05,363
+How much honey goes into the milk? Listen to a full sentence recorded in Bangladesh.
+
+2
+00:00:05,992 --> 00:00:10,192
+[Bangladesh] এরপর দুধে ২ চামচ মধু মেশান / Then mix two spoonfuls of honey into the milk.
+
+3
+00:00:11,075 --> 00:00:20,120
+The speaker says two spoonfuls. One model specified teaspoons. The other said tablespoons. No amount of waiting can settle that disagreement.
+
+4
+00:00:20,742 --> 00:00:32,816
+We tested twelve recorded sentences. For each one, a direct speech translator produced English audio. We checked its readback, then asked whether a separate transcription and translation agreed.
+
+5
+00:00:33,450 --> 00:00:42,154
+Now listen to two recordings from West Bengal. Imagine the first request is replaced by the second. These people weren't speaking to each other.
+
+6
+00:00:42,783 --> 00:00:45,405
+[West Bengal] আমাকে আজকের আবহাওয়া জানাও / Tell me today's weather.
+
+7
+00:00:46,283 --> 00:00:51,915
+[West Bengal] আমার কি আজ রেনকোট লাগবে / Will I need a raincoat today?
+
+8
+00:00:52,783 --> 00:01:03,023
+Both messages passed both checks. Each player waits one point two seconds. Only one can see a pending correction. You'll hear the original Bengali for each choice.
+
+9
+00:01:09,960 --> 00:01:12,582
+[West Bengal] আমাকে আজকের আবহাওয়া জানাও / Tell me today's weather.
+
+10
+00:01:16,470 --> 00:01:22,102
+[West Bengal] আমার কি আজ রেনকোট লাগবে / Will I need a raincoat today?
+
+11
+00:01:23,158 --> 00:01:30,262
+The timer chose the weather report. The queue saw a change was coming, so it waited and chose the raincoat question instead.
+
+12
+00:01:30,908 --> 00:01:36,988
+Back in Bangladesh, listen for the ingredient in the first instruction, then the cooking time in the second.
+
+13
+00:01:37,617 --> 00:01:41,017
+[Bangladesh] চিনি দিয়ে রান্না করুন / Cook it with sugar.
+
+14
+00:01:41,908 --> 00:01:46,208
+[Bangladesh] ১৫-২০ মিনিট রান্না করুন / Cook it for fifteen to twenty minutes.
+
+15
+00:01:47,075 --> 00:01:57,251
+The direct translation got the time range. The second path lost the fifteen and introduced a pond. Requiring agreement blocked even the usable translation.
+
+16
+00:01:57,908 --> 00:02:01,300
+A different problem shows up in this question from West Bengal.
+
+17
+00:02:01,950 --> 00:02:05,044
+[West Bengal] কাল সকালের জন্য কোন সময়ের অ্যালার্ম দেওয়া হয়েছে / What time is the alarm set for tomorrow morning?
+
+18
+00:02:05,908 --> 00:02:14,442
+The speaker asks what time the alarm is set for. The translator turned that into a statement. We checked for a question, so the message was held.
+
+19
+00:02:15,075 --> 00:02:25,870
+We reused twelve sentences across six thousand, one hundred and forty four simulated schedules. The first check compares English text with the translated audio readback.
+
+20
+00:02:26,492 --> 00:02:36,689
+Checking the queue prevented seven hundred and seventy one stale plays. Only three hundred and seventy nine became additional final matches. The rest became silence.
+
+21
+00:02:37,325 --> 00:02:48,141
+Now require both translation paths to agree. The queue cut stale plays from four hundred and eighteen to seventy five. But nearly three quarters of the schedules ended in silence.
+
+22
+00:02:48,783 --> 00:02:58,831
+All one hundred and ninety extra matches came from the two weather requests. No cooking sentence passed the stricter check. The tasks differ, so we can't rank regions.
+
+23
+00:02:59,492 --> 00:03:06,958
+Knowing when to wait helps with a late correction. When the translation itself is uncertain, we still need a bilingual listener.

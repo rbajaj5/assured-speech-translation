@@ -1,5 +1,26 @@
 # Assured speech translation
 
+## Can the translation wait?
+
+[![Play the narrated experiment with full Bengali sentences from Bangladesh and West Bengal](videos/sentences-preview.png)](https://github.com/rbajaj5/assured-speech-translation/raw/refs/heads/main/videos/bangla-sentences.mp4)
+
+**[Watch the full-sentence film](https://github.com/rbajaj5/assured-speech-translation/raw/refs/heads/main/videos/bangla-sentences.mp4)** · 3:07 · 1080p · 7.1 MB · [Captions](videos/bangla-sentences.srt) · [Listen to all 12 recordings](sentences/README.md) · [GPU results](sentences/matched/results.json)
+
+At **0:06**, a speaker says two spoonfuls of honey. One translation specifies teaspoons, the other tablespoons. At **1:03**, follow a new request through two playback queues. At **2:02**, a question about an alarm turns into a statement.
+
+The experiment uses **12 full human recordings**, six from [OpenSLR 53](https://www.openslr.org/53/) (Bangladesh) and six from [IndicVoices-R](https://huggingface.co/datasets/SPRINGLab/IndicVoices-R_Bengali) (West Bengal). The English narration is synthetic. The sentences and tasks differ by collection, so these results do not rank regional speech.
+
+| Language check | Playback rule | Already stale | Final intent matched | No playback | Revised later |
+|---|---|---:|---:|---:|---:|
+| English audio readback | Fixed wait | 959 | 2,423 | 1,883 | 879 |
+| English audio readback | Queue-aware | 188 | 2,802 | 2,275 | 879 |
+| Also require second translation | Fixed wait | 418 | 963 | 4,398 | 365 |
+| Also require second translation | Queue-aware | 75 | 1,153 | 4,551 | 365 |
+
+**The queue helped with late corrections, not mistranslations.** Each row reuses the same 6,144 simulated schedules and 1.2 s wait. With both translation paths required, the queue prevented 343 stale plays: 190 more final matches, all from the weather pair, and 153 more silent outcomes. The stricter queue played nothing in 74.1% of schedules. Matches check selected details, not full fidelity.
+
+[Methods, limitations and credits](sentences/README.md#what-was-tested) · [Reproduce the experiment](sentences/README.md#reproduction) · [Previous short-phrase film](#which-date-should-play)
+
 ## Which date should play?
 
 [![Watch the film: speakers from Bangladesh and West Bengal say January 26](videos/human-preview.png)](https://github.com/rbajaj5/assured-speech-translation/raw/refs/heads/main/videos/bangla-human.mp4)

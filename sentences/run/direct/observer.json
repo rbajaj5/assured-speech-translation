@@ -1,0 +1,102 @@
+{
+  "device": "NVIDIA GeForce RTX 5070 Ti Laptop GPU, 610.91, 12227, 0, 0",
+  "whisper_medium": "345ae4da62f9b3d59415adc60127b97c714f32e89e936602e85993674d08dcb1",
+  "rows": [
+    {
+      "id": "cook_0",
+      "heard": "Cook with sugar.",
+      "logp": -0.12143,
+      "no_speech": 0.10008,
+      "ms": 221.52,
+      "peak_mib": 3195.6
+    },
+    {
+      "id": "cook_1",
+      "heard": "Cook for 15 to 20 minutes.",
+      "logp": -0.11457,
+      "no_speech": 0.13691,
+      "ms": 298.66,
+      "peak_mib": 3195.6
+    },
+    {
+      "id": "fry_0",
+      "heard": "Roast with garlic.",
+      "logp": -0.29525,
+      "no_speech": 0.02015,
+      "ms": 241.41,
+      "peak_mib": 3195.6
+    },
+    {
+      "id": "fry_1",
+      "heard": "fry with soy sauce",
+      "logp": -0.29035,
+      "no_speech": 0.03943,
+      "ms": 224.81,
+      "peak_mib": 3195.6
+    },
+    {
+      "id": "mix_0",
+      "heard": "Add the icing sugar.",
+      "logp": -0.07633,
+      "no_speech": 0.00646,
+      "ms": 237.63,
+      "peak_mib": 3195.6
+    },
+    {
+      "id": "mix_1",
+      "heard": "Then add 2 teaspoons of honey to the milk.",
+      "logp": -0.13092,
+      "no_speech": 0.00302,
+      "ms": 415.12,
+      "peak_mib": 3195.8
+    },
+    {
+      "id": "alarm_0",
+      "heard": "At 7M, set the alarm for me.",
+      "logp": -0.24451,
+      "no_speech": 0.00962,
+      "ms": 374.23,
+      "peak_mib": 3195.8
+    },
+    {
+      "id": "alarm_1",
+      "heard": "After five hours, give me an alarm to call me back.",
+      "logp": -0.09711,
+      "no_speech": 0.00839,
+      "ms": 434.35,
+      "peak_mib": 3196.1
+    },
+    {
+      "id": "weather_0",
+      "heard": "Tell me about today's weather.",
+      "logp": -0.08839,
+      "no_speech": 0.00995,
+      "ms": 291.72,
+      "peak_mib": 3195.6
+    },
+    {
+      "id": "weather_1",
+      "heard": "Do I need a raincoat today?",
+      "logp": -0.02764,
+      "no_speech": 0.04001,
+      "ms": 306.22,
+      "peak_mib": 3195.6
+    },
+    {
+      "id": "query_0",
+      "heard": "What can you say? What alarm did I set?",
+      "logp": -0.03474,
+      "no_speech": 0.01203,
+      "ms": 376.34,
+      "peak_mib": 3195.9
+    },
+    {
+      "id": "query_1",
+      "heard": "The alarm clock has been set for tomorrow morning.",
+      "logp": -0.01279,
+      "no_speech": 0.00538,
+      "ms": 350.43,
+      "peak_mib": 3195.8
+    }
+  ]
+}

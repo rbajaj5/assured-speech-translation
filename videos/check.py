@@ -8,12 +8,22 @@ D=Path("videos")
 import argparse
 
 parser=argparse.ArgumentParser()
-parser.add_argument("--human",action="store_true")
-human=parser.parse_args().human
+group=parser.add_mutually_exclusive_group()
+group.add_argument("--human",action="store_true")
+group.add_argument("--sentences",action="store_true")
+args=parser.parse_args()
+human=args.human
 movie=D/("bangla-human.mp4" if human else "bangla-queue.mp4")
 timeline=D/("human-timeline.json" if human else "timeline.json")
-cues=json.loads(timeline.read_text(encoding="utf8"))
 narrations,excerpts=(17,12) if human else (16,8)
+if args.sentences:
+    movie=D/"bangla-sentences.mp4"
+    timeline=D/"sentence-timeline.json"
+    narrations,excerpts=15,8
+cues=json.loads(timeline.read_text(encoding="utf8"))
+if args.sentences:
+    assert [Path(x["source"]).stem for x in cues if x["source"]!="Kokoro"]==[
+        "mix_1","weather_0","weather_1","weather_0","weather_1","cook_0","cook_1","query_1"]
 if human:
     assert {x["source"] for x in cues if x["source"]!="Kokoro"}=={
            p.as_posix() for p in Path("human/recordings/source/inputs").glob("*.wav")}

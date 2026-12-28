@@ -1,0 +1,14 @@
+{
+  "inputs/cook_0.wav": "3132cb99072fd07789ea34a2441f91cacaadfd2933e670251b770a9f9c0814fb",
+  "inputs/cook_1.wav": "28be5e2531a58f2c4cc861082c34f6314d16c37c3ab147b257e88b4971de9259",
+  "inputs/fry_0.wav": "cff1101e19c3f98c30fb502a4ff57c6b38fdcb70bbb37ce72f6f2aa4fda57362",
+  "inputs/fry_1.wav": "30e1ee0f88a4f6c4b71f1e7f26da95abc5c2154fff0fb677e42dd04a75295bb6",
+  "inputs/mix_0.wav": "936ee3c6dca7bfc4865a381c82ceaf7ae11e3bb8bf7dc01a6f76fec15e280478",
+  "inputs/mix_1.wav": "fe34065d0a76c673076d68b97e1e6ecaaf86b669111e5c8859d0839b1029aaf6",
+  "inputs/alarm_0.wav": "a16c56f1d933a06b26095e1bcd810c86f9066006bb2fbbfe5b62a99112538d14",
+  "inputs/alarm_1.wav": "54a9495b9cc23e6e50659b8a37a0ca4c9c676b0acf0926246f6166e59fa96853",
+  "inputs/weather_0.wav": "f87fa414a8ef86211c4e4a5e0adf6d94c81b1f66e19841152742de894d1032b0",
+  "inputs/weather_1.wav": "a4528a9264208817765c660ce4488f68826d5225f2e7cfff2827804a68ff39a1",
+  "inputs/query_0.wav": "d312dbbb695d902be0b6b53988003a305b3c701d11157f7b713ea31a07166ff2",
+  "inputs/query_1.wav": "b8d4eb4f3e23dfdc69a733b0ba820e259a33759536b2e76750d2e90bc2937e54"
+}
