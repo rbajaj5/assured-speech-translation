@@ -1,0 +1,99 @@
+1
+00:00:00,200 --> 00:00:04,829
+How many ways can you ask about the weather? Listen to this request from West Bengal.
+
+2
+00:00:05,450 --> 00:00:08,072
+[West Bengal] আমাকে আজকের আবহাওয়া জানাও / Tell me today's weather.
+
+3
+00:00:08,950 --> 00:00:15,691
+Both answers ask about today's weather. Our old checker rejected the second one because it didn't include the word tell.
+
+4
+00:00:16,325 --> 00:00:23,600
+We ran the same twelve recordings through a new check. Three English versions must support each other, even when their wording differs.
+
+5
+00:00:24,242 --> 00:00:31,004
+The model checks each pair in both directions. We also compare numbers, units, time and negation separately.
+
+6
+00:00:31,658 --> 00:00:40,938
+The combined check accepted ten paraphrases and blocked fourteen changed meanings in a small, hand written test. Let's see how it handles real speech.
+
+7
+00:00:41,575 --> 00:00:45,287
+Here's an instruction from Bangladesh. Listen for the ingredient.
+
+8
+00:00:45,908 --> 00:00:49,308
+[Bangladesh] চিনি দিয়ে রান্না করুন / Cook it with sugar.
+
+9
+00:00:50,158 --> 00:00:56,537
+The speaker said sugar. The second translator added rice. The old check let that through. The new one caught it.
+
+10
+00:00:57,158 --> 00:00:58,822
+But watch this next example.
+
+11
+00:00:59,450 --> 00:01:03,050
+[Bangladesh] এতে আইসিং সুগার মেশান / Mix icing sugar into it.
+
+12
+00:01:03,908 --> 00:01:10,351
+The model treated a statement about icing sugar as an instruction to add it. A high score can still be wrong.
+
+13
+00:01:10,992 --> 00:01:14,682
+Back to the weather. Imagine the speaker changes the request to this.
+
+14
+00:01:15,325 --> 00:01:20,957
+[West Bengal] আমার কি আজ রেনকোট লাগবে / Will I need a raincoat today?
+
+15
+00:01:21,825 --> 00:01:30,913
+With the spelling key, only the Bangla version cleared both requests. The second translator wrote renkot, but the direct English audio said raincoat.
+
+16
+00:01:31,533 --> 00:01:38,723
+Now listen for which request each policy selects. You'll hear the original Bengali clips. The clock runs at half speed.
+
+17
+00:01:39,317 --> 00:01:42,986
+The notice arrives before the fixed timer plays the old request.
+
+18
+00:01:45,669 --> 00:01:48,291
+[West Bengal] আমাকে আজকের আবহাওয়া জানাও / Tell me today's weather.
+
+19
+00:01:52,179 --> 00:01:57,811
+[West Bengal] আমার কি আজ রেনকোট লাগবে / Will I need a raincoat today?
+
+20
+00:01:59,117 --> 00:02:06,157
+The queue played the revised question, just over three seconds later. Could it repeat that advantage across the experiment?
+
+21
+00:02:06,783 --> 00:02:14,079
+With Bangla and the key, the queue turned a hundred and ninety stale plays into final matches. Nine more became silence.
+
+22
+00:02:14,700 --> 00:02:22,017
+None of the other three settings gained final matches. The alternate spelling passed the forecast, but not the raincoat question.
+
+23
+00:02:22,658 --> 00:02:31,938
+Every gain depended on one borderline word. Raising the threshold from point seven to point nine blocked the raincoat question. The gain disappeared.
+
+24
+00:02:32,575 --> 00:02:39,316
+Using measured processing times changed the size of the gain. Losing every replacement message erased it.
+
+25
+00:02:39,950 --> 00:02:49,294
+The queue can wait for a better message only if one passes the language check and arrives in time. Bilingual listeners should judge the borderline cases.

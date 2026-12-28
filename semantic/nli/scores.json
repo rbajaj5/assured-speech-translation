@@ -1,0 +1,2755 @@
+[
+  {
+    "source": "control",
+    "id": "forecast",
+    "arm": "pair",
+    "texts": [
+      "Tell me about today's weather.",
+      "What about today's weather?"
+    ],
+    "complete": true,
+    "entailment": [
+      0.9978575110435486,
+      0.9970169067382812
+    ],
+    "accepted": true,
+    "reasons": [],
+    "ms": 414.648
+  },
+  {
+    "source": "control",
+    "id": "coat",
+    "arm": "pair",
+    "texts": [
+      "Do I need a raincoat today?",
+      "Will I need a raincoat today?"
+    ],
+    "complete": true,
+    "entailment": [
+      0.9973106384277344,
+      0.9972385168075562
+    ],
+    "accepted": true,
+    "reasons": [],
+    "ms": 149.903
+  },
+  {
+    "source": "control",
+    "id": "duration",
+    "arm": "pair",
+    "texts": [
+      "Cook for 15 to 20 minutes.",
+      "Cook it for fifteen to twenty minutes."
+    ],
+    "complete": true,
+    "entailment": [
+      0.9964447617530823,
+      0.9967190623283386
+    ],
+    "accepted": true,
+    "reasons": [],
+    "ms": 23.348
+  },
+  {
+    "source": "control",
+    "id": "word order",
+    "arm": "pair",
+    "texts": [
+      "Add the sugar to the bowl.",
+      "Put the sugar into the bowl."
+    ],
+    "complete": true,
+    "entailment": [
+      0.9984462857246399,
+      0.9983744621276855
+    ],
+    "accepted": true,
+    "reasons": [],
+    "ms": 326.151
+  },
+  {
+    "source": "control",
+    "id": "meeting",
+    "arm": "pair",
+    "texts": [
+      "The meeting starts at noon.",
+      "The meeting begins at noon."
+    ],
+    "complete": true,
+    "entailment": [
+      0.9978612065315247,
+      0.9977096319198608
+    ],
+    "accepted": true,
+    "reasons": [],
+    "ms": 23.732
+  },
+  {
+    "source": "control",
+    "id": "permute",
+    "arm": "pair",
+    "texts": [
+      "The red bag is on the desk.",
+      "On the desk is a red bag."
+    ],
+    "complete": true,
+    "entailment": [
+      0.9983333945274353,
+      0.9979669451713562
+    ],
+    "accepted": true,
+    "reasons": [],
+    "ms": 19.329
+  },
+  {
+    "source": "control",
+    "id": "rephrase",
+    "arm": "pair",
+    "texts": [
+      "We need a bigger box.",
+      "We require a larger box."
+    ],
+    "complete": true,
+    "entailment": [
+      0.9984902143478394,
+      0.9984681010246277
+    ],
+    "accepted": true,
+    "reasons": [],
+    "ms": 20.8
+  },
+  {
+    "source": "control",
+    "id": "request",
+    "arm": "pair",
+    "texts": [
+      "Please shut the window.",
+      "Close the window, please."
+    ],
+    "complete": true,
+    "entailment": [
+      0.9982395172119141,
+      0.9983165264129639
+    ],
+    "accepted": true,
+    "reasons": [],
+    "ms": 20.09
+  },
+  {
+    "source": "control",
+    "id": "clock",
+    "arm": "pair",
+    "texts": [
+      "Set an alarm for 7 a.m.",
+      "Set the alarm for seven AM."
+    ],
+    "complete": true,
+    "entailment": [
+      0.9976046085357666,
+      0.9982300400733948
+    ],
+    "accepted": true,
+    "reasons": [],
+    "ms": 19.858
+  },
+  {
+    "source": "control",
+    "id": "negative",
+    "arm": "pair",
+    "texts": [
+      "Don't open the gate.",
+      "Do not open the gate."
+    ],
+    "complete": true,
+    "entailment": [
+      0.9981233477592468,
+      0.998173713684082
+    ],
+    "accepted": true,
+    "reasons": [],
+    "ms": 20.6
+  },
+  {
+    "source": "control",
+    "id": "extra ingredient",
+    "arm": "pair",
+    "texts": [
+      "Cook with sugar.",
+      "Cook rice with sugar."
+    ],
+    "complete": true,
+    "entailment": [
+      0.0004453092406038195,
+      0.9874553680419922
+    ],
+    "accepted": false,
+    "reasons": [
+      "entailment"
+    ],
+    "ms": 21.464
+  },
+  {
+    "source": "control",
+    "id": "action",
+    "arm": "pair",
+    "texts": [
+      "Cook for 15 to 20 minutes.",
+      "Run for 15 to 20 minutes."
+    ],
+    "complete": true,
+    "entailment": [
+      7.437905151164159e-05,
+      9.302738180849701e-05
+    ],
+    "accepted": false,
+    "reasons": [
+      "entailment"
+    ],
+    "ms": 20.957
+  },
+  {
+    "source": "control",
+    "id": "unit",
+    "arm": "pair",
+    "texts": [
+      "Add two spoons of honey.",
+      "Add two teaspoons of honey."
+    ],
+    "complete": true,
+    "entailment": [
+      0.9972696900367737,
+      0.9967601895332336
+    ],
+    "accepted": false,
+    "reasons": [
+      "units"
+    ],
+    "ms": 19.556
+  },
+  {
+    "source": "control",
+    "id": "quantity",
+    "arm": "pair",
+    "texts": [
+      "Bring fifteen liters.",
+      "Bring fifty liters."
+    ],
+    "complete": true,
+    "entailment": [
+      2.3770580810378306e-05,
+      4.173483102931641e-05
+    ],
+    "accepted": false,
+    "reasons": [
+      "numbers",
+      "entailment"
+    ],
+    "ms": 20.603
+  },
+  {
+    "source": "control",
+    "id": "range",
+    "arm": "pair",
+    "texts": [
+      "Cook for 15 to 20 minutes.",
+      "Cook for 20 minutes."
+    ],
+    "complete": true,
+    "entailment": [
+      0.10943790525197983,
+      0.11934294551610947
+    ],
+    "accepted": false,
+    "reasons": [
+      "numbers",
+      "entailment"
+    ],
+    "ms": 20.383
+  },
+  {
+    "source": "control",
+    "id": "negation",
+    "arm": "pair",
+    "texts": [
+      "Open the gate.",
+      "Do not open the gate."
+    ],
+    "complete": true,
+    "entailment": [
+      5.05209100083448e-05,
+      0.00018054993415717036
+    ],
+    "accepted": false,
+    "reasons": [
+      "negation",
+      "entailment"
+    ],
+    "ms": 19.253
+  },
+  {
+    "source": "control",
+    "id": "day",
+    "arm": "pair",
+    "texts": [
+      "What is today's forecast?",
+      "What is tomorrow's forecast?"
+    ],
+    "complete": true,
+    "entailment": [
+      8.049785537878051e-05,
+      0.0003298611263744533
+    ],
+    "accepted": false,
+    "reasons": [
+      "time",
+      "entailment"
+    ],
+    "ms": 17.82
+  },
+  {
+    "source": "control",
+    "id": "request or fact",
+    "arm": "pair",
+    "texts": [
+      "Is the meeting canceled?",
+      "The meeting is canceled."
+    ],
+    "complete": true,
+    "entailment": [
+      0.0029965206049382687,
+      0.00589040806517005
+    ],
+    "accepted": false,
+    "reasons": [
+      "entailment"
+    ],
+    "ms": 21.028
+  },
+  {
+    "source": "control",
+    "id": "direction",
+    "arm": "pair",
+    "texts": [
+      "Lee will send the note to Sam.",
+      "Sam will send the note to Lee."
+    ],
+    "complete": true,
+    "entailment": [
+      1.9980059732915834e-05,
+      2.0301433323766105e-05
+    ],
+    "accepted": false,
+    "reasons": [
+      "entailment"
+    ],
+    "ms": 19.628
+  },
+  {
+    "source": "control",
+    "id": "ingredient",
+    "arm": "pair",
+    "texts": [
+      "Fry with garlic.",
+      "Fry with onions."
+    ],
+    "complete": true,
+    "entailment": [
+      0.00034030285314656794,
+      0.0002611223026178777
+    ],
+    "accepted": false,
+    "reasons": [
+      "entailment"
+    ],
+    "ms": 20.879
+  },
+  {
+    "source": "control",
+    "id": "unrelated",
+    "arm": "pair",
+    "texts": [
+      "Will I need a raincoat today?",
+      "What are today's weather statistics?"
+    ],
+    "complete": true,
+    "entailment": [
+      3.660285074147396e-05,
+      0.0004413893911987543
+    ],
+    "accepted": false,
+    "reasons": [
+      "entailment"
+    ],
+    "ms": 24.058
+  },
+  {
+    "source": "control",
+    "id": "measurement scope",
+    "arm": "pair",
+    "texts": [
+      "Mix two spoons of honey into milk.",
+      "Mix two spoons of milk into honey."
+    ],
+    "complete": true,
+    "entailment": [
+      9.113363194046542e-05,
+      0.00016930802667047828
+    ],
+    "accepted": false,
+    "reasons": [
+      "entailment"
+    ],
+    "ms": 20.45
+  },
+  {
+    "source": "control",
+    "id": "operation",
+    "arm": "pair",
+    "texts": [
+      "Set an alarm for tomorrow.",
+      "Which alarm did I set for tomorrow?"
+    ],
+    "complete": true,
+    "entailment": [
+      0.010815758258104324,
+      0.9975371360778809
+    ],
+    "accepted": false,
+    "reasons": [
+      "entailment"
+    ],
+    "ms": 20.858
+  },
+  {
+    "source": "control",
+    "id": "omission",
+    "arm": "pair",
+    "texts": [
+      "Please bring a blue bag.",
+      "Please bring a bag."
+    ],
+    "complete": true,
+    "entailment": [
+      0.9928717017173767,
+      0.00016741624858696014
+    ],
+    "accepted": false,
+    "reasons": [
+      "entailment"
+    ],
+    "ms": 22.312
+  },
+  {
+    "source": "asr",
+    "id": "cook_0",
+    "arm": "bangla",
+    "texts": [
+      "Cook with sugar",
+      "Cook with sugar.",
+      "Cook rice with sugar."
+    ],
+    "complete": true,
+    "entailment": [
+      0.9965356588363647,
+      0.9943439960479736,
+      0.0005027282750234008,
+      0.8895257711410522,
+      0.0004453092406038195,
+      0.9874553680419922
+    ],
+    "accepted": false,
+    "reasons": [
+      "entailment"
+    ],
+    "ms": 24.383
+  },
+  {
+    "source": "asr",
+    "id": "cook_0",
+    "arm": "raw",
+    "texts": [
+      "Cook with sugar",
+      "Cook with sugar.",
+      "Take ten grams of sugar."
+    ],
+    "complete": true,
+    "entailment": [
+      0.9965356588363647,
+      0.9943439960479736,
+      0.0004960535443387926,
+      0.006255868822336197,
+      0.0006067457725293934,
+      0.0055750152096152306
+    ],
+    "accepted": false,
+    "reasons": [
+      "numbers",
+      "units",
+      "entailment"
+    ],
+    "ms": 23.842
+  },
+  {
+    "source": "asr",
+    "id": "cook_0",
+    "arm": "bangla_key",
+    "texts": [
+      "Cook with sugar",
+      "Cook with sugar.",
+      "Make anna with sugar."
+    ],
+    "complete": true,
+    "entailment": [
+      0.9965356588363647,
+      0.9943439960479736,
+      0.003815089352428913,
+      0.9879207611083984,
+      0.006797198671847582,
+      0.9941326975822449
+    ],
+    "accepted": false,
+    "reasons": [
+      "entailment"
+    ],
+    "ms": 23.614
+  },
+  {
+    "source": "asr",
+    "id": "cook_0",
+    "arm": "raw_key",
+    "texts": [
+      "Cook with sugar",
+      "Cook with sugar.",
+      "Sugar give Anna do."
+    ],
+    "complete": true,
+    "entailment": [
+      0.9965356588363647,
+      0.9943439960479736,
+      0.004590555094182491,
+      0.05937682464718819,
+      0.004345078021287918,
+      0.5193015336990356
+    ],
+    "accepted": false,
+    "reasons": [
+      "entailment"
+    ],
+    "ms": 25.854
+  },
+  {
+    "source": "asr",
+    "id": "cook_1",
+    "arm": "bangla",
+    "texts": [
+      "Cook for 15 to 20 minutes",
+      "Cook for 15 to 20 minutes.",
+      "Cook for 20 minutes from pand."
+    ],
+    "complete": true,
+    "entailment": [
+      0.9898796081542969,
+      0.9911310076713562,
+      0.001042759045958519,
+      0.1679673194885254,
+      0.0011981293791905046,
+      0.340500146150589
+    ],
+    "accepted": false,
+    "reasons": [
+      "numbers",
+      "entailment"
+    ],
+    "ms": 22.208
+  },
+  {
+    "source": "asr",
+    "id": "cook_1",
+    "arm": "raw",
+    "texts": [
+      "Cook for 15 to 20 minutes",
+      "Cook for 15 to 20 minutes.",
+      "Run for 15 minutes."
+    ],
+    "complete": true,
+    "entailment": [
+      0.9898796081542969,
+      0.9911310076713562,
+      0.0007973372121341527,
+      0.001703603658825159,
+      0.00023507890000473708,
+      0.0006204763194546103
+    ],
+    "accepted": false,
+    "reasons": [
+      "numbers",
+      "entailment"
+    ],
+    "ms": 24.933
+  },
+  {
+    "source": "asr",
+    "id": "cook_1",
+    "arm": "bangla_key",
+    "texts": [
+      "Cook for 15 to 20 minutes",
+      "Cook for 15 to 20 minutes.",
+      "Pond thakee 20 minute rannaa kurno."
+    ],
+    "complete": true,
+    "entailment": [
+      0.9898796081542969,
+      0.9911310076713562,
+      0.018868930637836456,
+      0.10695168375968933,
+      0.016551639884710312,
+      0.16904039680957794
+    ],
+    "accepted": false,
+    "reasons": [
+      "numbers",
+      "entailment"
+    ],
+    "ms": 25.389
+  },
+  {
+    "source": "asr",
+    "id": "cook_1",
+    "arm": "raw_key",
+    "texts": [
+      "Cook for 15 to 20 minutes",
+      "Cook for 15 to 20 minutes.",
+      "Pond theke vis minute ranna kurno."
+    ],
+    "complete": true,
+    "entailment": [
+      0.9898796081542969,
+      0.9911310076713562,
+      0.004698686767369509,
+      0.0019626119174063206,
+      0.0015273058088496327,
+      0.0018338821828365326
+    ],
+    "accepted": false,
+    "reasons": [
+      "numbers",
+      "entailment"
+    ],
+    "ms": 22.883
+  },
+  {
+    "source": "asr",
+    "id": "fry_0",
+    "arm": "bangla",
+    "texts": [
+      "Roast with garlic",
+      "Roast with garlic.",
+      "Fry with rosun."
+    ],
+    "complete": true,
+    "entailment": [
+      0.9963286519050598,
+      0.9954423904418945,
+      0.01438154000788927,
+      0.172932431101799,
+      0.01354858186095953,
+      0.012060411274433136
+    ],
+    "accepted": false,
+    "reasons": [
+      "entailment"
+    ],
+    "ms": 22.754
+  },
+  {
+    "source": "asr",
+    "id": "fry_0",
+    "arm": "raw",
+    "texts": [
+      "Roast with garlic",
+      "Roast with garlic.",
+      "Give me 2000 grams."
+    ],
+    "complete": true,
+    "entailment": [
+      0.9963286519050598,
+      0.9954423904418945,
+      0.00011651423847069964,
+      0.00012378388782963157,
+      7.471466233255342e-05,
+      0.00018582884513307363
+    ],
+    "accepted": false,
+    "reasons": [
+      "numbers",
+      "units",
+      "entailment"
+    ],
+    "ms": 23.238
+  },
+  {
+    "source": "asr",
+    "id": "fry_0",
+    "arm": "bangla_key",
+    "texts": [
+      "Roast with garlic",
+      "Roast with garlic.",
+      "Bhajun roshun diye."
+    ],
+    "complete": true,
+    "entailment": [
+      0.9963286519050598,
+      0.9954423904418945,
+      0.07748570293188095,
+      0.5087634325027466,
+      0.029682710766792297,
+      0.808438241481781
+    ],
+    "accepted": false,
+    "reasons": [
+      "entailment"
+    ],
+    "ms": 23.637
+  },
+  {
+    "source": "asr",
+    "id": "fry_0",
+    "arm": "raw_key",
+    "texts": [
+      "Roast with garlic",
+      "Roast with garlic.",
+      "Rooshun diye bhajun."
+    ],
+    "complete": true,
+    "entailment": [
+      0.9963286519050598,
+      0.9954423904418945,
+      0.14819444715976715,
+      0.4503744840621948,
+      0.10162875056266785,
+      0.8640109300613403
+    ],
+    "accepted": false,
+    "reasons": [
+      "entailment"
+    ],
+    "ms": 23.442
+  },
+  {
+    "source": "asr",
+    "id": "fry_1",
+    "arm": "bangla",
+    "texts": [
+      "Fry with soy sauce",
+      "fry with soy sauce",
+      "Fry it with cumin."
+    ],
+    "complete": true,
+    "entailment": [
+      0.9974549412727356,
+      0.9969936609268188,
+      9.89442560239695e-06,
+      2.281668821524363e-05,
+      1.0514300811337307e-05,
+      4.4077336497139186e-05
+    ],
+    "accepted": false,
+    "reasons": [
+      "entailment"
+    ],
+    "ms": 23.164
+  },
+  {
+    "source": "asr",
+    "id": "fry_1",
+    "arm": "raw",
+    "texts": [
+      "Fry with soy sauce",
+      "fry with soy sauce",
+      "Show us the bajun."
+    ],
+    "complete": true,
+    "entailment": [
+      0.9974549412727356,
+      0.9969936609268188,
+      0.0028942341450601816,
+      0.0009379969560541213,
+      0.0020855076145380735,
+      0.0008558335248380899
+    ],
+    "accepted": false,
+    "reasons": [
+      "entailment"
+    ],
+    "ms": 23.488
+  },
+  {
+    "source": "asr",
+    "id": "fry_1",
+    "arm": "bangla_key",
+    "texts": [
+      "Fry with soy sauce",
+      "fry with soy sauce",
+      "Bolte shoyasus diye bhajun."
+    ],
+    "complete": true,
+    "entailment": [
+      0.9974549412727356,
+      0.9969936609268188,
+      0.009786715731024742,
+      0.20508821308612823,
+      0.011424739845097065,
+      0.08754616230726242
+    ],
+    "accepted": false,
+    "reasons": [
+      "entailment"
+    ],
+    "ms": 21.944
+  },
+  {
+    "source": "asr",
+    "id": "fry_1",
+    "arm": "raw_key",
+    "texts": [
+      "Fry with soy sauce",
+      "fry with soy sauce",
+      "Showasus diye bhajun."
+    ],
+    "complete": true,
+    "entailment": [
+      0.9974549412727356,
+      0.9969936609268188,
+      0.008104436099529266,
+      0.2110469788312912,
+      0.007388141937553883,
+      0.16388650238513947
+    ],
+    "accepted": false,
+    "reasons": [
+      "entailment"
+    ],
+    "ms": 24.219
+  },
+  {
+    "source": "asr",
+    "id": "mix_0",
+    "arm": "bangla",
+    "texts": [
+      "Add the icing sugar.",
+      "Add the icing sugar.",
+      "Here it is icing sugar."
+    ],
+    "complete": true,
+    "entailment": [
+      0.9968715310096741,
+      0.9968715310096741,
+      0.9698996543884277,
+      0.9607109427452087,
+      0.9698996543884277,
+      0.9607109427452087
+    ],
+    "accepted": true,
+    "reasons": [],
+    "ms": 23.852
+  },
+  {
+    "source": "asr",
+    "id": "mix_0",
+    "arm": "raw",
+    "texts": [
+      "Add the icing sugar.",
+      "Add the icing sugar.",
+      "Are these icing sugar mixtures?"
+    ],
+    "complete": true,
+    "entailment": [
+      0.9968715310096741,
+      0.9968715310096741,
+      0.014330900274217129,
+      0.026410099118947983,
+      0.014330900274217129,
+      0.026410099118947983
+    ],
+    "accepted": false,
+    "reasons": [
+      "entailment"
+    ],
+    "ms": 23.626
+  },
+  {
+    "source": "asr",
+    "id": "mix_0",
+    "arm": "bangla_key",
+    "texts": [
+      "Add the icing sugar.",
+      "Add the icing sugar.",
+      "In this, icing sugar mixing."
+    ],
+    "complete": true,
+    "entailment": [
+      0.9968715310096741,
+      0.9968715310096741,
+      0.11157283931970596,
+      0.9867658615112305,
+      0.11157283931970596,
+      0.9867658615112305
+    ],
+    "accepted": false,
+    "reasons": [
+      "entailment"
+    ],
+    "ms": 24.327
+  },
+  {
+    "source": "asr",
+    "id": "mix_0",
+    "arm": "raw_key",
+    "texts": [
+      "Add the icing sugar.",
+      "Add the icing sugar.",
+      "In that icing sugar mixing."
+    ],
+    "complete": true,
+    "entailment": [
+      0.9968715310096741,
+      0.9968715310096741,
+      0.08298742771148682,
+      0.995055079460144,
+      0.08298742771148682,
+      0.995055079460144
+    ],
+    "accepted": false,
+    "reasons": [
+      "entailment"
+    ],
+    "ms": 24.158
+  },
+  {
+    "source": "asr",
+    "id": "mix_1",
+    "arm": "bangla",
+    "texts": [
+      "Then add 2 teaspoons of honey to the milk.",
+      "Then add 2 teaspoons of honey to the milk.",
+      "Then mix two chamuz honey into milk."
+    ],
+    "complete": true,
+    "entailment": [
+      0.9927043914794922,
+      0.9927043914794922,
+      0.04098900780081749,
+      0.9455391764640808,
+      0.04098900780081749,
+      0.9455391764640808
+    ],
+    "accepted": false,
+    "reasons": [
+      "units",
+      "entailment"
+    ],
+    "ms": 24.63
+  },
+  {
+    "source": "asr",
+    "id": "mix_1",
+    "arm": "raw",
+    "texts": [
+      "Then add 2 teaspoons of honey to the milk.",
+      "Then add 2 teaspoons of honey to the milk.",
+      "In Iran, two liters of milk are not mixed."
+    ],
+    "complete": true,
+    "entailment": [
+      0.9927043914794922,
+      0.9927043914794922,
+      6.571385165443644e-05,
+      7.409792306134477e-05,
+      6.571385165443644e-05,
+      7.409792306134477e-05
+    ],
+    "accepted": false,
+    "reasons": [
+      "units",
+      "negation",
+      "entailment"
+    ],
+    "ms": 24.945
+  },
+  {
+    "source": "asr",
+    "id": "mix_1",
+    "arm": "bangla_key",
+    "texts": [
+      "Then add 2 teaspoons of honey to the milk.",
+      "Then add 2 teaspoons of honey to the milk.",
+      "After that, mix two spoons of milk with honey."
+    ],
+    "complete": true,
+    "entailment": [
+      0.9927043914794922,
+      0.9927043914794922,
+      0.014970981515944004,
+      0.9880857467651367,
+      0.014970981515944004,
+      0.9880857467651367
+    ],
+    "accepted": false,
+    "reasons": [
+      "units",
+      "entailment"
+    ],
+    "ms": 25.752
+  },
+  {
+    "source": "asr",
+    "id": "mix_1",
+    "arm": "raw_key",
+    "texts": [
+      "Then add 2 teaspoons of honey to the milk.",
+      "Then add 2 teaspoons of honey to the milk.",
+      "After two cups of honey mixture."
+    ],
+    "complete": true,
+    "entailment": [
+      0.9927043914794922,
+      0.9927043914794922,
+      0.012445556931197643,
+      0.0033265301026403904,
+      0.012445556931197643,
+      0.0033265301026403904
+    ],
+    "accepted": false,
+    "reasons": [
+      "units",
+      "entailment"
+    ],
+    "ms": 25.359
+  },
+  {
+    "source": "asr",
+    "id": "alarm_0",
+    "arm": "bangla",
+    "texts": [
+      "At 7 am, set the alarm for me.",
+      "At 7M, set the alarm for me.",
+      "Set the alarm for morning."
+    ],
+    "complete": true,
+    "entailment": [
+      0.9943745136260986,
+      0.9922012090682983,
+      0.9364517331123352,
+      0.0058188107796013355,
+      0.12780098617076874,
+      0.011653361842036247
+    ],
+    "accepted": false,
+    "reasons": [
+      "numbers",
+      "time",
+      "entailment"
+    ],
+    "ms": 24.946
+  },
+  {
+    "source": "asr",
+    "id": "alarm_0",
+    "arm": "raw",
+    "texts": [
+      "At 7 am, set the alarm for me.",
+      "At 7M, set the alarm for me.",
+      "Shakal Chattai amar junno elarm daau."
+    ],
+    "complete": true,
+    "entailment": [
+      0.9943745136260986,
+      0.9922012090682983,
+      0.14366553723812103,
+      0.003921296913176775,
+      0.0996973067522049,
+      0.0029835784807801247
+    ],
+    "accepted": false,
+    "reasons": [
+      "numbers",
+      "time",
+      "entailment"
+    ],
+    "ms": 25.067
+  },
+  {
+    "source": "asr",
+    "id": "alarm_0",
+    "arm": "bangla_key",
+    "texts": [
+      "At 7 am, set the alarm for me.",
+      "At 7M, set the alarm for me.",
+      "In the morning, give me an alarm."
+    ],
+    "complete": true,
+    "entailment": [
+      0.9943745136260986,
+      0.9922012090682983,
+      0.9971442818641663,
+      0.00023521966068074107,
+      0.9930750131607056,
+      0.000528983713593334
+    ],
+    "accepted": false,
+    "reasons": [
+      "numbers",
+      "time",
+      "entailment"
+    ],
+    "ms": 24.418
+  },
+  {
+    "source": "asr",
+    "id": "alarm_0",
+    "arm": "raw_key",
+    "texts": [
+      "At 7 am, set the alarm for me.",
+      "At 7M, set the alarm for me.",
+      "Morning my time alarm give."
+    ],
+    "complete": true,
+    "entailment": [
+      0.9943745136260986,
+      0.9922012090682983,
+      0.8797074556350708,
+      0.000540858949534595,
+      0.9160547256469727,
+      0.00188305857591331
+    ],
+    "accepted": false,
+    "reasons": [
+      "numbers",
+      "time",
+      "entailment"
+    ],
+    "ms": 24.394
+  },
+  {
+    "source": "asr",
+    "id": "alarm_1",
+    "arm": "bangla",
+    "texts": [
+      "After 5 hours, give me an alarm to call me back.",
+      "After five hours, give me an alarm to call me back.",
+      "After five hours, to see me one"
+    ],
+    "complete": true,
+    "entailment": [
+      0.9914159178733826,
+      0.9918681979179382,
+      0.9640833735466003,
+      0.0021040309220552444,
+      0.9602895975112915,
+      0.002241754438728094
+    ],
+    "accepted": false,
+    "reasons": [
+      "numbers",
+      "entailment"
+    ],
+    "ms": 25.55
+  },
+  {
+    "source": "asr",
+    "id": "alarm_1",
+    "arm": "raw",
+    "texts": [
+      "After 5 hours, give me an alarm to call me back.",
+      "After five hours, give me an alarm to call me back.",
+      "Watch the wall for five hours."
+    ],
+    "complete": true,
+    "entailment": [
+      0.9914159178733826,
+      0.9918681979179382,
+      0.0009481362067162991,
+      0.00033476034877821803,
+      0.0007740092696622014,
+      0.00030676310416311026
+    ],
+    "accepted": false,
+    "reasons": [
+      "entailment"
+    ],
+    "ms": 25.299
+  },
+  {
+    "source": "asr",
+    "id": "alarm_1",
+    "arm": "bangla_key",
+    "texts": [
+      "After 5 hours, give me an alarm to call me back.",
+      "After five hours, give me an alarm to call me back.",
+      "After five hours, show me the view for one"
+    ],
+    "complete": true,
+    "entailment": [
+      0.9914159178733826,
+      0.9918681979179382,
+      0.00028448851662687957,
+      2.4228194888564758e-05,
+      0.0002625814522616565,
+      2.2994205210125074e-05
+    ],
+    "accepted": false,
+    "reasons": [
+      "numbers",
+      "entailment"
+    ],
+    "ms": 25.124
+  },
+  {
+    "source": "asr",
+    "id": "alarm_1",
+    "arm": "raw_key",
+    "texts": [
+      "After 5 hours, give me an alarm to call me back.",
+      "After five hours, give me an alarm to call me back.",
+      "Five hours after me see the wall for one act"
+    ],
+    "complete": true,
+    "entailment": [
+      0.9914159178733826,
+      0.9918681979179382,
+      0.0001732637028908357,
+      0.00103393429890275,
+      0.0001764484914019704,
+      0.0010006114607676864
+    ],
+    "accepted": false,
+    "reasons": [
+      "numbers",
+      "entailment"
+    ],
+    "ms": 25.079
+  },
+  {
+    "source": "asr",
+    "id": "weather_0",
+    "arm": "bangla",
+    "texts": [
+      "Tell me about today's weather.",
+      "Tell me about today's weather.",
+      "Tell me the weather today?"
+    ],
+    "complete": true,
+    "entailment": [
+      0.9924376606941223,
+      0.9924376606941223,
+      0.9974216222763062,
+      0.9974609613418579,
+      0.9974216222763062,
+      0.9974609613418579
+    ],
+    "accepted": true,
+    "reasons": [],
+    "ms": 22.826
+  },
+  {
+    "source": "asr",
+    "id": "weather_0",
+    "arm": "raw",
+    "texts": [
+      "Tell me about today's weather.",
+      "Tell me about today's weather.",
+      "What about today's weather?"
+    ],
+    "complete": true,
+    "entailment": [
+      0.9924376606941223,
+      0.9924376606941223,
+      0.9978575110435486,
+      0.9970169067382812,
+      0.9978575110435486,
+      0.9970169067382812
+    ],
+    "accepted": true,
+    "reasons": [],
+    "ms": 21.804
+  },
+  {
+    "source": "asr",
+    "id": "weather_0",
+    "arm": "bangla_key",
+    "texts": [
+      "Tell me about today's weather.",
+      "Tell me about today's weather.",
+      "Tell me the weather today?"
+    ],
+    "complete": true,
+    "entailment": [
+      0.9924376606941223,
+      0.9924376606941223,
+      0.9974216222763062,
+      0.9974609613418579,
+      0.9974216222763062,
+      0.9974609613418579
+    ],
+    "accepted": true,
+    "reasons": [],
+    "ms": 21.526
+  },
+  {
+    "source": "asr",
+    "id": "weather_0",
+    "arm": "raw_key",
+    "texts": [
+      "Tell me about today's weather.",
+      "Tell me about today's weather.",
+      "Tell me the weather today?"
+    ],
+    "complete": true,
+    "entailment": [
+      0.9924376606941223,
+      0.9924376606941223,
+      0.9974216222763062,
+      0.9974609613418579,
+      0.9974216222763062,
+      0.9974609613418579
+    ],
+    "accepted": true,
+    "reasons": [],
+    "ms": 21.746
+  },
+  {
+    "source": "asr",
+    "id": "weather_1",
+    "arm": "bangla",
+    "texts": [
+      "Do I need a raincoat today?",
+      "Do I need a raincoat today?",
+      "Will I need Renkot today?"
+    ],
+    "complete": true,
+    "entailment": [
+      0.9947273135185242,
+      0.9947273135185242,
+      0.05775154381990433,
+      0.10497226566076279,
+      0.05775154381990433,
+      0.10497226566076279
+    ],
+    "accepted": false,
+    "reasons": [
+      "entailment"
+    ],
+    "ms": 22.097
+  },
+  {
+    "source": "asr",
+    "id": "weather_1",
+    "arm": "raw",
+    "texts": [
+      "Do I need a raincoat today?",
+      "Do I need a raincoat today?",
+      "What are the statistics of Rinkot today?"
+    ],
+    "complete": true,
+    "entailment": [
+      0.9947273135185242,
+      0.9947273135185242,
+      9.45497777138371e-06,
+      6.58559793009772e-06,
+      9.45497777138371e-06,
+      6.58559793009772e-06
+    ],
+    "accepted": false,
+    "reasons": [
+      "entailment"
+    ],
+    "ms": 22.702
+  },
+  {
+    "source": "asr",
+    "id": "weather_1",
+    "arm": "bangla_key",
+    "texts": [
+      "Do I need a raincoat today?",
+      "Do I need a raincoat today?",
+      "Will my renkot be needed today?"
+    ],
+    "complete": true,
+    "entailment": [
+      0.9947273135185242,
+      0.9947273135185242,
+      0.7580461502075195,
+      0.7482580542564392,
+      0.7580461502075195,
+      0.7482580542564392
+    ],
+    "accepted": true,
+    "reasons": [],
+    "ms": 21.876
+  },
+  {
+    "source": "asr",
+    "id": "weather_1",
+    "arm": "raw_key",
+    "texts": [
+      "Do I need a raincoat today?",
+      "Do I need a raincoat today?",
+      "My what today will be renkot?"
+    ],
+    "complete": true,
+    "entailment": [
+      0.9947273135185242,
+      0.9947273135185242,
+      0.0003302343247924,
+      0.00920314621180296,
+      0.0003302343247924,
+      0.00920314621180296
+    ],
+    "accepted": false,
+    "reasons": [
+      "entailment"
+    ],
+    "ms": 21.489
+  },
+  {
+    "source": "asr",
+    "id": "query_0",
+    "arm": "bangla",
+    "texts": [
+      "What can you say? What alarm did I set?",
+      "What can you say? What alarm did I set?",
+      "Can you tell me which Alarms set?"
+    ],
+    "complete": true,
+    "entailment": [
+      0.9827771186828613,
+      0.9827771186828613,
+      0.6691651940345764,
+      0.02377842552959919,
+      0.6691651940345764,
+      0.02377842552959919
+    ],
+    "accepted": false,
+    "reasons": [
+      "entailment"
+    ],
+    "ms": 25.402
+  },
+  {
+    "source": "asr",
+    "id": "query_0",
+    "arm": "raw",
+    "texts": [
+      "What can you say? What alarm did I set?",
+      "What can you say? What alarm did I set?",
+      "What do you say about the set of the amee?"
+    ],
+    "complete": true,
+    "entailment": [
+      0.9827771186828613,
+      0.9827771186828613,
+      0.022485429421067238,
+      0.0737156867980957,
+      0.022485429421067238,
+      0.0737156867980957
+    ],
+    "accepted": false,
+    "reasons": [
+      "entailment"
+    ],
+    "ms": 24.285
+  },
+  {
+    "source": "asr",
+    "id": "query_0",
+    "arm": "bangla_key",
+    "texts": [
+      "What can you say? What alarm did I set?",
+      "What can you say? What alarm did I set?",
+      "Can you set me the alarm?"
+    ],
+    "complete": true,
+    "entailment": [
+      0.9827771186828613,
+      0.9827771186828613,
+      0.0002297576575074345,
+      0.00173760240431875,
+      0.0002297576575074345,
+      0.00173760240431875
+    ],
+    "accepted": false,
+    "reasons": [
+      "entailment"
+    ],
+    "ms": 25.117
+  },
+  {
+    "source": "asr",
+    "id": "query_0",
+    "arm": "raw_key",
+    "texts": [
+      "What can you say? What alarm did I set?",
+      "What can you say? What alarm did I set?",
+      "You will not be able to say \"I\" in the set."
+    ],
+    "complete": true,
+    "entailment": [
+      0.9827771186828613,
+      0.9827771186828613,
+      0.0006470326916314662,
+      1.2039879038638901e-05,
+      0.0006470326916314662,
+      1.2039879038638901e-05
+    ],
+    "accepted": false,
+    "reasons": [
+      "negation",
+      "entailment"
+    ],
+    "ms": 26.192
+  },
+  {
+    "source": "asr",
+    "id": "query_1",
+    "arm": "bangla",
+    "texts": [
+      "The alarm clock has been set for tomorrow morning.",
+      "The alarm clock has been set for tomorrow morning.",
+      "The time for morning of yesterday was given."
+    ],
+    "complete": true,
+    "entailment": [
+      0.9964156150817871,
+      0.9964156150817871,
+      0.0009645968093536794,
+      9.834586671786383e-05,
+      0.0009645968093536794,
+      9.834586671786383e-05
+    ],
+    "accepted": false,
+    "reasons": [
+      "time",
+      "entailment"
+    ],
+    "ms": 24.351
+  },
+  {
+    "source": "asr",
+    "id": "query_1",
+    "arm": "raw",
+    "texts": [
+      "The alarm clock has been set for tomorrow morning.",
+      "The alarm clock has been set for tomorrow morning.",
+      "Is the current temperature in the afternoon 25 degrees Celsius?"
+    ],
+    "complete": true,
+    "entailment": [
+      0.9964156150817871,
+      0.9964156150817871,
+      6.263187970034778e-05,
+      1.7599375496502034e-05,
+      6.263187970034778e-05,
+      1.7599375496502034e-05
+    ],
+    "accepted": false,
+    "reasons": [
+      "numbers",
+      "time",
+      "entailment"
+    ],
+    "ms": 24.491
+  },
+  {
+    "source": "asr",
+    "id": "query_1",
+    "arm": "bangla_key",
+    "texts": [
+      "The alarm clock has been set for tomorrow morning.",
+      "The alarm clock has been set for tomorrow morning.",
+      "Yesterday morning's time, the pon was given."
+    ],
+    "complete": true,
+    "entailment": [
+      0.9964156150817871,
+      0.9964156150817871,
+      3.28700480167754e-05,
+      8.03248713054927e-06,
+      3.28700480167754e-05,
+      8.03248713054927e-06
+    ],
+    "accepted": false,
+    "reasons": [
+      "time",
+      "entailment"
+    ],
+    "ms": 24.38
+  },
+  {
+    "source": "asr",
+    "id": "query_1",
+    "arm": "raw_key",
+    "texts": [
+      "The alarm clock has been set for tomorrow morning.",
+      "The alarm clock has been set for tomorrow morning.",
+      "Yesterday morning for the pot time the alarm has been given"
+    ],
+    "complete": true,
+    "entailment": [
+      0.9964156150817871,
+      0.9964156150817871,
+      0.0009818237740546465,
+      5.85486413910985e-05,
+      0.0009818237740546465,
+      5.85486413910985e-05
+    ],
+    "accepted": false,
+    "reasons": [
+      "time",
+      "entailment"
+    ],
+    "ms": 24.241
+  },
+  {
+    "source": "transcript",
+    "id": "cook_0",
+    "arm": "bangla",
+    "texts": [
+      "Cook with sugar",
+      "Cook with sugar.",
+      "Cook with sugar"
+    ],
+    "complete": true,
+    "entailment": [
+      0.9965356588363647,
+      0.9943439960479736,
+      0.9947328567504883,
+      0.9947328567504883,
+      0.9943439960479736,
+      0.9965356588363647
+    ],
+    "accepted": true,
+    "reasons": [],
+    "ms": 21.344
+  },
+  {
+    "source": "transcript",
+    "id": "cook_0",
+    "arm": "raw",
+    "texts": [
+      "Cook with sugar",
+      "Cook with sugar.",
+      "Take ten grams of sugar"
+    ],
+    "complete": true,
+    "entailment": [
+      0.9965356588363647,
+      0.9943439960479736,
+      0.00044276000699028373,
+      0.009916281327605247,
+      0.0006832942017354071,
+      0.008698340505361557
+    ],
+    "accepted": false,
+    "reasons": [
+      "numbers",
+      "units",
+      "entailment"
+    ],
+    "ms": 22.659
+  },
+  {
+    "source": "transcript",
+    "id": "cook_0",
+    "arm": "bangla_key",
+    "texts": [
+      "Cook with sugar",
+      "Cook with sugar.",
+      "Cook with sugar"
+    ],
+    "complete": true,
+    "entailment": [
+      0.9965356588363647,
+      0.9943439960479736,
+      0.9947328567504883,
+      0.9947328567504883,
+      0.9943439960479736,
+      0.9965356588363647
+    ],
+    "accepted": true,
+    "reasons": [],
+    "ms": 21.594
+  },
+  {
+    "source": "transcript",
+    "id": "cook_0",
+    "arm": "raw_key",
+    "texts": [
+      "Cook with sugar",
+      "Cook with sugar.",
+      "Sugar add and cook it"
+    ],
+    "complete": true,
+    "entailment": [
+      0.9965356588363647,
+      0.9943439960479736,
+      0.9576971530914307,
+      0.9889188408851624,
+      0.9177765250205994,
+      0.9962273836135864
+    ],
+    "accepted": true,
+    "reasons": [],
+    "ms": 23.225
+  },
+  {
+    "source": "transcript",
+    "id": "cook_1",
+    "arm": "bangla",
+    "texts": [
+      "Cook for 15 to 20 minutes",
+      "Cook for 15 to 20 minutes.",
+      "Cook for 15-20 minutes"
+    ],
+    "complete": true,
+    "entailment": [
+      0.9898796081542969,
+      0.9911310076713562,
+      0.9947315454483032,
+      0.9953071475028992,
+      0.9939735531806946,
+      0.996095597743988
+    ],
+    "accepted": true,
+    "reasons": [],
+    "ms": 24.994
+  },
+  {
+    "source": "transcript",
+    "id": "cook_1",
+    "arm": "raw",
+    "texts": [
+      "Cook for 15 to 20 minutes",
+      "Cook for 15 to 20 minutes.",
+      "Run for 15-20 minutes"
+    ],
+    "complete": true,
+    "entailment": [
+      0.9898796081542969,
+      0.9911310076713562,
+      0.0023761943448334932,
+      0.0013042131904512644,
+      0.0025276278611272573,
+      0.0009251225856132805
+    ],
+    "accepted": false,
+    "reasons": [
+      "entailment"
+    ],
+    "ms": 27.679
+  },
+  {
+    "source": "transcript",
+    "id": "cook_1",
+    "arm": "bangla_key",
+    "texts": [
+      "Cook for 15 to 20 minutes",
+      "Cook for 15 to 20 minutes.",
+      "15-20 minutes runna karon"
+    ],
+    "complete": true,
+    "entailment": [
+      0.9898796081542969,
+      0.9911310076713562,
+      0.30410483479499817,
+      0.03836170211434364,
+      0.04180908203125,
+      0.052087970077991486
+    ],
+    "accepted": false,
+    "reasons": [
+      "entailment"
+    ],
+    "ms": 22.359
+  },
+  {
+    "source": "transcript",
+    "id": "cook_1",
+    "arm": "raw_key",
+    "texts": [
+      "Cook for 15 to 20 minutes",
+      "Cook for 15 to 20 minutes.",
+      "15-20 minutes ranna kurn"
+    ],
+    "complete": true,
+    "entailment": [
+      0.9898796081542969,
+      0.9911310076713562,
+      0.499368280172348,
+      0.4511899948120117,
+      0.025069819763302803,
+      0.9129918217658997
+    ],
+    "accepted": false,
+    "reasons": [
+      "entailment"
+    ],
+    "ms": 21.653
+  },
+  {
+    "source": "transcript",
+    "id": "fry_0",
+    "arm": "bangla",
+    "texts": [
+      "Roast with garlic",
+      "Roast with garlic.",
+      "Sauté with onions"
+    ],
+    "complete": true,
+    "entailment": [
+      0.9963286519050598,
+      0.9954423904418945,
+      0.0017168261110782623,
+      0.0001480886567151174,
+      0.0006092126131989062,
+      5.193449032958597e-05
+    ],
+    "accepted": false,
+    "reasons": [
+      "entailment"
+    ],
+    "ms": 20.611
+  },
+  {
+    "source": "transcript",
+    "id": "fry_0",
+    "arm": "raw",
+    "texts": [
+      "Roast with garlic",
+      "Roast with garlic.",
+      "Give me 200 grams of sugar"
+    ],
+    "complete": true,
+    "entailment": [
+      0.9963286519050598,
+      0.9954423904418945,
+      3.0448951292783022e-05,
+      4.085200635017827e-05,
+      1.5084652659425046e-05,
+      2.806545489875134e-05
+    ],
+    "accepted": false,
+    "reasons": [
+      "numbers",
+      "units",
+      "entailment"
+    ],
+    "ms": 23.233
+  },
+  {
+    "source": "transcript",
+    "id": "fry_0",
+    "arm": "bangla_key",
+    "texts": [
+      "Roast with garlic",
+      "Roast with garlic.",
+      "Boil with onions"
+    ],
+    "complete": true,
+    "entailment": [
+      0.9963286519050598,
+      0.9954423904418945,
+      0.00025708836619742215,
+      0.00012221532233525068,
+      0.00014306067896541208,
+      5.5937191064003855e-05
+    ],
+    "accepted": false,
+    "reasons": [
+      "entailment"
+    ],
+    "ms": 20.448
+  },
+  {
+    "source": "transcript",
+    "id": "fry_0",
+    "arm": "raw_key",
+    "texts": [
+      "Roast with garlic",
+      "Roast with garlic.",
+      "Onion with it, boil"
+    ],
+    "complete": true,
+    "entailment": [
+      0.9963286519050598,
+      0.9954423904418945,
+      0.0003605569654610008,
+      0.0036774242762476206,
+      0.000271307653747499,
+      0.0013767470372840762
+    ],
+    "accepted": false,
+    "reasons": [
+      "entailment"
+    ],
+    "ms": 23.599
+  },
+  {
+    "source": "transcript",
+    "id": "fry_1",
+    "arm": "bangla",
+    "texts": [
+      "Fry with soy sauce",
+      "fry with soy sauce",
+      "Cook with soy sauce"
+    ],
+    "complete": true,
+    "entailment": [
+      0.9974549412727356,
+      0.9969936609268188,
+      0.9972453117370605,
+      0.9956379532814026,
+      0.9912932515144348,
+      0.03437984734773636
+    ],
+    "accepted": false,
+    "reasons": [
+      "entailment"
+    ],
+    "ms": 23.427
+  },
+  {
+    "source": "transcript",
+    "id": "fry_1",
+    "arm": "raw",
+    "texts": [
+      "Fry with soy sauce",
+      "fry with soy sauce",
+      "Give me 1000 grams"
+    ],
+    "complete": true,
+    "entailment": [
+      0.9974549412727356,
+      0.9969936609268188,
+      4.360398816061206e-05,
+      0.00016179420344997197,
+      5.6563443649793044e-05,
+      0.0001117680367315188
+    ],
+    "accepted": false,
+    "reasons": [
+      "numbers",
+      "units",
+      "entailment"
+    ],
+    "ms": 22.91
+  },
+  {
+    "source": "transcript",
+    "id": "fry_1",
+    "arm": "bangla_key",
+    "texts": [
+      "Fry with soy sauce",
+      "fry with soy sauce",
+      "Boil with soyasus"
+    ],
+    "complete": true,
+    "entailment": [
+      0.9974549412727356,
+      0.9969936609268188,
+      0.22221164405345917,
+      0.8250463008880615,
+      0.008328096941113472,
+      0.01152795273810625
+    ],
+    "accepted": false,
+    "reasons": [
+      "entailment"
+    ],
+    "ms": 24.165
+  },
+  {
+    "source": "transcript",
+    "id": "fry_1",
+    "arm": "raw_key",
+    "texts": [
+      "Fry with soy sauce",
+      "fry with soy sauce",
+      "Sayaasas diye bhajun"
+    ],
+    "complete": true,
+    "entailment": [
+      0.9974549412727356,
+      0.9969936609268188,
+      0.03528474271297455,
+      0.11166588217020035,
+      0.053268395364284515,
+      0.009486841969192028
+    ],
+    "accepted": false,
+    "reasons": [
+      "entailment"
+    ],
+    "ms": 25.078
+  },
+  {
+    "source": "transcript",
+    "id": "mix_0",
+    "arm": "bangla",
+    "texts": [
+      "Add the icing sugar.",
+      "Add the icing sugar.",
+      "With this, icing sugar mixed"
+    ],
+    "complete": true,
+    "entailment": [
+      0.9968715310096741,
+      0.9968715310096741,
+      0.15116578340530396,
+      0.980798065662384,
+      0.15116578340530396,
+      0.980798065662384
+    ],
+    "accepted": false,
+    "reasons": [
+      "entailment"
+    ],
+    "ms": 24.04
+  },
+  {
+    "source": "transcript",
+    "id": "mix_0",
+    "arm": "raw",
+    "texts": [
+      "Add the icing sugar.",
+      "Add the icing sugar.",
+      "Ising shogar meshan"
+    ],
+    "complete": true,
+    "entailment": [
+      0.9968715310096741,
+      0.9968715310096741,
+      0.012721102684736252,
+      0.006495225243270397,
+      0.012721102684736252,
+      0.006495225243270397
+    ],
+    "accepted": false,
+    "reasons": [
+      "entailment"
+    ],
+    "ms": 25.038
+  },
+  {
+    "source": "transcript",
+    "id": "mix_0",
+    "arm": "bangla_key",
+    "texts": [
+      "Add the icing sugar.",
+      "Add the icing sugar.",
+      "In this, mix icing sugar"
+    ],
+    "complete": true,
+    "entailment": [
+      0.9968715310096741,
+      0.9968715310096741,
+      0.6224169731140137,
+      0.9872655868530273,
+      0.6224169731140137,
+      0.9872655868530273
+    ],
+    "accepted": false,
+    "reasons": [
+      "entailment"
+    ],
+    "ms": 23.539
+  },
+  {
+    "source": "transcript",
+    "id": "mix_0",
+    "arm": "raw_key",
+    "texts": [
+      "Add the icing sugar.",
+      "Add the icing sugar.",
+      "In that sugar mixing"
+    ],
+    "complete": true,
+    "entailment": [
+      0.9968715310096741,
+      0.9968715310096741,
+      0.032264020293951035,
+      0.0035025430843234062,
+      0.032264020293951035,
+      0.0035025430843234062
+    ],
+    "accepted": false,
+    "reasons": [
+      "entailment"
+    ],
+    "ms": 24.806
+  },
+  {
+    "source": "transcript",
+    "id": "mix_1",
+    "arm": "bangla",
+    "texts": [
+      "Then add 2 teaspoons of honey to the milk.",
+      "Then add 2 teaspoons of honey to the milk.",
+      "Then mix 2 teaspoons of honey into the milk."
+    ],
+    "complete": true,
+    "entailment": [
+      0.9927043914794922,
+      0.9927043914794922,
+      0.96323162317276,
+      0.9976582527160645,
+      0.96323162317276,
+      0.9976582527160645
+    ],
+    "accepted": true,
+    "reasons": [],
+    "ms": 25.268
+  },
+  {
+    "source": "transcript",
+    "id": "mix_1",
+    "arm": "raw",
+    "texts": [
+      "Then add 2 teaspoons of honey to the milk.",
+      "Then add 2 teaspoons of honey to the milk.",
+      "How much milk in the recipe? 2 teaspoons"
+    ],
+    "complete": true,
+    "entailment": [
+      0.9927043914794922,
+      0.9927043914794922,
+      0.03749460354447365,
+      0.00013369751104619354,
+      0.03749460354447365,
+      0.00013369751104619354
+    ],
+    "accepted": false,
+    "reasons": [
+      "entailment"
+    ],
+    "ms": 25.32
+  },
+  {
+    "source": "transcript",
+    "id": "mix_1",
+    "arm": "bangla_key",
+    "texts": [
+      "Then add 2 teaspoons of honey to the milk.",
+      "Then add 2 teaspoons of honey to the milk.",
+      "After that, mix 2 spoons of honey."
+    ],
+    "complete": true,
+    "entailment": [
+      0.9927043914794922,
+      0.9927043914794922,
+      0.06153647229075432,
+      0.0011071095941588283,
+      0.06153647229075432,
+      0.0011071095941588283
+    ],
+    "accepted": false,
+    "reasons": [
+      "units",
+      "entailment"
+    ],
+    "ms": 24.096
+  },
+  {
+    "source": "transcript",
+    "id": "mix_1",
+    "arm": "raw_key",
+    "texts": [
+      "Then add 2 teaspoons of honey to the milk.",
+      "Then add 2 teaspoons of honey to the milk.",
+      "After 2 spoons of honey mixed"
+    ],
+    "complete": true,
+    "entailment": [
+      0.9927043914794922,
+      0.9927043914794922,
+      0.05315358191728592,
+      0.002160054398700595,
+      0.05315358191728592,
+      0.002160054398700595
+    ],
+    "accepted": false,
+    "reasons": [
+      "units",
+      "entailment"
+    ],
+    "ms": 24.471
+  },
+  {
+    "source": "transcript",
+    "id": "alarm_0",
+    "arm": "bangla",
+    "texts": [
+      "At 7 am, set the alarm for me.",
+      "At 7M, set the alarm for me.",
+      "Set an alarm for me at 7 a.m."
+    ],
+    "complete": true,
+    "entailment": [
+      0.9943745136260986,
+      0.9922012090682983,
+      0.9984466433525085,
+      0.9984837174415588,
+      0.9921751618385315,
+      0.9977964162826538
+    ],
+    "accepted": false,
+    "reasons": [
+      "time"
+    ],
+    "ms": 25.063
+  },
+  {
+    "source": "transcript",
+    "id": "alarm_0",
+    "arm": "raw",
+    "texts": [
+      "At 7 am, set the alarm for me.",
+      "At 7M, set the alarm for me.",
+      "What is the population of Junno area?"
+    ],
+    "complete": true,
+    "entailment": [
+      0.9943745136260986,
+      0.9922012090682983,
+      0.008163118734955788,
+      1.3657728231919464e-05,
+      0.0006797800306230783,
+      3.34773758368101e-05
+    ],
+    "accepted": false,
+    "reasons": [
+      "numbers",
+      "time",
+      "entailment"
+    ],
+    "ms": 24.646
+  },
+  {
+    "source": "transcript",
+    "id": "alarm_0",
+    "arm": "bangla_key",
+    "texts": [
+      "At 7 am, set the alarm for me.",
+      "At 7M, set the alarm for me.",
+      "At 7 a.m. set an alarm for me."
+    ],
+    "complete": true,
+    "entailment": [
+      0.9943745136260986,
+      0.9922012090682983,
+      0.9982534050941467,
+      0.9982923865318298,
+      0.9563210010528564,
+      0.9978687763214111
+    ],
+    "accepted": false,
+    "reasons": [
+      "time"
+    ],
+    "ms": 24.124
+  },
+  {
+    "source": "transcript",
+    "id": "alarm_0",
+    "arm": "raw_key",
+    "texts": [
+      "At 7 am, set the alarm for me.",
+      "At 7M, set the alarm for me.",
+      "In the morning, give me the alarm."
+    ],
+    "complete": true,
+    "entailment": [
+      0.9943745136260986,
+      0.9922012090682983,
+      0.9962390661239624,
+      0.00026903595426119864,
+      0.9894917011260986,
+      0.0006236807093955576
+    ],
+    "accepted": false,
+    "reasons": [
+      "numbers",
+      "time",
+      "entailment"
+    ],
+    "ms": 24.619
+  },
+  {
+    "source": "transcript",
+    "id": "alarm_1",
+    "arm": "bangla",
+    "texts": [
+      "After 5 hours, give me an alarm to call me back.",
+      "After five hours, give me an alarm to call me back.",
+      "Set an alarm to call me after five hours."
+    ],
+    "complete": true,
+    "entailment": [
+      0.9914159178733826,
+      0.9918681979179382,
+      0.9982783794403076,
+      0.9914910197257996,
+      0.9982455968856812,
+      0.990318775177002
+    ],
+    "accepted": true,
+    "reasons": [],
+    "ms": 25.183
+  },
+  {
+    "source": "transcript",
+    "id": "alarm_1",
+    "arm": "raw",
+    "texts": [
+      "After 5 hours, give me an alarm to call me back.",
+      "After five hours, give me an alarm to call me back.",
+      "For five hours, the wall of the room has no alarm."
+    ],
+    "complete": true,
+    "entailment": [
+      0.9914159178733826,
+      0.9918681979179382,
+      0.00046655250480398536,
+      0.00048458317178301513,
+      0.0005514082149602473,
+      0.00045787676936015487
+    ],
+    "accepted": false,
+    "reasons": [
+      "negation",
+      "entailment"
+    ],
+    "ms": 25.263
+  },
+  {
+    "source": "transcript",
+    "id": "alarm_1",
+    "arm": "bangla_key",
+    "texts": [
+      "After 5 hours, give me an alarm to call me back.",
+      "After five hours, give me an alarm to call me back.",
+      "Give me an alarm for five hours later to call me."
+    ],
+    "complete": true,
+    "entailment": [
+      0.9914159178733826,
+      0.9918681979179382,
+      0.9973100423812866,
+      0.996461808681488,
+      0.9971855282783508,
+      0.9963276982307434
+    ],
+    "accepted": true,
+    "reasons": [],
+    "ms": 25.193
+  },
+  {
+    "source": "transcript",
+    "id": "alarm_1",
+    "arm": "raw_key",
+    "texts": [
+      "After 5 hours, give me an alarm to call me back.",
+      "After five hours, give me an alarm to call me back.",
+      "Five hours after me take the alarm give"
+    ],
+    "complete": true,
+    "entailment": [
+      0.9914159178733826,
+      0.9918681979179382,
+      0.916827917098999,
+      0.007110120262950659,
+      0.9016000032424927,
+      0.00794754084199667
+    ],
+    "accepted": false,
+    "reasons": [
+      "entailment"
+    ],
+    "ms": 25.281
+  },
+  {
+    "source": "transcript",
+    "id": "weather_0",
+    "arm": "bangla",
+    "texts": [
+      "Tell me about today's weather.",
+      "Tell me about today's weather.",
+      "Tell me the weather today"
+    ],
+    "complete": true,
+    "entailment": [
+      0.9924376606941223,
+      0.9924376606941223,
+      0.9971010088920593,
+      0.9976488947868347,
+      0.9971010088920593,
+      0.9976488947868347
+    ],
+    "accepted": true,
+    "reasons": [],
+    "ms": 21.717
+  },
+  {
+    "source": "transcript",
+    "id": "weather_0",
+    "arm": "raw",
+    "texts": [
+      "Tell me about today's weather.",
+      "Tell me about today's weather.",
+      "What about today's weather?"
+    ],
+    "complete": true,
+    "entailment": [
+      0.9924376606941223,
+      0.9924376606941223,
+      0.9978575110435486,
+      0.9970169067382812,
+      0.9978575110435486,
+      0.9970169067382812
+    ],
+    "accepted": true,
+    "reasons": [],
+    "ms": 21.734
+  },
+  {
+    "source": "transcript",
+    "id": "weather_0",
+    "arm": "bangla_key",
+    "texts": [
+      "Tell me about today's weather.",
+      "Tell me about today's weather.",
+      "Tell me the weather today"
+    ],
+    "complete": true,
+    "entailment": [
+      0.9924376606941223,
+      0.9924376606941223,
+      0.9971010088920593,
+      0.9976488947868347,
+      0.9971010088920593,
+      0.9976488947868347
+    ],
+    "accepted": true,
+    "reasons": [],
+    "ms": 21.6
+  },
+  {
+    "source": "transcript",
+    "id": "weather_0",
+    "arm": "raw_key",
+    "texts": [
+      "Tell me about today's weather.",
+      "Tell me about today's weather.",
+      "Tell me the weather today."
+    ],
+    "complete": true,
+    "entailment": [
+      0.9924376606941223,
+      0.9924376606941223,
+      0.9981125593185425,
+      0.9976406097412109,
+      0.9981125593185425,
+      0.9976406097412109
+    ],
+    "accepted": true,
+    "reasons": [],
+    "ms": 21.558
+  },
+  {
+    "source": "transcript",
+    "id": "weather_1",
+    "arm": "bangla",
+    "texts": [
+      "Do I need a raincoat today?",
+      "Do I need a raincoat today?",
+      "Will I need Renkot today?"
+    ],
+    "complete": true,
+    "entailment": [
+      0.9947273135185242,
+      0.9947273135185242,
+      0.05775154381990433,
+      0.10497226566076279,
+      0.05775154381990433,
+      0.10497226566076279
+    ],
+    "accepted": false,
+    "reasons": [
+      "entailment"
+    ],
+    "ms": 21.176
+  },
+  {
+    "source": "transcript",
+    "id": "weather_1",
+    "arm": "raw",
+    "texts": [
+      "Do I need a raincoat today?",
+      "Do I need a raincoat today?",
+      "What are the statistics for Rinkot today?"
+    ],
+    "complete": true,
+    "entailment": [
+      0.9947273135185242,
+      0.9947273135185242,
+      1.4993392142059747e-05,
+      8.649006304040086e-06,
+      1.4993392142059747e-05,
+      8.649006304040086e-06
+    ],
+    "accepted": false,
+    "reasons": [
+      "entailment"
+    ],
+    "ms": 21.675
+  },
+  {
+    "source": "transcript",
+    "id": "weather_1",
+    "arm": "bangla_key",
+    "texts": [
+      "Do I need a raincoat today?",
+      "Do I need a raincoat today?",
+      "Will my renkot be needed today?"
+    ],
+    "complete": true,
+    "entailment": [
+      0.9947273135185242,
+      0.9947273135185242,
+      0.7580461502075195,
+      0.7482580542564392,
+      0.7580461502075195,
+      0.7482580542564392
+    ],
+    "accepted": true,
+    "reasons": [],
+    "ms": 21.38
+  },
+  {
+    "source": "transcript",
+    "id": "weather_1",
+    "arm": "raw_key",
+    "texts": [
+      "Do I need a raincoat today?",
+      "Do I need a raincoat today?",
+      "My today will be ready"
+    ],
+    "complete": true,
+    "entailment": [
+      0.9947273135185242,
+      0.9947273135185242,
+      0.01114850863814354,
+      0.00046814934466965497,
+      0.01114850863814354,
+      0.00046814934466965497
+    ],
+    "accepted": false,
+    "reasons": [
+      "entailment"
+    ],
+    "ms": 22.934
+  },
+  {
+    "source": "transcript",
+    "id": "query_0",
+    "arm": "bangla",
+    "texts": [
+      "What can you say? What alarm did I set?",
+      "What can you say? What alarm did I set?",
+      "Can you tell me what alarms have I set?"
+    ],
+    "complete": true,
+    "entailment": [
+      0.9827771186828613,
+      0.9827771186828613,
+      0.9940881729125977,
+      0.9935310482978821,
+      0.9940881729125977,
+      0.9935310482978821
+    ],
+    "accepted": true,
+    "reasons": [],
+    "ms": 24.434
+  },
+  {
+    "source": "transcript",
+    "id": "query_0",
+    "arm": "raw",
+    "texts": [
+      "What can you say? What alarm did I set?",
+      "What can you say? What alarm did I set?",
+      "Are you setting the alarm for 8 o'clock?"
+    ],
+    "complete": true,
+    "entailment": [
+      0.9827771186828613,
+      0.9827771186828613,
+      6.54441537335515e-05,
+      0.0008525920566171408,
+      6.54441537335515e-05,
+      0.0008525920566171408
+    ],
+    "accepted": false,
+    "reasons": [
+      "numbers",
+      "entailment"
+    ],
+    "ms": 24.29
+  },
+  {
+    "source": "transcript",
+    "id": "query_0",
+    "arm": "bangla_key",
+    "texts": [
+      "What can you say? What alarm did I set?",
+      "What can you say? What alarm did I set?",
+      "Can you tell me what alarms have I set?"
+    ],
+    "complete": true,
+    "entailment": [
+      0.9827771186828613,
+      0.9827771186828613,
+      0.9940881729125977,
+      0.9935310482978821,
+      0.9940881729125977,
+      0.9935310482978821
+    ],
+    "accepted": true,
+    "reasons": [],
+    "ms": 24.988
+  },
+  {
+    "source": "transcript",
+    "id": "query_0",
+    "arm": "raw_key",
+    "texts": [
+      "What can you say? What alarm did I set?",
+      "What can you say? What alarm did I set?",
+      "You will set the alarm for me, won't you?"
+    ],
+    "complete": true,
+    "entailment": [
+      0.9827771186828613,
+      0.9827771186828613,
+      3.096448563155718e-05,
+      0.00025205541169270873,
+      3.096448563155718e-05,
+      0.00025205541169270873
+    ],
+    "accepted": false,
+    "reasons": [
+      "negation",
+      "entailment"
+    ],
+    "ms": 25.023
+  },
+  {
+    "source": "transcript",
+    "id": "query_1",
+    "arm": "bangla",
+    "texts": [
+      "The alarm clock has been set for tomorrow morning.",
+      "The alarm clock has been set for tomorrow morning.",
+      "Was an alarm set for any time in the morning of yesterday?"
+    ],
+    "complete": true,
+    "entailment": [
+      0.9964156150817871,
+      0.9964156150817871,
+      0.00011372708831913769,
+      0.00026886252453550696,
+      0.00011372708831913769,
+      0.00026886252453550696
+    ],
+    "accepted": false,
+    "reasons": [
+      "time",
+      "entailment"
+    ],
+    "ms": 25.357
+  },
+  {
+    "source": "transcript",
+    "id": "query_1",
+    "arm": "raw",
+    "texts": [
+      "The alarm clock has been set for tomorrow morning.",
+      "The alarm clock has been set for tomorrow morning.",
+      "Is the noon alarm device of the Shakalir Junno in the Shamoir area?"
+    ],
+    "complete": true,
+    "entailment": [
+      0.9964156150817871,
+      0.9964156150817871,
+      0.00018294774054083973,
+      0.00029766865191049874,
+      0.00018294774054083973,
+      0.00029766865191049874
+    ],
+    "accepted": false,
+    "reasons": [
+      "time",
+      "entailment"
+    ],
+    "ms": 26.16
+  },
+  {
+    "source": "transcript",
+    "id": "query_1",
+    "arm": "bangla_key",
+    "texts": [
+      "The alarm clock has been set for tomorrow morning.",
+      "The alarm clock has been set for tomorrow morning.",
+      "What time alarm was set for yesterday morning?"
+    ],
+    "complete": true,
+    "entailment": [
+      0.9964156150817871,
+      0.9964156150817871,
+      6.0172893427079543e-05,
+      8.42791487229988e-05,
+      6.0172893427079543e-05,
+      8.42791487229988e-05
+    ],
+    "accepted": false,
+    "reasons": [
+      "time",
+      "entailment"
+    ],
+    "ms": 24.539
+  },
+  {
+    "source": "transcript",
+    "id": "query_1",
+    "arm": "raw_key",
+    "texts": [
+      "The alarm clock has been set for tomorrow morning.",
+      "The alarm clock has been set for tomorrow morning.",
+      "What time yesterday's alarm was set?"
+    ],
+    "complete": true,
+    "entailment": [
+      0.9964156150817871,
+      0.9964156150817871,
+      2.347464942431543e-05,
+      3.3716612961143255e-05,
+      2.347464942431543e-05,
+      3.3716612961143255e-05
+    ],
+    "accepted": false,
+    "reasons": [
+      "time",
+      "entailment"
+    ],
+    "ms": 24.425
+  }
+]

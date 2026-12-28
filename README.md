@@ -1,5 +1,24 @@
 # Assured speech translation
 
+## Can the queue deliver a correction?
+
+[![Play the narrated semantic-verifier experiment with Bengali speech and a timed correction](videos/semantic-preview.png)](https://github.com/rbajaj5/assured-speech-translation/raw/refs/heads/main/videos/bangla-semantic.mp4)
+
+**[Watch or download the video](https://github.com/rbajaj5/assured-speech-translation/raw/refs/heads/main/videos/bangla-semantic.mp4)** · 2:50 · 1080p · 6.2 MB · [Captions](videos/bangla-semantic.srt) · [Experiment and limitations](semantic/README.md) · [Listen to all 12 sentences](semantic/sentences.md) · [GPU results](semantic/matched/results.json)
+
+**Queue awareness improved final intent matches in one of four settings.** With Bangla script and the spelling key, 190 stale plays became matches and 9 became silence. All 190 gains came from the same forecast and raincoat pair. The other settings only traded stale plays for silence.
+
+| Speech recognizer text | Timer matches | Queue matches | Change |
+|---|---:|---:|---:|
+| Bangla | 950 | 950 | 0 |
+| Hypothetical Perso-Arabic spelling | 462 | 462 | 0 |
+| Bangla + spelling key | 525 | 715 | +190 |
+| Hypothetical spelling + key | 462 | 462 | 0 |
+
+Each row replays 6,144 matched timing schedules on **12 recordings**, not 6,144 speakers. “Match” uses the existing intent labels for the direct translation and its audio readback, not listener approval. The raincoat correction scored **0.748**. Raising the threshold from **0.70 to 0.90** erased the gain. Unassisted Bangla still had the most total matches in this run.
+
+At **0:09** compare two weather paraphrases. At **0:50** see the verifier catch an invented ingredient, then miss a change in meaning at **1:04**. At **1:39** listen to the two decisions. GPU: RTX 5070 Ti Laptop. CPU render and encode: **36.1 s**, excluding inference, narration and validation.
+
 ## Cook or run? Bengali with a multilingual verifier
 
 [![Watch the narrated Qwen3 experiment: the same cooking instruction in two spellings](videos/multi-preview.png)](https://github.com/rbajaj5/assured-speech-translation/raw/refs/heads/main/videos/bangla-multiscript.mp4)

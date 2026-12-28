@@ -1,0 +1,17 @@
+{
+  "model": "cross-encoder/nli-deberta-v3-base",
+  "revision": "6c749ce3425cd33b46d187e45b92bbf96ee12ec7",
+  "torch": "2.12.0.dev20260408+cu128",
+  "cuda": "12.8",
+  "gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU, 610.91, 12227, 0, 0",
+  "transformers": "5.3.0",
+  "precision": "float32",
+  "peak_mib": 770.4,
+  "hashes": {
+    "fetch.py": "3297683aa4fb8e16eedd7c0b6d54df58a8003880c0ca821a851c77d77dd66be7",
+    "guard.py": "599d849e4b3d33b70e79cf1069da727f53f53886be411fa01483d23e4f3d2f3a",
+    "infer.py": "cebc355674872a43c61753e536f76f56e9d741fa5591dec3bfa97e7273093c81"
+  },
+  "outputs": "90b8fce3e0c3da8afd4371b31c2897511efa05b4b2f5745064907a4fed80dc6c",
+  "weights": "d8148c6d49e0a7925134294c56326c71fe0ab1dc390e37355e00c7efbb488afa"
+}

@@ -1,0 +1,21 @@
+{
+  "device": "NVIDIA GeForce RTX 5070 Ti Laptop GPU",
+  "cuda": "12.8",
+  "torch": "2.12.0.dev20260408+cu128",
+  "hashes": {
+    "semantic/replay.py": "7d512ed88c033142d076ce7a32df8abb6b137a1b9e6bb615df692fb08de38020",
+    "semantic/guard.py": "599d849e4b3d33b70e79cf1069da727f53f53886be411fa01483d23e4f3d2f3a",
+    "semantic/infer.py": "cebc355674872a43c61753e536f76f56e9d741fa5591dec3bfa97e7273093c81",
+    "semantic/fetch.py": "3297683aa4fb8e16eedd7c0b6d54df58a8003880c0ca821a851c77d77dd66be7",
+    "semantic/run/outputs.json": "90b8fce3e0c3da8afd4371b31c2897511efa05b4b2f5745064907a4fed80dc6c",
+    "semantic/run/environment.json": "4c66b267a89e4639ea4a14d3749773e1ad4b6c108cea87f4e391991554ca1d16",
+    "semantic/nli/scores.json": "31cd6802ad149116a12862b46691649c81e324fd4651783fa16ec4b325e95e62",
+    "semantic/nli/environment.json": "3030243f257833f2ace88a3f533d567bdae1f224d8ad2ccb184a439ab3675899",
+    "sentences/matched/results.json": "e3963bfca2bdf980967a0a776ab110316139d1e2e88a2c0b28324777ac584c77",
+    "sentences/replay.py": "991b674e4ea14c1ed2ef629162c0dbb48a2c39c20f4958860bc1f45d6f89a0d7",
+    "regional/replay.py": "891428926ddb6d929d10a93130296c3d2b0199f2cb03c5dfdc6e236d5b8c2a1e",
+    "multiscript/replay.py": "e4475055fa7a7001baadc55de459b2962519f035b280d6888d7f13e5313f1052",
+    "multiscript/matched/results.json": "e8cf1d7cd0bd0dab5110a77c883a238e64ddb1cbeb68cdfb2f500e258e1a06cc",
+    "multiscript/run/outputs.json": "ee4f749e2fa041eca375b740c8ff8af36cc5a0e50aef196d641472001482163c"
+  }
+}

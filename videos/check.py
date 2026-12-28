@@ -13,6 +13,7 @@ group.add_argument("--human",action="store_true")
 group.add_argument("--sentences",action="store_true")
 group.add_argument("--script",action="store_true")
 group.add_argument("--multi",action="store_true")
+group.add_argument("--semantic",action="store_true")
 args=parser.parse_args()
 human=args.human
 movie=D/("bangla-human.mp4" if human else "bangla-queue.mp4")
@@ -30,7 +31,16 @@ if args.multi:
     movie=D/"bangla-multiscript.mp4"
     timeline=D/"multi-timeline.json"
     narrations,excerpts=19,4
+if args.semantic:
+    movie=D/"bangla-semantic.mp4"
+    timeline=D/"semantic-timeline.json"
+    narrations,excerpts=19,6
 cues=json.loads(timeline.read_text(encoding="utf8"))
+if args.semantic:
+    assert [Path(x["source"]).stem for x in cues if x["source"]!="Kokoro"]==[
+        "weather_0","cook_0","mix_0","weather_1","weather_0","weather_1"]
+    assert [row["caption"] for row in cues]==[
+        item.split("\n",2)[2] for item in movie.with_suffix(".srt").read_text(encoding="utf8").strip().split("\n\n")]
 if args.multi:
     assert [Path(x["source"]).stem for x in cues if x["source"]!="Kokoro"]==[
         "cook_1","weather_0","weather_1","weather_0"]
